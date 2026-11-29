@@ -1,0 +1,102 @@
+[
+  {
+    "@context": "http://schema.org",
+    "@type": "BlogPosting",
+    "author": {
+      "@type": "Person",
+      "logo": null,
+      "name": "Blackshoot"
+    },
+    "dateModified": "2026-11-29T03:11:01+09:00",
+    "datePublished": "2026-11-29T03:10:53+09:00",
+    "description": "액티브 ETF는 지수를 따라가지 않는다. 운용역이 종목을 고른다. 그러면 무엇을 근거로 고르고, 그 판단을 어디까지 그대로 반영하느냐가 상품의 성격을 정한다.이 계열의 문서에는 그 절차가 세 단계로 적혀 있다. 애널리스트가 종목을 추천하고, 그 추천으로 만든 참조 포트폴리오를 거쳐, 마지막에 정량적 절차가 최종 구성을 만든다. 사람의 판단이 그대로 담기지 않고 한 번 걸러진다.종목을 어떻게 고르나?문서가 적은 절차를 순서대로 옮기면 이렇다.표 1. 투자 절차 3단계단계주체내용1펀더멘털 애널리스트리서치와 종목 추천2운용사펀더멘털 분석에 기반한 참조 포트폴리오 운용3정량적 절차확신이 높은 종목을 강조하되 위험·유동성·거래 특성 제약을 적용해 최종 구성1단계와 3단계의 성격이 정반대다. 앞은 사람의 판단이고 ..",
+    "headline": "Fidelity Fundamental ETF 6종: 애널리스트가 고르고 기계가 담는 구조 — 지수가 없는 액티브",
+    "image": {
+      "@type": "ImageObject",
+      "height": "800px",
+      "url": "https://img1.daumcdn.net/thumb/R800x0/?scode=mtistory2&fname=https%3A%2F%2Ft1.daumcdn.net%2Ftistory_admin%2Fstatic%2Fimages%2FopenGraph%2Fopengraph.png",
+      "width": "800px"
+    },
+    "mainEntityOfPage": {
+      "@id": "https://mystock-note.tistory.com/869",
+      "name": null
+    },
+    "publisher": {
+      "@type": "Organization",
+      "logo": {
+        "@type": "ImageObject",
+        "height": "800px",
+        "url": "https://t1.daumcdn.net/tistory_admin/static/images/openGraph/opengraph.png",
+        "width": "800px"
+      },
+      "name": "TISTORY"
+    },
+    "url": "https://mystock-note.tistory.com/869"
+  },
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "BlogPosting",
+        "about": {
+          "@type": "Thing",
+          "alternateName": "Fidelity Fundamental Large Cap Core ETF",
+          "description": "애널리스트 리서치와 참조 포트폴리오를 거쳐 정량적 구성 절차로 종목을 담는 지수 비추종 액티브 ETF",
+          "name": "FFLC"
+        },
+        "articleSection": "미국 ETF",
+        "author": {
+          "@id": "https://mystock-note.tistory.com/#org"
+        },
+        "description": "Fidelity Fundamental 계열 6종은 애널리스트 리서치와 종목 추천에서 시작해 참조 포트폴리오를 거쳐 정량적 구성 절차로 끝난다. 사람의 확신을 기계가 제약하는 3단계 구조를 SEC 문서로 정리했다.",
+        "headline": "Fidelity Fundamental ETF 6종: 애널리스트가 고르고 기계가 담는 구조 — 지수가 없는 액티브",
+        "inLanguage": "ko",
+        "isPartOf": {
+          "@id": "https://mystock-note.tistory.com/#website"
+        },
+        "keywords": "FFLC, FFLG, FFLV, FFSM, FFDI, FFEM, 액티브 ETF, 참조 포트폴리오, 애널리스트 리서치, 정량적 구성, 국적 판정, 신흥국 정의",
+        "mentions": [
+          {
+            "@type": "Thing",
+            "alternateName": "Fidelity Fundamental Large Cap Growth ETF",
+            "name": "FFLG"
+          },
+          {
+            "@type": "Thing",
+            "alternateName": "Fidelity Fundamental Large Cap Value ETF",
+            "name": "FFLV"
+          },
+          {
+            "@type": "Thing",
+            "alternateName": "Fidelity Fundamental Small-Mid Cap ETF",
+            "name": "FFSM"
+          },
+          {
+            "@type": "Thing",
+            "alternateName": "Fidelity Fundamental Emerging Markets ETF",
+            "name": "FFEM"
+          }
+        ],
+        "publisher": {
+          "@id": "https://mystock-note.tistory.com/#org"
+        }
+      },
+      {
+        "@id": "https://mystock-note.tistory.com/#website",
+        "@type": "WebSite",
+        "inLanguage": "ko",
+        "name": "Stock Memo",
+        "publisher": {
+          "@id": "https://mystock-note.tistory.com/#org"
+        },
+        "url": "https://mystock-note.tistory.com/"
+      },
+      {
+        "@id": "https://mystock-note.tistory.com/#org",
+        "@type": "Organization",
+        "name": "Stock Memo",
+        "url": "https://mystock-note.tistory.com/"
+      }
+    ]
+  }
+]

@@ -1,0 +1,210 @@
+<!--
+source: https://mystock-note.tistory.com/867
+backup_date: 2026-11-28
+post_id: 867
+-->
+<p data-ke-size="size16">채권을 사면 두 가지 위험을 함께 진다. <b>금리가 오르면 값이 떨어지는 위험</b>과 <b>발행자가 못 갚는 위험</b>이다. 앞의 것을 금리 위험, 뒤의 것을 신용 위험이라고 부른다.</p>
+<p data-ke-size="size16">이 두 가지를 떼어낼 수 있다면 어떨까. 회사채의 이자는 받되 금리 변동에는 흔들리지 않는 구조 말이다. 그것을 목표로 하는 상품군이 있다. 그런데 <b>금리를 빼는 방법이 발행사마다 다르고, 어느 쪽도 단순히 하나를 빼는 방식이 아니다.</b></p>
+
+<p></p>
+
+<h2 data-ke-size="size26">금리 위험만 뺀다는 것</h2>
+<p data-ke-size="size16">먼저 이 상품군이 무엇을 남기고 무엇을 빼는지 정리한다.</p>
+<table data-ke-align="alignLeft"><caption>표 1. 남는 것과 빠지는 것</caption>
+<thead>
+<tr>
+<th>구분</th>
+<th>처리</th>
+<th>결과</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>금리 위험</td>
+<td><b>헤지로 상쇄</b></td>
+<td>금리가 움직여도 가격 영향이 줄어든다</td>
+</tr>
+<tr>
+<td>신용 위험</td>
+<td><b>그대로 남긴다</b></td>
+<td>발행자 신용이 나빠지면 값이 떨어진다</td>
+</tr>
+</tbody>
+</table>
+<p data-ke-size="size16">즉 이 상품은 <b>안전한 채권 상품이 아니다.</b> 위험의 종류를 골라 담는 도구다. 금리 방향을 예측하지 않으면서 회사채의 신용 스프레드만 취하려는 설계다.</p>
+<p data-ke-size="size16">여기서 확인할 것이 하나 생긴다. <b>금리 위험을 뺀다는 목표는 같아도, 그것을 어떻게 실행하느냐는 상품마다 다르다.</b> 그리고 실행 방식이 다르면 헤지가 잘 듣는 상황도 달라진다.</p>
+
+
+
+
+<h2 data-ke-size="size26">방법 하나 — 만기가 다른 스왑 여러 개</h2>
+<p data-ke-size="size16">iShares 계열은 <b>금리스왑</b>을 쓴다. 문서의 규정은 이렇다.</p>
+<table data-ke-align="alignLeft"><caption>표 2. 스왑 방식의 구조</caption>
+<thead>
+<tr>
+<th>항목</th>
+<th>내용</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>수단</td>
+<td>만기가 서로 다른 금리스왑 <b>최대 10건</b></td>
+</tr>
+<tr>
+<td>스왑의 방향</td>
+<td>펀드가 <b>고정금리를 내고 변동금리를 받는다</b></td>
+</tr>
+<tr>
+<td>목적</td>
+<td>수익률 곡선의 <b>주요 지점에서</b> 각각 듀레이션 노출을 헤지</td>
+</tr>
+<tr>
+<td>지수 구성</td>
+<td>기초펀드 + 스왑 + <b>담보용 현금 포지션</b></td>
+</tr>
+</tbody>
+</table>
+<p data-ke-size="size16">스왑의 방향부터 보자. <b>고정금리를 내고 변동금리를 받는</b> 계약이다. 보유 채권에서는 고정 이자를 받고 있으니, 스왑에서 고정을 내주면 <b>고정 부분이 상쇄되고 변동 부분만 남는다.</b> 변동금리는 금리가 오르면 같이 오르므로 금리 민감도가 사라진다.</p>
+<h3 data-ke-size="size23">왜 하나가 아니라 열 개인가</h3>
+<p data-ke-size="size16">세 번째 행이 핵심이다. 문서는 스왑들의 <b>서로 다른 만기와 비중</b>이 수익률 곡선의 <b>주요 지점</b>에서 듀레이션 노출을 헤지하기 위한 것이라고 적는다.</p>
+<p data-ke-size="size16">금리는 하나의 숫자가 아니다. 2년물 금리, 5년물 금리, 10년물 금리가 각각 따로 움직인다. 단기가 오르는데 장기는 내리는 상황도 흔하다.</p>
+<table data-ke-align="alignLeft"><caption>표 3. 단일 헤지와 곡선 헤지 (가상 예시)</caption>
+<thead>
+<tr>
+<th>상황</th>
+<th>단일 만기 헤지</th>
+<th>곡선 지점별 헤지</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>모든 만기가 함께 오름</td>
+<td>대체로 작동</td>
+<td>작동</td>
+</tr>
+<tr>
+<td>단기만 오르고 장기는 그대로</td>
+<td><b>어긋날 수 있음</b></td>
+<td>해당 지점에서 대응</td>
+</tr>
+<tr>
+<td>곡선이 가팔라지거나 눕혀짐</td>
+<td><b>어긋날 수 있음</b></td>
+<td>지점별로 대응</td>
+</tr>
+</tbody>
+</table>
+<p data-ke-size="size16">스왑을 여러 개 두는 이유가 여기 있다. <b>곡선의 형태가 바뀌는 상황까지 잡으려는 것이다.</b> 다만 문서는 주요 지점이 어디인지, 스왑의 만기 구성이 어떻게 되는지는 밝히지 않는다. 지수 제공사가 정한다고만 적혀 있다.</p>
+<h3 data-ke-size="size23">담보용 현금이 지수에 들어 있다</h3>
+<p data-ke-size="size16">네 번째 행도 특이하다. 지수 구성요소에 <b>스왑 포지션을 유지하기 위해 보유해야 하는 담보를 반영하는 현금 포지션</b>이 포함된다.</p>
+<p data-ke-size="size16">파생상품을 쓰려면 증거금을 걸어야 한다. 보통은 펀드가 알아서 관리하는 부분인데, 여기서는 <b>그 현금까지 지수에 넣어두었다.</b> 지수와 펀드의 구조가 그만큼 정밀하게 맞춰져 있다는 뜻이다.</p>
+<p data-ke-size="size16">덧붙여 지수는 기초펀드의 <b>고정된 주식 수</b>를 포함한다고 문서에 적혀 있다. 비중이 아니라 주식 수가 고정이며 주식분할이 있으면 조정된다. 그리고 스왑 비중은 <b>매일 리밸런싱</b>되고, <b>월 단위로 신규 스왑을 넣고 전월 스왑을 뺀다.</b></p>
+
+
+
+
+<h2 data-ke-size="size26">방법 둘 — 국채를 빌려 팔아둔다</h2>
+<p data-ke-size="size16">WisdomTree 계열은 다른 길을 간다. 지수가 <b>롱 포트폴리오와 숏 포트폴리오</b> 둘로 구성된다.</p>
+<table data-ke-align="alignLeft"><caption>표 4. 롱·숏 방식의 구조</caption>
+<thead>
+<tr>
+<th>구분</th>
+<th>내용</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>롱 포트폴리오</td>
+<td>미국 종합채권 지수를 복제 &mdash; 국채, 정부 관련채, 회사채, 모기지 패스스루, 상업용 모기지담보증권, 자산담보증권</td>
+</tr>
+<tr>
+<td>숏 포트폴리오</td>
+<td><b>미국 국채 숏 포지션</b>(펀드는 국채 선물 사용)</td>
+</tr>
+<tr>
+<td>목표</td>
+<td>지수 전체의 <b>듀레이션을 약 0년</b>으로</td>
+</tr>
+<tr>
+<td>맞추는 방식</td>
+<td>롱의 평균 듀레이션이 5년이면 숏도 평균 5년을 목표로 한다</td>
+</tr>
+</tbody>
+</table>
+<p data-ke-size="size16">문서가 든 예가 명확하다. <b>롱 포트폴리오 채권들의 평균 듀레이션이 약 5년이면, 숏 포트폴리오도 국채 숏 보유분에서 평균 5년을 목표로 삼아 전체 듀레이션이 0에 가까워지게 한다.</b></p>
+<p data-ke-size="size16">듀레이션은 금리 변화에 대한 민감도다. 긴 쪽이 민감하다. 같은 크기의 민감도를 반대 방향으로 만들어두면 서로 지운다.</p>
+<h3 data-ke-size="size23">이쪽도 곡선을 본다</h3>
+<p data-ke-size="size16">문서는 여기서 한 줄을 더 붙인다. 지수 방법론이 <b>만기가 서로 다른 국채에 대한 숏 노출의 비중을 조정해</b> 롱 노출의 민감도를 상쇄하려 하며, 나아가 <b>수익률 곡선 전반의 상대적 움직임도 가능한 한 완화하려 한다</b>고 적는다.</p>
+<p data-ke-size="size16">수단은 다르지만 <b>목표는 같다.</b> 한쪽은 만기가 다른 스왑을 여러 개 두고, 다른 쪽은 만기가 다른 국채를 나눠서 숏 친다. 둘 다 <b>금리를 하나의 숫자로 보지 않는다.</b></p>
+
+<h2 data-ke-size="size26">두 방법은 무엇이 다른가</h2>
+<table data-ke-align="alignLeft"><caption>표 5. 헤지 수단의 대조</caption>
+<thead>
+<tr>
+<th>항목</th>
+<th>스왑 방식</th>
+<th>국채 숏 방식</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>거래 상대</td>
+<td>스왑 <b>거래상대방</b>이 존재</td>
+<td>선물은 <b>거래소 청산</b></td>
+</tr>
+<tr>
+<td>참조 대상</td>
+<td>스왑 기준금리</td>
+<td><b>국채 금리</b></td>
+</tr>
+<tr>
+<td>지수 구성</td>
+<td>기초펀드 + 스왑 + 담보 현금</td>
+<td>롱 포트폴리오 + 숏 포트폴리오</td>
+</tr>
+<tr>
+<td>펀드의 채권 보유</td>
+<td>주로 <b>기초펀드를 통해</b>(재간접) 또는 직접</td>
+<td><b>표본추출</b>로 직접</td>
+</tr>
+</tbody>
+</table>
+<p data-ke-size="size16">첫 두 행이 실질적 차이를 만든다. 스왑 기준금리와 국채 금리는 대체로 함께 움직이지만 <b>항상 같은 폭으로 움직이지는 않는다.</b> 둘 사이 간격이 벌어지면 헤지가 정확히 맞지 않는다.</p>
+<p data-ke-size="size16">네 번째 행도 짚어둘 만하다. 스왑 방식에서는 <a href="https://mystock-note.tistory.com/439">회사채를 담는 기존 상품</a>을 통째로 안에 넣고 거기에 스왑을 얹는다. 상품 안에 상품이 들어가는 구조이므로 <b>보수가 층을 이룰 수 있다.</b></p>
+
+<h2 data-ke-size="size26">편입 요건에 숨은 비대칭</h2>
+<p data-ke-size="size16">스왑 방식 상품의 기초펀드 편입 요건에 특이한 조항이 있다.</p>
+<table data-ke-align="alignLeft"><caption>표 6. 잔존만기 요건</caption>
+<thead>
+<tr>
+<th>구분</th>
+<th>요건</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>계속 편입</td>
+<td>잔존만기 <b>3년 이상</b></td>
+</tr>
+<tr>
+<td><b>신규 편입</b></td>
+<td>잔존만기 <b>3년 6개월 이상</b></td>
+</tr>
+</tbody>
+</table>
+<p data-ke-size="size16">들어올 때는 3년 6개월을 요구하고, 이미 들어와 있으면 3년까지 봐준다. <b>사이의 6개월이 완충 지대다.</b></p>
+<p data-ke-size="size16">이 조항이 없으면 3년 언저리의 채권이 매달 들어왔다 나갔다 한다. 채권은 시간이 지나면 잔존만기가 자동으로 줄어들기 때문이다. 문턱을 둘로 나누면 <b>경계 근처의 회전을 줄일 수 있다.</b></p>
+
+<div style="border: 1px solid #ddd; border-radius: 8px; padding: 16px; margin: 24px 0;">
+<p data-ke-size="size16"><b>확인 우선순위</b></p>
+<p data-ke-size="size16">신용 위험은 그대로 남는다는 점</p>
+<progress value="100" max="100"></progress>
+<p data-ke-size="size16">헤지 수단이 스왑인지 국채 숏인지</p>
+<progress value="86" max="100"></progress>
+<p data-ke-size="size16">곡선의 여러 지점을 대응하는지</p>
+<progress value="72" max="100"></progress>
+<p data-ke-size="size16">기초펀드를 안에 담는 구조인지</p>
+<progress value="58" max="100"></progress>
+<p data-ke-size="size16">계좌별 매수 가능 여부</p>
+<progress value="44" max="100"></progress>

@@ -1,0 +1,20 @@
+{
+  "backup_date": "2026-11-28",
+  "body_html_length": 5430,
+  "canonical_url": "https://mystock-note.tistory.com/866",
+  "content_hash": "753f0d208b8228b1eebf4c11dfcb6d1abd36944513bc53be419b3564537e82ee",
+  "json_ld_count": 2,
+  "meta_description": "ESG를 표방하는 미국 대형주 ETF가 있다. 상품 이름에 ESG가 들어가 있으니 무엇을 담는지는 짐작이 간다. 그런데 문서를 열어보면 이 상품이 따라가는 지수의 이름에는 ESG라는 말이 없다.지수 이름은 「S&P 500 Scored & Screened Index」다. 우리말로 옮기면 점수를 매기고 걸러낸 S&P 500이다. 무엇을 기준으로 점수를 매기고 무엇을 걸러내는지는 이름에 없다. 문서를 따라가며 그 내용을 확인한다.상품 이름과 지수 이름이 다르다두 이름을 나란히 놓으면 차이가 분명하다.표 1. 이름의 대조구분명칭'ESG' 표기상품명SPDR S&P 500 ESG ETF있음지수명S&P 500 Scored & Screened Index없음이런 불일치 자체는 드물지 않다. 상품명이 짧고 대중적인 표현을..",
+  "modified_time": "2026-11-29T00:10:02+09:00",
+  "notes": [
+    "본문 regex 패턴 선택: <div\\b[^>]*class=[\\\"'][^\\\"']*contents_style[^\\\"']*[\\\"'][^>]*>(.*?)</div>"
+  ],
+  "og_description": "ESG를 표방하는 미국 대형주 ETF가 있다. 상품 이름에 ESG가 들어가 있으니 무엇을 담는지는 짐작이 간다. 그런데 문서를 열어보면 이 상품이 따라가는 지수의 이름에는 ESG라는 말이 없다.지수 이름은 「S&P 500 Scored & Screened Index」다. 우리말로 옮기면 점수를 매기고 걸러낸 S&P 500이다. 무엇을 기준으로 점수를 매기고 무엇을 걸러내는지는 이름에 없다. 문서를 따라가며 그 내용을 확인한다.상품 이름과 지수 이름이 다르다두 이름을 나란히 놓으면 차이가 분명하다.표 1. 이름의 대조구분명칭'ESG' 표기상품명SPDR S&P 500 ESG ETF있음지수명S&P 500 Scored & Screened Index없음이런 불일치 자체는 드물지 않다. 상품명이 짧고 대중적인 표현을..",
+  "og_title": "EFIV ETF란? 상품 이름에는 ESG가 있는데 지수 이름에는 없다 — S&P 500에서 무엇을 덜어내나",
+  "post_id": "866",
+  "published_time": "2026-11-29T00:09:50+09:00",
+  "source": "tistory_public_html",
+  "status": "published",
+  "title": "EFIV ETF란? 상품 이름에는 ESG가 있는데 지수 이름에는 없다 — S&P 500에서 무엇을 덜어내나",
+  "url": "https://mystock-note.tistory.com/866"
+}

@@ -1,0 +1,87 @@
+[
+  {
+    "@context": "http://schema.org",
+    "@type": "BlogPosting",
+    "author": {
+      "@type": "Person",
+      "logo": null,
+      "name": "Blackshoot"
+    },
+    "dateModified": "2026-11-29T02:11:00+09:00",
+    "datePublished": "2026-11-29T02:10:28+09:00",
+    "description": "금과 주식을 반씩 담고 싶다면 보통은 돈을 나눈다. 100만 원이 있으면 50만 원어치 금, 50만 원어치 주식이다. 그런데 100만 원으로 금 90만 원어치와 주식 90만 원어치를 동시에 갖는 방법이 있다.이 상품군이 그렇게 설계돼 있다. 문서는 그 구조를 자본 효율성이라고 부르고, 더 적은 자산으로 특정 시장에 노출을 얻는 능력이라고 정의한다. 어떻게 가능한지, 그리고 그 대가가 무엇인지 문서를 따라간다.어떻게 두 가지를 동시에 갖나?답은 금을 사는 방식에 있다.표 1. 금을 담는 두 방식방식필요한 자산남는 여력현물 또는 실물 신탁사려는 금액 전액없음선물 계약증거금만나머지를 다른 데 쓸 수 있다선물은 계약이다. 지금 물건값 전액을 치르는 것이 아니라 일정 비율의 증거금을 걸고 계약 규모만큼의 손익을 ..",
+    "headline": "GDE·GDMN 비교: 금과 주식을 같은 돈으로 동시에 갖는 구조 — 90/90은 어떻게 가능한가",
+    "image": {
+      "@type": "ImageObject",
+      "height": "800px",
+      "url": "https://img1.daumcdn.net/thumb/R800x0/?scode=mtistory2&fname=https%3A%2F%2Ft1.daumcdn.net%2Ftistory_admin%2Fstatic%2Fimages%2FopenGraph%2Fopengraph.png",
+      "width": "800px"
+    },
+    "mainEntityOfPage": {
+      "@id": "https://mystock-note.tistory.com/868",
+      "name": null
+    },
+    "publisher": {
+      "@type": "Organization",
+      "logo": {
+        "@type": "ImageObject",
+        "height": "800px",
+        "url": "https://t1.daumcdn.net/tistory_admin/static/images/openGraph/opengraph.png",
+        "width": "800px"
+      },
+      "name": "TISTORY"
+    },
+    "url": "https://mystock-note.tistory.com/868"
+  },
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "BlogPosting",
+        "about": {
+          "@type": "Thing",
+          "alternateName": "WisdomTree Efficient Gold Plus Equity Strategy Fund",
+          "description": "금 선물과 미국 대형주에 거의 동일한 노출을 동시에 갖도록 설계된 모델 기반 액티브 ETF",
+          "name": "GDE"
+        },
+        "articleSection": "미국 ETF",
+        "author": {
+          "@id": "https://mystock-note.tistory.com/#org"
+        },
+        "description": "GDE와 GDMN은 금과 주식을 같은 자산으로 동시에 갖는다. 금은 선물로 명목 노출을 만들어 자산을 거의 쓰지 않고, 주식에는 순자산의 약 90%를 쓴다. 두 상품의 결합 대상과 리밸런싱 규칙을 SEC 문서로 대조했다.",
+        "headline": "GDE·GDMN 비교: 금과 주식을 같은 돈으로 동시에 갖는 구조 — 90/90은 어떻게 가능한가",
+        "inLanguage": "ko",
+        "isPartOf": {
+          "@id": "https://mystock-note.tistory.com/#website"
+        },
+        "keywords": "GDE, GDMN, 자본 효율, 금 선물, 명목 노출, 금광주, 레버리지, 모델 기반 액티브, 케이맨 자회사, 원자재 ETF",
+        "mentions": [
+          {
+            "@type": "Thing",
+            "alternateName": "WisdomTree Efficient Gold Plus Gold Miners Strategy Fund",
+            "name": "GDMN"
+          }
+        ],
+        "publisher": {
+          "@id": "https://mystock-note.tistory.com/#org"
+        }
+      },
+      {
+        "@id": "https://mystock-note.tistory.com/#website",
+        "@type": "WebSite",
+        "inLanguage": "ko",
+        "name": "Stock Memo",
+        "publisher": {
+          "@id": "https://mystock-note.tistory.com/#org"
+        },
+        "url": "https://mystock-note.tistory.com/"
+      },
+      {
+        "@id": "https://mystock-note.tistory.com/#org",
+        "@type": "Organization",
+        "name": "Stock Memo",
+        "url": "https://mystock-note.tistory.com/"
+      }
+    ]
+  }
+]

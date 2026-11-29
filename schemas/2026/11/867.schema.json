@@ -1,0 +1,102 @@
+[
+  {
+    "@context": "http://schema.org",
+    "@type": "BlogPosting",
+    "author": {
+      "@type": "Person",
+      "logo": null,
+      "name": "Blackshoot"
+    },
+    "dateModified": "2026-11-29T01:11:04+09:00",
+    "datePublished": "2026-11-29T01:10:10+09:00",
+    "description": "채권을 사면 두 가지 위험을 함께 진다. 금리가 오르면 값이 떨어지는 위험과 발행자가 못 갚는 위험이다. 앞의 것을 금리 위험, 뒤의 것을 신용 위험이라고 부른다.이 두 가지를 떼어낼 수 있다면 어떨까. 회사채의 이자는 받되 금리 변동에는 흔들리지 않는 구조 말이다. 그것을 목표로 하는 상품군이 있다. 그런데 금리를 빼는 방법이 발행사마다 다르고, 어느 쪽도 단순히 하나를 빼는 방식이 아니다.금리 위험만 뺀다는 것먼저 이 상품군이 무엇을 남기고 무엇을 빼는지 정리한다.표 1. 남는 것과 빠지는 것구분처리결과금리 위험헤지로 상쇄금리가 움직여도 가격 영향이 줄어든다신용 위험그대로 남긴다발행자 신용이 나빠지면 값이 떨어진다즉 이 상품은 안전한 채권 상품이 아니다. 위험의 종류를 골라 담는 도구다. 금리 방향을..",
+    "headline": "금리헤지 채권 ETF 5종 비교: 금리를 빼는 두 가지 방법 — 스왑이냐 국채 숏이냐",
+    "image": {
+      "@type": "ImageObject",
+      "height": "800px",
+      "url": "https://img1.daumcdn.net/thumb/R800x0/?scode=mtistory2&fname=https%3A%2F%2Ft1.daumcdn.net%2Ftistory_admin%2Fstatic%2Fimages%2FopenGraph%2Fopengraph.png",
+      "width": "800px"
+    },
+    "mainEntityOfPage": {
+      "@id": "https://mystock-note.tistory.com/867",
+      "name": null
+    },
+    "publisher": {
+      "@type": "Organization",
+      "logo": {
+        "@type": "ImageObject",
+        "height": "800px",
+        "url": "https://t1.daumcdn.net/tistory_admin/static/images/openGraph/opengraph.png",
+        "width": "800px"
+      },
+      "name": "TISTORY"
+    },
+    "url": "https://mystock-note.tistory.com/867"
+  },
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "BlogPosting",
+        "about": {
+          "@type": "Thing",
+          "alternateName": "iShares Interest Rate Hedged Corporate Bond ETF",
+          "description": "만기가 다른 금리스왑 최대 10건으로 수익률 곡선 주요 지점의 듀레이션을 헤지하는 회사채 ETF",
+          "name": "LQDH"
+        },
+        "articleSection": "미국 ETF",
+        "author": {
+          "@id": "https://mystock-note.tistory.com/#org"
+        },
+        "description": "금리헤지 채권 ETF는 금리 위험을 빼고 신용 위험만 남긴다. 그 방법이 갈린다. 한쪽은 만기가 다른 금리스왑 최대 10건을 쓰고, 다른 쪽은 국채 숏 포지션으로 듀레이션을 0에 맞춘다. SEC 문서로 대조했다.",
+        "headline": "금리헤지 채권 ETF 5종 비교: 금리를 빼는 두 가지 방법 — 스왑이냐 국채 숏이냐",
+        "inLanguage": "ko",
+        "isPartOf": {
+          "@id": "https://mystock-note.tistory.com/#website"
+        },
+        "keywords": "LQDH, HYGH, IGBH, AGZD, HYZD, 금리헤지, 금리스왑, 듀레이션, 수익률 곡선, 국채 숏, 신용 스프레드, 채권 ETF",
+        "mentions": [
+          {
+            "@type": "Thing",
+            "alternateName": "WisdomTree Interest Rate Hedged U.S. Aggregate Bond Fund",
+            "name": "AGZD"
+          },
+          {
+            "@type": "Thing",
+            "alternateName": "iShares Interest Rate Hedged High Yield Bond ETF",
+            "name": "HYGH"
+          },
+          {
+            "@type": "Thing",
+            "alternateName": "iShares Interest Rate Hedged Long-Term Corporate Bond ETF",
+            "name": "IGBH"
+          },
+          {
+            "@type": "Thing",
+            "alternateName": "WisdomTree Interest Rate Hedged High Yield Bond Fund",
+            "name": "HYZD"
+          }
+        ],
+        "publisher": {
+          "@id": "https://mystock-note.tistory.com/#org"
+        }
+      },
+      {
+        "@id": "https://mystock-note.tistory.com/#website",
+        "@type": "WebSite",
+        "inLanguage": "ko",
+        "name": "Stock Memo",
+        "publisher": {
+          "@id": "https://mystock-note.tistory.com/#org"
+        },
+        "url": "https://mystock-note.tistory.com/"
+      },
+      {
+        "@id": "https://mystock-note.tistory.com/#org",
+        "@type": "Organization",
+        "name": "Stock Memo",
+        "url": "https://mystock-note.tistory.com/"
+      }
+    ]
+  }
+]

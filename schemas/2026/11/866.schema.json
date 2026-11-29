@@ -1,0 +1,80 @@
+[
+  {
+    "@context": "http://schema.org",
+    "@type": "BlogPosting",
+    "author": {
+      "@type": "Person",
+      "logo": null,
+      "name": "Blackshoot"
+    },
+    "dateModified": "2026-11-29T00:10:02+09:00",
+    "datePublished": "2026-11-29T00:09:50+09:00",
+    "description": "ESG를 표방하는 미국 대형주 ETF가 있다. 상품 이름에 ESG가 들어가 있으니 무엇을 담는지는 짐작이 간다. 그런데 문서를 열어보면 이 상품이 따라가는 지수의 이름에는 ESG라는 말이 없다.지수 이름은 「S&P 500 Scored & Screened Index」다. 우리말로 옮기면 점수를 매기고 걸러낸 S&P 500이다. 무엇을 기준으로 점수를 매기고 무엇을 걸러내는지는 이름에 없다. 문서를 따라가며 그 내용을 확인한다.상품 이름과 지수 이름이 다르다두 이름을 나란히 놓으면 차이가 분명하다.표 1. 이름의 대조구분명칭'ESG' 표기상품명SPDR S&P 500 ESG ETF있음지수명S&P 500 Scored & Screened Index없음이런 불일치 자체는 드물지 않다. 상품명이 짧고 대중적인 표현을..",
+    "headline": "EFIV ETF란? 상품 이름에는 ESG가 있는데 지수 이름에는 없다 — S&P 500에서 무엇을 덜어내나",
+    "image": {
+      "@type": "ImageObject",
+      "height": "800px",
+      "url": "https://img1.daumcdn.net/thumb/R800x0/?scode=mtistory2&fname=https%3A%2F%2Ft1.daumcdn.net%2Ftistory_admin%2Fstatic%2Fimages%2FopenGraph%2Fopengraph.png",
+      "width": "800px"
+    },
+    "mainEntityOfPage": {
+      "@id": "https://mystock-note.tistory.com/866",
+      "name": null
+    },
+    "publisher": {
+      "@type": "Organization",
+      "logo": {
+        "@type": "ImageObject",
+        "height": "800px",
+        "url": "https://t1.daumcdn.net/tistory_admin/static/images/openGraph/opengraph.png",
+        "width": "800px"
+      },
+      "name": "TISTORY"
+    },
+    "url": "https://mystock-note.tistory.com/866"
+  },
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "BlogPosting",
+        "about": {
+          "@type": "Thing",
+          "alternateName": "State Street SPDR S&P 500 ESG ETF",
+          "description": "S&P 500에서 담배·논란무기 등을 배제하되 산업군 비중은 모지수와 유사하게 유지하는 지수를 추종하는 ETF",
+          "name": "EFIV"
+        },
+        "articleSection": "미국 ETF",
+        "author": {
+          "@id": "https://mystock-note.tistory.com/#org"
+        },
+        "description": "SPDR S&P 500 ESG ETF(EFIV)가 따라가는 지수의 이름에는 ESG가 없다. S&P 500에서 담배·논란무기·발전용 석탄을 덜어내되 산업군 비중은 모지수와 비슷하게 유지한다. 배제 기준을 SEC 문서로 정리했다.",
+        "headline": "EFIV ETF란? 상품 이름에는 ESG가 있는데 지수 이름에는 없다 — S&P 500에서 무엇을 덜어내나",
+        "inLanguage": "ko",
+        "isPartOf": {
+          "@id": "https://mystock-note.tistory.com/#website"
+        },
+        "keywords": "EFIV, S&P 500 ESG, Scored & Screened, 배제 기준, 논란무기, 담배 매출 문턱, 산업군 비중 유지, 표본추출, 미국 ETF",
+        "publisher": {
+          "@id": "https://mystock-note.tistory.com/#org"
+        }
+      },
+      {
+        "@id": "https://mystock-note.tistory.com/#website",
+        "@type": "WebSite",
+        "inLanguage": "ko",
+        "name": "Stock Memo",
+        "publisher": {
+          "@id": "https://mystock-note.tistory.com/#org"
+        },
+        "url": "https://mystock-note.tistory.com/"
+      },
+      {
+        "@id": "https://mystock-note.tistory.com/#org",
+        "@type": "Organization",
+        "name": "Stock Memo",
+        "url": "https://mystock-note.tistory.com/"
+      }
+    ]
+  }
+]
