@@ -1,0 +1,92 @@
+[
+  {
+    "@context": "http://schema.org",
+    "@type": "BlogPosting",
+    "author": {
+      "@type": "Person",
+      "logo": null,
+      "name": "Blackshoot"
+    },
+    "dateModified": "2026-11-30T00:12:00+09:00",
+    "datePublished": "2026-11-30T00:11:15+09:00",
+    "description": "리츠 ETF를 고를 때 이름을 먼저 본다. 미국 리츠, 주거용 리츠, 글로벌 리츠 하는 식이다. 그런데 문서를 열어보면 그 이름이 실제 구성과 정확히 맞아떨어지지 않는 경우가 있다.주거용이라는 이름을 단 상품에 병원과 셀프스토리지 창고가 들어 있고, 어떤 상품은 모기지 리츠가 무엇인지 정의까지 적어가며 그것을 배제한다. 세 상품의 편입 범위를 문서 그대로 대조한다.'주거용'에 무엇까지 들어가나?REZ가 따라가는 지수는 미국 주식시장의 네 개 부동산 섹터를 담는다고 문서에 적혀 있다.표 1. REZ 지수가 담는 네 섹터섹터내용주거용 아파트임대 아파트 단지조립식 주택공장에서 만들어 부지에 설치하는 주택과 그 부지헬스케어병원, 요양시설, 의료용 오피스셀프스토리지개인·소규모 사업자용 보관 창고뒤의 셋이 '주거'..",
+    "headline": "미국·글로벌 리츠 ETF 비교: REZ·RWO·SCHH, 무엇을 리츠로 셀 것인가",
+    "image": {
+      "@type": "ImageObject",
+      "height": "800px",
+      "url": "https://img1.daumcdn.net/thumb/R800x0/?scode=mtistory2&fname=https%3A%2F%2Ft1.daumcdn.net%2Ftistory_admin%2Fstatic%2Fimages%2FopenGraph%2Fopengraph.png",
+      "width": "800px"
+    },
+    "mainEntityOfPage": {
+      "@id": "https://mystock-note.tistory.com/870",
+      "name": null
+    },
+    "publisher": {
+      "@type": "Organization",
+      "logo": {
+        "@type": "ImageObject",
+        "height": "800px",
+        "url": "https://t1.daumcdn.net/tistory_admin/static/images/openGraph/opengraph.png",
+        "width": "800px"
+      },
+      "name": "TISTORY"
+    },
+    "url": "https://mystock-note.tistory.com/870"
+  },
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "BlogPosting",
+        "about": {
+          "@type": "Thing",
+          "alternateName": "Schwab U.S. REIT ETF",
+          "description": "미국 상장 지분형 리츠를 담되 모기지 리츠와 하이브리드 리츠를 명시적으로 배제하는 ETF",
+          "name": "SCHH"
+        },
+        "articleSection": "미국 ETF",
+        "author": {
+          "@id": "https://mystock-note.tistory.com/#org"
+        },
+        "description": "REZ는 주거라는 이름에 헬스케어와 셀프스토리지를 담고, SCHH는 모기지 리츠와 하이브리드 리츠를 정의까지 적어 뺀다. RWO는 국경을 넓힌다. 세 상품의 편입 범위와 요건을 SEC 문서로 대조했다.",
+        "headline": "미국·글로벌 리츠 ETF 비교: REZ·RWO·SCHH, 무엇을 리츠로 셀 것인가",
+        "inLanguage": "ko",
+        "isPartOf": {
+          "@id": "https://mystock-note.tistory.com/#website"
+        },
+        "keywords": "REZ, RWO, SCHH, 미국 리츠, 글로벌 리츠, 지분형 리츠, 모기지 리츠, 하이브리드 리츠, 셀프스토리지, 편입 편출 요건, FTSE Nareit",
+        "mentions": [
+          {
+            "@type": "Thing",
+            "alternateName": "iShares Residential and Multisector Real Estate ETF",
+            "name": "REZ"
+          },
+          {
+            "@type": "Thing",
+            "alternateName": "State Street SPDR Dow Jones Global Real Estate ETF",
+            "name": "RWO"
+          }
+        ],
+        "publisher": {
+          "@id": "https://mystock-note.tistory.com/#org"
+        }
+      },
+      {
+        "@id": "https://mystock-note.tistory.com/#website",
+        "@type": "WebSite",
+        "inLanguage": "ko",
+        "name": "Stock Memo",
+        "publisher": {
+          "@id": "https://mystock-note.tistory.com/#org"
+        },
+        "url": "https://mystock-note.tistory.com/"
+      },
+      {
+        "@id": "https://mystock-note.tistory.com/#org",
+        "@type": "Organization",
+        "name": "Stock Memo",
+        "url": "https://mystock-note.tistory.com/"
+      }
+    ]
+  }
+]
