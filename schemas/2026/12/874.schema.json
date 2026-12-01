@@ -1,0 +1,97 @@
+[
+  {
+    "@context": "http://schema.org",
+    "@type": "BlogPosting",
+    "author": {
+      "@type": "Person",
+      "logo": null,
+      "name": "Blackshoot"
+    },
+    "dateModified": "2026-12-01T00:52:00+09:00",
+    "datePublished": "2026-12-01T00:51:28+09:00",
+    "description": "SKYY·CLOU·WCLD·FCLD 네 클라우드 ETF를 SEC 요약투자설명서로 대조했다. 클라우드 기업 판정 기준과 비중 방식이 점수 비례·시가총액·동일가중·자연어 점수 병용으로 모두 갈리는 지점과 확인 순서를 정리한다.클라우드는 경계가 흐린 테마다. 서버를 빌려주는 기업, 개발 플랫폼을 파는 기업, 구독형 소프트웨어 기업, 데이터센터를 소유한 기업, 장비를 만드는 기업이 모두 '클라우드 수혜'로 불린다. 네 상품은 누구를 클라우드 기업으로 인정하는지와 인정한 기업에 비중을 어떻게 나누는지를 서로 다른 규칙으로 정한다. 같은 이름 아래 사실상 네 개의 다른 포트폴리오가 만들어지는 구조다.네 상품은 어떤 지수를 따르나?지수 제공사도, 클라우드 기업을 판정하는 주체도 모두 다르다. [사실]표 1. 기초지수..",
+    "headline": "클라우드 ETF 비교: SKYY·CLOU·WCLD·FCLD — 누구를 클라우드 기업으로 보고 비중을 어떻게 나누나",
+    "image": {
+      "@type": "ImageObject",
+      "height": "800px",
+      "url": "https://img1.daumcdn.net/thumb/R800x0/?scode=mtistory2&fname=https%3A%2F%2Ft1.daumcdn.net%2Ftistory_admin%2Fstatic%2Fimages%2FopenGraph%2Fopengraph.png",
+      "width": "800px"
+    },
+    "mainEntityOfPage": {
+      "@id": "https://mystock-note.tistory.com/874",
+      "name": null
+    },
+    "publisher": {
+      "@type": "Organization",
+      "logo": {
+        "@type": "ImageObject",
+        "height": "800px",
+        "url": "https://t1.daumcdn.net/tistory_admin/static/images/openGraph/opengraph.png",
+        "width": "800px"
+      },
+      "name": "TISTORY"
+    },
+    "url": "https://mystock-note.tistory.com/874"
+  },
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "BlogPosting",
+        "about": {
+          "@type": "Thing",
+          "alternateName": "First Trust Cloud Computing ETF",
+          "description": "IaaS·PaaS·SaaS 사업 영역 점수에 비례해 비중을 나누는 클라우드 컴퓨팅 ETF",
+          "name": "SKYY"
+        },
+        "articleSection": "미국 ETF",
+        "author": {
+          "@id": "https://mystock-note.tistory.com/#org"
+        },
+        "description": "SKYY·CLOU·WCLD·FCLD 네 클라우드 ETF를 SEC 요약투자설명서로 대조했다. 클라우드 기업 판정 기준과 비중 방식이 점수 비례·시가총액·동일가중·자연어 점수 병용으로 모두 갈리는 지점과 확인 순서를 정리한다.",
+        "headline": "클라우드 ETF 비교: SKYY·CLOU·WCLD·FCLD — 누구를 클라우드 기업으로 보고 비중을 어떻게 나누나",
+        "inLanguage": "ko",
+        "isPartOf": {
+          "@id": "https://mystock-note.tistory.com/#website"
+        },
+        "keywords": "SKYY, CLOU, WCLD, FCLD, 클라우드 ETF, 클라우드 ETF 비교, ISE CTA Cloud Computing, Indxx Global Cloud Computing, BVP Nasdaq Emerging Cloud, 동일가중, SaaS ETF, 미국 ETF 세금",
+        "mentions": [
+          {
+            "@type": "Thing",
+            "alternateName": "Global X Cloud Computing ETF",
+            "name": "CLOU"
+          },
+          {
+            "@type": "Thing",
+            "alternateName": "WisdomTree Cloud Computing Fund",
+            "name": "WCLD"
+          },
+          {
+            "@type": "Thing",
+            "alternateName": "Fidelity Cloud Computing ETF",
+            "name": "FCLD"
+          }
+        ],
+        "publisher": {
+          "@id": "https://mystock-note.tistory.com/#org"
+        }
+      },
+      {
+        "@id": "https://mystock-note.tistory.com/#website",
+        "@type": "WebSite",
+        "inLanguage": "ko",
+        "name": "Stock Memo",
+        "publisher": {
+          "@id": "https://mystock-note.tistory.com/#org"
+        },
+        "url": "https://mystock-note.tistory.com/"
+      },
+      {
+        "@id": "https://mystock-note.tistory.com/#org",
+        "@type": "Organization",
+        "name": "Stock Memo",
+        "url": "https://mystock-note.tistory.com/"
+      }
+    ]
+  }
+]
