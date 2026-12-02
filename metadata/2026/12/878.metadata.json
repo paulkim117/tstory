@@ -1,0 +1,20 @@
+{
+  "backup_date": "2026-12-02",
+  "body_html_length": 6560,
+  "canonical_url": "https://mystock-note.tistory.com/878",
+  "content_hash": "ab3440631d58a3cd7c5a6ee85f8c8892c999d18b266c7fe06b38f1f4caedfec1",
+  "json_ld_count": 2,
+  "meta_description": "EMOT·FCFY 두 S&P 500 팩터 ETF를 SEC 요약투자설명서와 보충서로 대조했다. 정량 점수로 재는 경제적 해자, 섹터 비중을 고정한 잉여현금흐름 선별, 동일가중과 현금흐름 가중, 분산 분류 변경까지 확인 순서를 정리한다.두 상품은 모두 S&P 500에서 출발해 S&P Dow Jones Indices가 만든 지수를 따르고, 같은 운용사(First Trust)가 운용하며, 반기마다 재구성된다. 공통점은 여기까지다. EMOT는 경쟁우위가 오래가는 기업을 숫자로 찾아 50종목을 같은 비중으로 담고, FCFY는 섹터마다 현금을 많이 버는 기업을 찾되 섹터 비중은 S&P 500과 똑같이 맞춘다. 하나는 섹터를 신경 쓰지 않고, 하나는 섹터를 고정한다.두 상품은 어떤 지수를 따르나?표 1. 기초지수와 기..",
+  "modified_time": "2026-12-02T00:11:13+09:00",
+  "notes": [
+    "본문 regex 패턴 선택: <div\\b[^>]*class=[\\\"'][^\\\"']*contents_style[^\\\"']*[\\\"'][^>]*>(.*?)</div>"
+  ],
+  "og_description": "EMOT·FCFY 두 S&P 500 팩터 ETF를 SEC 요약투자설명서와 보충서로 대조했다. 정량 점수로 재는 경제적 해자, 섹터 비중을 고정한 잉여현금흐름 선별, 동일가중과 현금흐름 가중, 분산 분류 변경까지 확인 순서를 정리한다.두 상품은 모두 S&P 500에서 출발해 S&P Dow Jones Indices가 만든 지수를 따르고, 같은 운용사(First Trust)가 운용하며, 반기마다 재구성된다. 공통점은 여기까지다. EMOT는 경쟁우위가 오래가는 기업을 숫자로 찾아 50종목을 같은 비중으로 담고, FCFY는 섹터마다 현금을 많이 버는 기업을 찾되 섹터 비중은 S&P 500과 똑같이 맞춘다. 하나는 섹터를 신경 쓰지 않고, 하나는 섹터를 고정한다.두 상품은 어떤 지수를 따르나?표 1. 기초지수와 기..",
+  "og_title": "S&P 500 팩터 ETF 비교: EMOT·FCFY — 숫자로 재는 해자와 섹터를 고정한 현금흐름",
+  "post_id": "878",
+  "published_time": "2026-12-02T00:10:38+09:00",
+  "source": "tistory_public_html",
+  "status": "published",
+  "title": "S&P 500 팩터 ETF 비교: EMOT·FCFY — 숫자로 재는 해자와 섹터를 고정한 현금흐름",
+  "url": "https://mystock-note.tistory.com/878"
+}

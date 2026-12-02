@@ -1,0 +1,20 @@
+{
+  "backup_date": "2026-12-02",
+  "body_html_length": 6511,
+  "canonical_url": "https://mystock-note.tistory.com/880",
+  "content_hash": "6bb79792ee4dc46eabf26a9682b3be3892a30888cc32742d5e90c5230ff254f3",
+  "json_ld_count": 2,
+  "meta_description": "QWLD를 SEC 요약투자설명서로 확인했다. 가치·최소변동성·퀄리티 지수를 각각 3분의 1씩 합치는 구조, 세 지수의 종목을 모두 담아 1,321종목이 되는 이유, 중복 편입 종목의 비중 처리와 확인 순서를 정리한다.팩터 ETF를 여러 개 사서 섞는 대신 한 상품으로 끝내고 싶다는 생각은 자연스럽다. QWLD는 그 발상을 지수 단계에서 구현한 상품이다. 다만 방식이 특이하다. 하나의 지수 안에서 여러 지표를 점수로 합치는 것이 아니라, 이미 완성된 팩터 지수 세 개를 그대로 가져와 3분의 1씩 섞는다. 이 차이가 종목 수와 비중 구조를 바꾼다.QWLD는 무엇을 추종하나?표 1. 기본 구조항목문서상 내용기초지수MSCI World Factor Mix A-Series Index지수 제공사MSCI(운용사와 무관..",
+  "modified_time": "2026-12-02T02:12:00+09:00",
+  "notes": [
+    "본문 regex 패턴 선택: <div\\b[^>]*class=[\\\"'][^\\\"']*contents_style[^\\\"']*[\\\"'][^>]*>(.*?)</div>"
+  ],
+  "og_description": "QWLD를 SEC 요약투자설명서로 확인했다. 가치·최소변동성·퀄리티 지수를 각각 3분의 1씩 합치는 구조, 세 지수의 종목을 모두 담아 1,321종목이 되는 이유, 중복 편입 종목의 비중 처리와 확인 순서를 정리한다.팩터 ETF를 여러 개 사서 섞는 대신 한 상품으로 끝내고 싶다는 생각은 자연스럽다. QWLD는 그 발상을 지수 단계에서 구현한 상품이다. 다만 방식이 특이하다. 하나의 지수 안에서 여러 지표를 점수로 합치는 것이 아니라, 이미 완성된 팩터 지수 세 개를 그대로 가져와 3분의 1씩 섞는다. 이 차이가 종목 수와 비중 구조를 바꾼다.QWLD는 무엇을 추종하나?표 1. 기본 구조항목문서상 내용기초지수MSCI World Factor Mix A-Series Index지수 제공사MSCI(운용사와 무관..",
+  "og_title": "QWLD ETF란? 가치·최소변동성·퀄리티 지수를 3분의 1씩 합치는 구조",
+  "post_id": "880",
+  "published_time": "2026-12-02T02:11:30+09:00",
+  "source": "tistory_public_html",
+  "status": "published",
+  "title": "QWLD ETF란? 가치·최소변동성·퀄리티 지수를 3분의 1씩 합치는 구조",
+  "url": "https://mystock-note.tistory.com/880"
+}

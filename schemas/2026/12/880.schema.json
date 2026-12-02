@@ -1,0 +1,86 @@
+[
+  {
+    "@context": "http://schema.org",
+    "@type": "BlogPosting",
+    "author": {
+      "@type": "Person",
+      "logo": null,
+      "name": "Blackshoot"
+    },
+    "dateModified": "2026-12-02T02:12:00+09:00",
+    "datePublished": "2026-12-02T02:11:30+09:00",
+    "description": "QWLD를 SEC 요약투자설명서로 확인했다. 가치·최소변동성·퀄리티 지수를 각각 3분의 1씩 합치는 구조, 세 지수의 종목을 모두 담아 1,321종목이 되는 이유, 중복 편입 종목의 비중 처리와 확인 순서를 정리한다.팩터 ETF를 여러 개 사서 섞는 대신 한 상품으로 끝내고 싶다는 생각은 자연스럽다. QWLD는 그 발상을 지수 단계에서 구현한 상품이다. 다만 방식이 특이하다. 하나의 지수 안에서 여러 지표를 점수로 합치는 것이 아니라, 이미 완성된 팩터 지수 세 개를 그대로 가져와 3분의 1씩 섞는다. 이 차이가 종목 수와 비중 구조를 바꾼다.QWLD는 무엇을 추종하나?표 1. 기본 구조항목문서상 내용기초지수MSCI World Factor Mix A-Series Index지수 제공사MSCI(운용사와 무관..",
+    "headline": "QWLD ETF란? 가치·최소변동성·퀄리티 지수를 3분의 1씩 합치는 구조",
+    "image": {
+      "@type": "ImageObject",
+      "height": "800px",
+      "url": "https://img1.daumcdn.net/thumb/R800x0/?scode=mtistory2&fname=https%3A%2F%2Ft1.daumcdn.net%2Ftistory_admin%2Fstatic%2Fimages%2FopenGraph%2Fopengraph.png",
+      "width": "800px"
+    },
+    "mainEntityOfPage": {
+      "@id": "https://mystock-note.tistory.com/880",
+      "name": null
+    },
+    "publisher": {
+      "@type": "Organization",
+      "logo": {
+        "@type": "ImageObject",
+        "height": "800px",
+        "url": "https://t1.daumcdn.net/tistory_admin/static/images/openGraph/opengraph.png",
+        "width": "800px"
+      },
+      "name": "TISTORY"
+    },
+    "url": "https://mystock-note.tistory.com/880"
+  },
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "BlogPosting",
+        "about": {
+          "@type": "Thing",
+          "alternateName": "State Street SPDR MSCI World StrategicFactors ETF",
+          "description": "MSCI World의 가치·최소변동성·퀄리티 세 팩터 지수를 각 3분의 1로 결합한 지수를 추종하는 선진국 ETF",
+          "name": "QWLD"
+        },
+        "articleSection": "미국 ETF",
+        "author": {
+          "@id": "https://mystock-note.tistory.com/#org"
+        },
+        "description": "QWLD를 SEC 요약투자설명서로 확인했다. 가치·최소변동성·퀄리티 지수를 각각 3분의 1씩 합치는 구조, 세 지수의 종목을 모두 담아 1,321종목이 되는 이유, 중복 편입 종목의 비중 처리와 확인 순서를 정리한다.",
+        "headline": "QWLD ETF란? 가치·최소변동성·퀄리티 지수를 3분의 1씩 합치는 구조",
+        "inLanguage": "ko",
+        "isPartOf": {
+          "@id": "https://mystock-note.tistory.com/#website"
+        },
+        "keywords": "QWLD, 팩터 ETF, 멀티팩터 ETF, MSCI World Factor Mix, 가치 팩터, 최소변동성, 퀄리티 팩터, 선진국 ETF, 한국 제외, 비분산형, 미국 ETF 세금",
+        "mentions": [
+          {
+            "@type": "Thing",
+            "name": "MSCI World Factor Mix A-Series Index"
+          }
+        ],
+        "publisher": {
+          "@id": "https://mystock-note.tistory.com/#org"
+        }
+      },
+      {
+        "@id": "https://mystock-note.tistory.com/#website",
+        "@type": "WebSite",
+        "inLanguage": "ko",
+        "name": "Stock Memo",
+        "publisher": {
+          "@id": "https://mystock-note.tistory.com/#org"
+        },
+        "url": "https://mystock-note.tistory.com/"
+      },
+      {
+        "@id": "https://mystock-note.tistory.com/#org",
+        "@type": "Organization",
+        "name": "Stock Memo",
+        "url": "https://mystock-note.tistory.com/"
+      }
+    ]
+  }
+]

@@ -1,0 +1,87 @@
+[
+  {
+    "@context": "http://schema.org",
+    "@type": "BlogPosting",
+    "author": {
+      "@type": "Person",
+      "logo": null,
+      "name": "Blackshoot"
+    },
+    "dateModified": "2026-12-02T00:11:13+09:00",
+    "datePublished": "2026-12-02T00:10:38+09:00",
+    "description": "EMOT·FCFY 두 S&P 500 팩터 ETF를 SEC 요약투자설명서와 보충서로 대조했다. 정량 점수로 재는 경제적 해자, 섹터 비중을 고정한 잉여현금흐름 선별, 동일가중과 현금흐름 가중, 분산 분류 변경까지 확인 순서를 정리한다.두 상품은 모두 S&P 500에서 출발해 S&P Dow Jones Indices가 만든 지수를 따르고, 같은 운용사(First Trust)가 운용하며, 반기마다 재구성된다. 공통점은 여기까지다. EMOT는 경쟁우위가 오래가는 기업을 숫자로 찾아 50종목을 같은 비중으로 담고, FCFY는 섹터마다 현금을 많이 버는 기업을 찾되 섹터 비중은 S&P 500과 똑같이 맞춘다. 하나는 섹터를 신경 쓰지 않고, 하나는 섹터를 고정한다.두 상품은 어떤 지수를 따르나?표 1. 기초지수와 기..",
+    "headline": "S&P 500 팩터 ETF 비교: EMOT·FCFY — 숫자로 재는 해자와 섹터를 고정한 현금흐름",
+    "image": {
+      "@type": "ImageObject",
+      "height": "800px",
+      "url": "https://img1.daumcdn.net/thumb/R800x0/?scode=mtistory2&fname=https%3A%2F%2Ft1.daumcdn.net%2Ftistory_admin%2Fstatic%2Fimages%2FopenGraph%2Fopengraph.png",
+      "width": "800px"
+    },
+    "mainEntityOfPage": {
+      "@id": "https://mystock-note.tistory.com/878",
+      "name": null
+    },
+    "publisher": {
+      "@type": "Organization",
+      "logo": {
+        "@type": "ImageObject",
+        "height": "800px",
+        "url": "https://t1.daumcdn.net/tistory_admin/static/images/openGraph/opengraph.png",
+        "width": "800px"
+      },
+      "name": "TISTORY"
+    },
+    "url": "https://mystock-note.tistory.com/878"
+  },
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "BlogPosting",
+        "about": {
+          "@type": "Thing",
+          "alternateName": "First Trust S&P 500 Economic Moat ETF",
+          "description": "매출총이익률·ROIC·시장점유율 합성 점수로 S&P 500에서 50종목을 골라 동일가중하는 ETF",
+          "name": "EMOT"
+        },
+        "articleSection": "미국 ETF",
+        "author": {
+          "@id": "https://mystock-note.tistory.com/#org"
+        },
+        "description": "EMOT·FCFY 두 S&P 500 팩터 ETF를 SEC 요약투자설명서와 보충서로 대조했다. 정량 점수로 재는 경제적 해자, 섹터 비중을 고정한 잉여현금흐름 선별, 동일가중과 현금흐름 가중, 분산 분류 변경까지 확인 순서를 정리한다.",
+        "headline": "S&P 500 팩터 ETF 비교: EMOT·FCFY — 숫자로 재는 해자와 섹터를 고정한 현금흐름",
+        "inLanguage": "ko",
+        "isPartOf": {
+          "@id": "https://mystock-note.tistory.com/#website"
+        },
+        "keywords": "EMOT, FCFY, 경제적 해자 ETF, 잉여현금흐름 ETF, S&P 500 Economic Moat Index, S&P 500 Sector-Neutral FCF Index, 섹터 중립, 동일가중, 팩터 ETF, 분산형, 미국 ETF 세금",
+        "mentions": [
+          {
+            "@type": "Thing",
+            "alternateName": "First Trust S&P 500 Diversified Free Cash Flow ETF",
+            "name": "FCFY"
+          }
+        ],
+        "publisher": {
+          "@id": "https://mystock-note.tistory.com/#org"
+        }
+      },
+      {
+        "@id": "https://mystock-note.tistory.com/#website",
+        "@type": "WebSite",
+        "inLanguage": "ko",
+        "name": "Stock Memo",
+        "publisher": {
+          "@id": "https://mystock-note.tistory.com/#org"
+        },
+        "url": "https://mystock-note.tistory.com/"
+      },
+      {
+        "@id": "https://mystock-note.tistory.com/#org",
+        "@type": "Organization",
+        "name": "Stock Memo",
+        "url": "https://mystock-note.tistory.com/"
+      }
+    ]
+  }
+]

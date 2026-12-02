@@ -1,0 +1,20 @@
+{
+  "backup_date": "2026-12-02",
+  "body_html_length": 6210,
+  "canonical_url": "https://mystock-note.tistory.com/881",
+  "content_hash": "90386163a6a83f4ef1552c430927accc82d05548b5017edbb426c93fc2f238cd",
+  "json_ld_count": 2,
+  "meta_description": "EKG를 SEC 요약투자설명서로 확인했다. 벤처캐피털이 편입 기업을 분류한다는 점, 문서가 열거한 디지털 헬스 7개 범주, 편입 유지와 신규 편입에 다른 매출 성장률을 요구하는 구조와 확인 순서를 정리한다.지수 ETF에서 '누가 기업을 분류하는가'는 대체로 정해져 있다. GICS 같은 표준 분류 체계, 지수 제공사, 또는 산업 협회가 맡는다. EKG는 여기서 벗어난다. 이 상품이 추종하는 지수에서 어떤 기업이 디지털 헬스 기업인지를 정하는 주체는 벤처캐피털 회사다. 지수 제공사도, 표준 분류 체계도 아니다.EKG는 무엇을 추종하나?표 1. 기본 구조항목문서상 내용기초지수Nasdaq Lux Health Tech Index지수 제공사Nasdaq기업 분류 주체Lux Capital(제품·서비스 분석에 근거한 분..",
+  "modified_time": "2026-12-02T03:04:01+09:00",
+  "notes": [
+    "본문 regex 패턴 선택: <div\\b[^>]*class=[\\\"'][^\\\"']*contents_style[^\\\"']*[\\\"'][^>]*>(.*?)</div>"
+  ],
+  "og_description": "EKG를 SEC 요약투자설명서로 확인했다. 벤처캐피털이 편입 기업을 분류한다는 점, 문서가 열거한 디지털 헬스 7개 범주, 편입 유지와 신규 편입에 다른 매출 성장률을 요구하는 구조와 확인 순서를 정리한다.지수 ETF에서 '누가 기업을 분류하는가'는 대체로 정해져 있다. GICS 같은 표준 분류 체계, 지수 제공사, 또는 산업 협회가 맡는다. EKG는 여기서 벗어난다. 이 상품이 추종하는 지수에서 어떤 기업이 디지털 헬스 기업인지를 정하는 주체는 벤처캐피털 회사다. 지수 제공사도, 표준 분류 체계도 아니다.EKG는 무엇을 추종하나?표 1. 기본 구조항목문서상 내용기초지수Nasdaq Lux Health Tech Index지수 제공사Nasdaq기업 분류 주체Lux Capital(제품·서비스 분석에 근거한 분..",
+  "og_title": "EKG ETF란? 벤처캐피털이 디지털 헬스 기업을 분류하는 지수 구조",
+  "post_id": "881",
+  "published_time": "2026-12-02T03:03:30+09:00",
+  "source": "tistory_public_html",
+  "status": "published",
+  "title": "EKG ETF란? 벤처캐피털이 디지털 헬스 기업을 분류하는 지수 구조",
+  "url": "https://mystock-note.tistory.com/881"
+}

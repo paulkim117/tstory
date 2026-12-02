@@ -1,0 +1,87 @@
+[
+  {
+    "@context": "http://schema.org",
+    "@type": "BlogPosting",
+    "author": {
+      "@type": "Person",
+      "logo": null,
+      "name": "Blackshoot"
+    },
+    "dateModified": "2026-12-02T01:12:00+09:00",
+    "datePublished": "2026-12-02T01:11:05+09:00",
+    "description": "PBUS·FLAG 두 미국 주식 ETF를 SEC 요약투자설명서로 대조했다. 유동시총 85%를 덮는 545종목과 점수로 고른 50종목, 미국 매출 50% 요건, 4.5% 상한, 분산 분류가 오갈 수 있다는 조항까지 확인 순서를 정리한다.'미국 대형주에 투자한다'는 같은 문장을 두 상품이 정반대로 구현한다. PBUS는 미국 주식시장의 유동시가총액 85%를 덮는 545종목을 그대로 담고, FLAG는 S&P 500 안에서 점수를 매겨 50종목만 남긴다. 담는 폭이 10배 이상 차이 나는데, 둘 다 '미국 대형주 ETF'로 불린다. 이 글은 두 문서가 각각 무엇을 규칙으로 정해 두었는지 대조한다.두 상품은 어떤 지수를 따르나?표 1. 기초지수와 기본 구조구분PBUSFLAG기초지수MSCI USA IndexS&P 5..",
+    "headline": "미국 대형주 ETF 비교: PBUS·FLAG — 545종목으로 덮을 것인가, 50종목으로 좁힐 것인가",
+    "image": {
+      "@type": "ImageObject",
+      "height": "800px",
+      "url": "https://img1.daumcdn.net/thumb/R800x0/?scode=mtistory2&fname=https%3A%2F%2Ft1.daumcdn.net%2Ftistory_admin%2Fstatic%2Fimages%2FopenGraph%2Fopengraph.png",
+      "width": "800px"
+    },
+    "mainEntityOfPage": {
+      "@id": "https://mystock-note.tistory.com/879",
+      "name": null
+    },
+    "publisher": {
+      "@type": "Organization",
+      "logo": {
+        "@type": "ImageObject",
+        "height": "800px",
+        "url": "https://t1.daumcdn.net/tistory_admin/static/images/openGraph/opengraph.png",
+        "width": "800px"
+      },
+      "name": "TISTORY"
+    },
+    "url": "https://mystock-note.tistory.com/879"
+  },
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "BlogPosting",
+        "about": {
+          "@type": "Thing",
+          "alternateName": "Invesco MSCI USA ETF",
+          "description": "미국 유동시가총액의 약 85%를 덮는 MSCI USA Index를 완전 복제로 추종하는 ETF",
+          "name": "PBUS"
+        },
+        "articleSection": "미국 ETF",
+        "author": {
+          "@id": "https://mystock-note.tistory.com/#org"
+        },
+        "description": "PBUS·FLAG 두 미국 주식 ETF를 SEC 요약투자설명서로 대조했다. 유동시총 85%를 덮는 545종목과 점수로 고른 50종목, 미국 매출 50% 요건, 4.5% 상한, 분산 분류가 오갈 수 있다는 조항까지 확인 순서를 정리한다.",
+        "headline": "미국 대형주 ETF 비교: PBUS·FLAG — 545종목으로 덮을 것인가, 50종목으로 좁힐 것인가",
+        "inLanguage": "ko",
+        "isPartOf": {
+          "@id": "https://mystock-note.tistory.com/#website"
+        },
+        "keywords": "PBUS, FLAG, MSCI USA, S&P 500, 미국 대형주 ETF, 미국 ETF 비교, 유동시가총액 커버리지, 미국 매출 요건, 잉여현금흐름 마진, ROIC, 비분산형, 미국 ETF 세금",
+        "mentions": [
+          {
+            "@type": "Thing",
+            "alternateName": "Global X S&P 500 U.S. Market Leaders Top 50 ETF",
+            "name": "FLAG"
+          }
+        ],
+        "publisher": {
+          "@id": "https://mystock-note.tistory.com/#org"
+        }
+      },
+      {
+        "@id": "https://mystock-note.tistory.com/#website",
+        "@type": "WebSite",
+        "inLanguage": "ko",
+        "name": "Stock Memo",
+        "publisher": {
+          "@id": "https://mystock-note.tistory.com/#org"
+        },
+        "url": "https://mystock-note.tistory.com/"
+      },
+      {
+        "@id": "https://mystock-note.tistory.com/#org",
+        "@type": "Organization",
+        "name": "Stock Memo",
+        "url": "https://mystock-note.tistory.com/"
+      }
+    ]
+  }
+]
