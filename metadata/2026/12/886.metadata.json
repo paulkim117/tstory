@@ -1,0 +1,20 @@
+{
+  "backup_date": "2026-12-03",
+  "body_html_length": 5680,
+  "canonical_url": "https://mystock-note.tistory.com/886",
+  "content_hash": "28b692110074e9051fad07330d509b34554e42172813c224ac556e19bbdcc605",
+  "json_ld_count": 2,
+  "meta_description": "IYF·IYE 두 미국 섹터 ETF를 SEC 요약투자설명서로 대조했다. 같은 시리즈인데 캡 규격이 두 가지인 이유, 1940년법 기준과 세법 기준의 차이, 분기 사이에도 작동하는 일간 감시 조항과 확인 순서를 정리한다.섹터 ETF에는 한 종목이 지나치게 커지지 않도록 하는 상한이 붙는다. 그런데 같은 운용사의 같은 시리즈 안에서도 그 규격이 갈린다. IYF는 종목당 15%, IYE는 22.5%다. 상한을 넘은 종목들의 합계 한도도 22.5%와 45%로 두 배 차이가 난다. 왜 같은 시리즈가 두 벌의 규칙을 쓰는지가 이 글의 주제다.두 상품은 어떤 지수를 따르나?표 1. 기본 구조구분IYFIYE기초지수Russell 1000 Financials 40 Act 15/22.5 Daily Capped IndexRu..",
+  "modified_time": "2026-12-04T00:56:00+09:00",
+  "notes": [
+    "본문 regex 패턴 선택: <div\\b[^>]*class=[\\\"'][^\\\"']*contents_style[^\\\"']*[\\\"'][^>]*>(.*?)</div>"
+  ],
+  "og_description": "IYF·IYE 두 미국 섹터 ETF를 SEC 요약투자설명서로 대조했다. 같은 시리즈인데 캡 규격이 두 가지인 이유, 1940년법 기준과 세법 기준의 차이, 분기 사이에도 작동하는 일간 감시 조항과 확인 순서를 정리한다.섹터 ETF에는 한 종목이 지나치게 커지지 않도록 하는 상한이 붙는다. 그런데 같은 운용사의 같은 시리즈 안에서도 그 규격이 갈린다. IYF는 종목당 15%, IYE는 22.5%다. 상한을 넘은 종목들의 합계 한도도 22.5%와 45%로 두 배 차이가 난다. 왜 같은 시리즈가 두 벌의 규칙을 쓰는지가 이 글의 주제다.두 상품은 어떤 지수를 따르나?표 1. 기본 구조구분IYFIYE기초지수Russell 1000 Financials 40 Act 15/22.5 Daily Capped IndexRu..",
+  "og_title": "미국 섹터 ETF 비교: IYF·IYE — 같은 시리즈인데 종목 상한이 15%와 22.5%로 갈리는 이유",
+  "post_id": "886",
+  "published_time": "2026-12-04T00:55:36+09:00",
+  "source": "tistory_public_html",
+  "status": "published",
+  "title": "미국 섹터 ETF 비교: IYF·IYE — 같은 시리즈인데 종목 상한이 15%와 22.5%로 갈리는 이유",
+  "url": "https://mystock-note.tistory.com/886"
+}

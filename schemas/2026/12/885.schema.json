@@ -1,0 +1,86 @@
+[
+  {
+    "@context": "http://schema.org",
+    "@type": "BlogPosting",
+    "author": {
+      "@type": "Person",
+      "logo": null,
+      "name": "Blackshoot"
+    },
+    "dateModified": "2026-12-03T03:05:00+09:00",
+    "datePublished": "2026-12-03T03:04:47+09:00",
+    "description": "EMC를 SEC 요약투자설명서로 확인했다. 지수 없이 운용사가 소비 수혜 기업을 고르는 구조, 어느 나라 기업인지 판정하는 경제적 연계 4조건, 국가·섹터 상한과 목표 종목 수로 남긴 규칙까지 확인 순서를 정리한다.'신흥국 소비'를 담는다는 상품은 소비재 섹터를 떠올리게 한다. EMC는 그렇게 만들어지지 않았다. 이 상품의 문서는 소비 증가의 수혜를 직접과 간접을 모두 포함해 본다고 적고, 편입 가능 업종에 금융·정보기술·헬스케어·통신을 함께 열거한다. 섹터로 자르지 않고 수혜 경로로 자르는 설계다. 추종하는 지수도 없다.EMC는 어떻게 운용되나?표 1. 기본 구조항목문서상 내용운용 방식액티브. 추종 지수 없음운용사Global X Management Company하위 자문사Mirae Asset Globa..",
+    "headline": "EMC ETF란? 신흥국 소비 수혜를 섹터가 아닌 경로로 정의하는 액티브 구조",
+    "image": {
+      "@type": "ImageObject",
+      "height": "800px",
+      "url": "https://img1.daumcdn.net/thumb/R800x0/?scode=mtistory2&fname=https%3A%2F%2Ft1.daumcdn.net%2Ftistory_admin%2Fstatic%2Fimages%2FopenGraph%2Fopengraph.png",
+      "width": "800px"
+    },
+    "mainEntityOfPage": {
+      "@id": "https://mystock-note.tistory.com/885",
+      "name": null
+    },
+    "publisher": {
+      "@type": "Organization",
+      "logo": {
+        "@type": "ImageObject",
+        "height": "800px",
+        "url": "https://t1.daumcdn.net/tistory_admin/static/images/openGraph/opengraph.png",
+        "width": "800px"
+      },
+      "name": "TISTORY"
+    },
+    "url": "https://mystock-note.tistory.com/885"
+  },
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "BlogPosting",
+        "about": {
+          "@type": "Thing",
+          "alternateName": "Global X Emerging Markets Great Consumer ETF",
+          "description": "신흥국 소비 증가의 직접·간접 수혜 기업을 상향식으로 고르는 액티브 ETF",
+          "name": "EMC"
+        },
+        "articleSection": "미국 ETF",
+        "author": {
+          "@id": "https://mystock-note.tistory.com/#org"
+        },
+        "description": "EMC를 SEC 요약투자설명서로 확인했다. 지수 없이 운용사가 소비 수혜 기업을 고르는 구조, 어느 나라 기업인지 판정하는 경제적 연계 4조건, 국가·섹터 상한과 목표 종목 수로 남긴 규칙까지 확인 순서를 정리한다.",
+        "headline": "EMC ETF란? 신흥국 소비 수혜를 섹터가 아닌 경로로 정의하는 액티브 구조",
+        "inLanguage": "ko",
+        "isPartOf": {
+          "@id": "https://mystock-note.tistory.com/#website"
+        },
+        "keywords": "EMC, 신흥국 소비 ETF, 액티브 ETF, 경제적 연계, 신흥국 ETF, 중국 A주, 스톡커넥트, 소비 테마, Global X, 미국 ETF 세금",
+        "mentions": [
+          {
+            "@type": "Thing",
+            "name": "Mirae Asset Global Investments (Hong Kong)"
+          }
+        ],
+        "publisher": {
+          "@id": "https://mystock-note.tistory.com/#org"
+        }
+      },
+      {
+        "@id": "https://mystock-note.tistory.com/#website",
+        "@type": "WebSite",
+        "inLanguage": "ko",
+        "name": "Stock Memo",
+        "publisher": {
+          "@id": "https://mystock-note.tistory.com/#org"
+        },
+        "url": "https://mystock-note.tistory.com/"
+      },
+      {
+        "@id": "https://mystock-note.tistory.com/#org",
+        "@type": "Organization",
+        "name": "Stock Memo",
+        "url": "https://mystock-note.tistory.com/"
+      }
+    ]
+  }
+]

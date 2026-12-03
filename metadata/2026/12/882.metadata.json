@@ -1,0 +1,20 @@
+{
+  "backup_date": "2026-12-03",
+  "body_html_length": 5878,
+  "canonical_url": "https://mystock-note.tistory.com/882",
+  "content_hash": "fe1e5b39c3f80bf53527b3d2a96094b2edcc47f6ed08192b9e45fef7cf2a62cd",
+  "json_ld_count": 2,
+  "meta_description": "XNTK를 SEC 요약투자설명서로 확인했다. 기술 섹터에 임의소비재 일부를 더해 35종목만 남기는 선정 규칙, 매출 조건 3가지 중 하나, 동일가중과 연 1회 재조정, 본사 소재 75% 요건까지 확인 순서를 정리한다.기술주 ETF를 고를 때 대개는 지수가 어느 섹터를 담는지부터 본다. XNTK는 그 질문에 깔끔하게 답하지 않는다. 이 상품의 지수는 기술 섹터에 더해 임의소비재 섹터의 기술 관련 종목까지 모집단에 넣고, 거기서 35종목만 골라 모두 같은 비중으로 담는다. 섹터 경계와 종목 수, 가중 방식이 모두 일반적인 섹터 ETF와 다르다.XNTK는 무엇을 추종하나?표 1. 기본 구조항목문서상 내용기초지수NYSE Technology Index지수 제공사ICE Data Indices(운용사와 무관)구성미국..",
+  "modified_time": "2026-12-03T00:05:12+09:00",
+  "notes": [
+    "본문 regex 패턴 선택: <div\\b[^>]*class=[\\\"'][^\\\"']*contents_style[^\\\"']*[\\\"'][^>]*>(.*?)</div>"
+  ],
+  "og_description": "XNTK를 SEC 요약투자설명서로 확인했다. 기술 섹터에 임의소비재 일부를 더해 35종목만 남기는 선정 규칙, 매출 조건 3가지 중 하나, 동일가중과 연 1회 재조정, 본사 소재 75% 요건까지 확인 순서를 정리한다.기술주 ETF를 고를 때 대개는 지수가 어느 섹터를 담는지부터 본다. XNTK는 그 질문에 깔끔하게 답하지 않는다. 이 상품의 지수는 기술 섹터에 더해 임의소비재 섹터의 기술 관련 종목까지 모집단에 넣고, 거기서 35종목만 골라 모두 같은 비중으로 담는다. 섹터 경계와 종목 수, 가중 방식이 모두 일반적인 섹터 ETF와 다르다.XNTK는 무엇을 추종하나?표 1. 기본 구조항목문서상 내용기초지수NYSE Technology Index지수 제공사ICE Data Indices(운용사와 무관)구성미국..",
+  "og_title": "XNTK ETF란? 기술주 35종목 동일가중, 임의소비재까지 담는 지수 구조",
+  "post_id": "882",
+  "published_time": "2026-12-03T00:03:49+09:00",
+  "source": "tistory_public_html",
+  "status": "published",
+  "title": "XNTK ETF란? 기술주 35종목 동일가중, 임의소비재까지 담는 지수 구조",
+  "url": "https://mystock-note.tistory.com/882"
+}
