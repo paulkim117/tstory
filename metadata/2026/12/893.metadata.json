@@ -1,0 +1,23 @@
+{
+  "backup_date": "2026-12-05",
+  "body_html_length": 8156,
+  "canonical_url": "https://mystock-note.tistory.com/893",
+  "content_hash": "7cb3c35ae2946b03db51168a953113237c335e06b88d03de8901531cd4268d90",
+  "json_ld_count": 1,
+  "meta_description": "ETF 지수는 기업의 국적을 한 가지 기준으로 정하지 않습니다. 열거된 기준 중 하나만 충족하면 되는 방식과 여러 요인을 종합해 지수사가 판단하는 방식을 미국 ETF 설명서 원문으로 대조하고, 국적을 아예 묻지 않는 상장지 방식과의 차이와 확인 순서를 정리했습니다. 같은 \"중국 기업\", \"이스라엘 기업\"이라는 말도 어떤 판정 방식을 쓰느냐에 따라 담기는 회사의 범위가 달라집니다.기업의 국적은 왜 한 가지로 정해지지 않나요?한 회사가 법인을 세운 나라, 본사를 둔 나라, 돈을 버는 나라, 주식이 거래되는 나라가 서로 다를 수 있기 때문입니다. 역외에 지주회사를 두고 본국에서 사업하는 회사, 해외 거래소에만 상장한 회사가 대표적입니다.그래서 국가 ETF와 지역 ETF의 설명서는 \"어느 나라 기업인가\"를 정하..",
+  "modified_time": "2026-12-05T03:52:00+09:00",
+  "notes": [
+    "본문 regex 패턴 선택: <div\\b[^>]*class=[\\\"'][^\\\"']*contents_style[^\\\"']*[\\\"'][^>]*>(.*?)</div>",
+    {
+      "invalid_json_ld_raw": "{\"@context\":\"http://schema.org\",\"@type\":\"BlogPosting\",\"mainEntityOfPage\":{\"@id\":\"https://mystock-note.tistory.com/893\",\"name\":null},\"url\":\"https://mystock-note.tistory.com/893\",\"headline\":\"ETF 지수는 기업 국적을 어떻게 정하나 — 상장지·열거 기준·종합 판단 3유형 비교\",\"description\":\"ETF 지수는 기업의 국적을 한 가지 기준으로 정하지 않습니다. 열거된 기준 중 하나만 충족하면 되는 방식과 여러 요인을 종합해 지수사가 판단하는 방식을 미국 ETF 설명서 원문으로 대조하고, 국적을 아예 묻지 않는 상장지 방식과의 차이와 확인 순서를 정리했습니다. 같은 \"중국 기업\", \"이스라엘 기업\"이라는 말도 어떤 판정 방식을 쓰느냐에 따라 담기는 회사의 범위가 달라집니다.기업의 국적은 왜 한 가지로 정해지지 않나요?한 회사가 법인을 세운 나라, 본사를 둔 나라, 돈을 버는 나라, 주식이 거래되는 나라가 서로 다를 수 있기 때문입니다. 역외에 지주회사를 두고 본국에서 사업하는 회사, 해외 거래소에만 상장한 회사가 대표적입니다.그래서 국가 ETF와 지역 ETF의 설명서는 \"어느 나라 기업인가\"를 정하..\",\"author\":{\"@type\":\"Person\",\"name\":\"Blackshoot\",\"logo\":null},\"image\":{\"@type\":\"ImageObject\",\"url\":\"https://img1.daumcdn.net/thumb/R800x0/?scode=mtistory2&fname=https%3A%2F%2Ft1.daumcdn.net%2Ftistory_admin%2Fstatic%2Fimages%2FopenGraph%2Fopengraph.png\",\"width\":\"800px\",\"height\":\"800px\"},\"datePublished\":\"2026-12-05T03:51:37+09:00\",\"dateModified\":\"2026-12-05T03:52:00+09:00\",\"publisher\":{\"@type\":\"Organization\",\"name\":\"TISTORY\",\"logo\":{\"@type\":\"ImageObject\",\"url\":\"https://t1.daumcdn.net/tistory_admin/static/images/openGraph/opengraph.png\",\"width\":\"800px\",\"height\":\"800px\"}}}"
+    }
+  ],
+  "og_description": "ETF 지수는 기업의 국적을 한 가지 기준으로 정하지 않습니다. 열거된 기준 중 하나만 충족하면 되는 방식과 여러 요인을 종합해 지수사가 판단하는 방식을 미국 ETF 설명서 원문으로 대조하고, 국적을 아예 묻지 않는 상장지 방식과의 차이와 확인 순서를 정리했습니다. 같은 \"중국 기업\", \"이스라엘 기업\"이라는 말도 어떤 판정 방식을 쓰느냐에 따라 담기는 회사의 범위가 달라집니다.기업의 국적은 왜 한 가지로 정해지지 않나요?한 회사가 법인을 세운 나라, 본사를 둔 나라, 돈을 버는 나라, 주식이 거래되는 나라가 서로 다를 수 있기 때문입니다. 역외에 지주회사를 두고 본국에서 사업하는 회사, 해외 거래소에만 상장한 회사가 대표적입니다.그래서 국가 ETF와 지역 ETF의 설명서는 \"어느 나라 기업인가\"를 정하..",
+  "og_title": "ETF 지수는 기업 국적을 어떻게 정하나 — 상장지·열거 기준·종합 판단 3유형 비교",
+  "post_id": "893",
+  "published_time": "2026-12-05T03:51:37+09:00",
+  "source": "tistory_public_html",
+  "status": "published",
+  "title": "ETF 지수는 기업 국적을 어떻게 정하나 — 상장지·열거 기준·종합 판단 3유형 비교",
+  "url": "https://mystock-note.tistory.com/893"
+}
