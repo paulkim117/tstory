@@ -1,0 +1,74 @@
+[
+  {
+    "@context": "http://schema.org",
+    "@type": "BlogPosting",
+    "author": {
+      "@type": "Person",
+      "logo": null,
+      "name": "Blackshoot"
+    },
+    "dateModified": "2026-12-06T00:52:00+09:00",
+    "datePublished": "2026-12-06T00:51:59+09:00",
+    "description": "ETF 기초지수의 규칙이 서로 부딪칠 때 어느 쪽이 먼저 양보하는지를 미국 ETF 설명서 원문으로 대조했습니다. 양보 순서형, 편입 문턱을 낮추는 문턱 완화형, 여러 상한을 한꺼번에 적용하는 동시 적용형으로 나눠 정리했습니다. 평소에는 보이지 않다가 규칙이 충돌하는 순간 상품의 성격을 바꾸는 조항을 설명서 어디서 찾는지도 함께 다룹니다.지수 규칙이 서로 부딪친다는 건 무슨 뜻인가요?지수는 보통 목표 조건(탄소 감축, 품질 점수 등)과 분산 조건(국가·섹터·종목 상한), 규모 조건(최소 종목 수, 시가총액 문턱)을 함께 둡니다. 시장 상황에 따라 모든 조건을 동시에 만족하는 포트폴리오가 존재하지 않을 수 있습니다.이때 지수가 어떻게 행동하는지를 적어 둔 조항이 있습니다. 대조한 문서에서는 세 가지 방식이 ..",
+    "headline": "ETF 지수 규칙이 충돌하면 무엇이 먼저 포기되나 — 양보 순서·문턱 완화·동시 적용 3유형 비교",
+    "image": {
+      "@type": "ImageObject",
+      "height": "800px",
+      "url": "https://img1.daumcdn.net/thumb/R800x0/?scode=mtistory2&fname=https%3A%2F%2Ft1.daumcdn.net%2Ftistory_admin%2Fstatic%2Fimages%2FopenGraph%2Fopengraph.png",
+      "width": "800px"
+    },
+    "mainEntityOfPage": {
+      "@id": "https://mystock-note.tistory.com/894",
+      "name": null
+    },
+    "publisher": {
+      "@type": "Organization",
+      "logo": {
+        "@type": "ImageObject",
+        "height": "800px",
+        "url": "https://t1.daumcdn.net/tistory_admin/static/images/openGraph/opengraph.png",
+        "width": "800px"
+      },
+      "name": "TISTORY"
+    },
+    "url": "https://mystock-note.tistory.com/894"
+  },
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "BlogPosting",
+        "articleSection": "ETF 지수 구조",
+        "author": {
+          "@id": "https://mystock-note.tistory.com/#org"
+        },
+        "description": "ETF 기초지수의 규칙이 서로 부딪칠 때 어느 쪽이 먼저 양보하는지를 미국 ETF 설명서 원문으로 대조했습니다. 양보 순서형, 편입 문턱을 낮추는 문턱 완화형, 여러 상한을 한꺼번에 적용하는 동시 적용형으로 나눠 정리했습니다.",
+        "headline": "ETF 지수 규칙이 충돌하면 무엇이 먼저 포기되나 — 양보 순서·문턱 완화·동시 적용 3유형 비교",
+        "inLanguage": "ko",
+        "isPartOf": {
+          "@id": "https://mystock-note.tistory.com/#website"
+        },
+        "keywords": "ETF 지수 규칙, 제약 충돌, 섹터 상한, 국가 상한, 최소 종목 수, 시가총액 문턱 완화, 기후 지수 제약, 최적화 지수, 비중 재배분, ETF 설명서",
+        "publisher": {
+          "@id": "https://mystock-note.tistory.com/#org"
+        }
+      },
+      {
+        "@id": "https://mystock-note.tistory.com/#website",
+        "@type": "WebSite",
+        "inLanguage": "ko",
+        "name": "Stock Memo",
+        "publisher": {
+          "@id": "https://mystock-note.tistory.com/#org"
+        },
+        "url": "https://mystock-note.tistory.com/"
+      },
+      {
+        "@id": "https://mystock-note.tistory.com/#org",
+        "@type": "Organization",
+        "name": "Stock Memo",
+        "url": "https://mystock-note.tistory.com/"
+      }
+    ]
+  }
+]

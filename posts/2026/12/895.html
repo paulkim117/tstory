@@ -1,0 +1,261 @@
+<!--
+source: https://mystock-note.tistory.com/895
+backup_date: 2026-12-05
+post_id: 895
+-->
+<p data-ke-size="size16">성장주 지수와 가치주 지수는 경계에 걸린 종목을 서로 다르게 처리합니다. 시가총액을 쪼개 양쪽에 나누는 분할 배정형, 경계 구간을 아예 빼는 중간지대 배제형, 한쪽으로만 보내는 이분법형을 지수 방법론과 미국 ETF 설명서 원문으로 대조했습니다. 같은 "가치" 라벨이라도 <b>경계 처리 방식에 따라 종목 수, 겹침, 가중 방식이 달라지는 이유</b>와 확인 순서를 함께 정리했습니다.</p>
+<h2 data-ke-size="size26">성장과 가치의 경계에 걸린 종목이 왜 문제인가요?</h2>
+<p data-ke-size="size16">스타일 지수는 종목마다 성장 특성과 가치 특성을 점수로 매깁니다. 대부분의 종목은 한쪽 특성이 뚜렷하지 않고 <b>양쪽 점수가 비슷한 중간 지대</b>에 놓입니다. 이 종목들을 어디에 넣느냐가 지수의 모습을 크게 바꿉니다.</p>
+<p data-ke-size="size16">대조한 자료에서 경계 처리 방식은 세 가지였습니다.</p>
+<table data-ke-align="alignLeft"><caption>표 1. 스타일 경계 처리 3유형</caption>
+<thead>
+<tr>
+<th>유형</th>
+<th>중간 지대 종목의 처리</th>
+<th>성장·가치 지수 간 겹침</th>
+<th>확인한 사례</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><b>분할 배정형</b></td>
+<td>시가총액을 쪼개 양쪽에 나눠 배정</td>
+<td>있음</td>
+<td>S&amp;P 스타일 지수(S&amp;P 500 Growth·Value 등)</td>
+</tr>
+<tr>
+<td><b>중간지대 배제형</b></td>
+<td>어느 쪽에도 넣지 않음</td>
+<td>없음</td>
+<td>S&amp;P 퓨어 스타일 지수(RPV 등)</td>
+</tr>
+<tr>
+<td><b>이분법형</b></td>
+<td>각 종목을 성장 또는 가치 한쪽으로만 분류</td>
+<td>없음</td>
+<td>FEX 기초지수(선별 단계)</td>
+</tr>
+</tbody>
+</table>
+<figure>
+<figcaption>출처: S&amp;P Dow Jones Indices 「S&amp;P U.S. Style Indices Methodology」(2026년 6월판, 지수사 문서), 각 ETF의 SEC 제출 요약설명서. 2026-09-16 확인. 유형 이름은 이 글의 분류입니다.</figcaption>
+</figure>
+<p data-ke-size="size16"><b>해석</b>: 셋째 열이 투자자에게 가장 직접적인 차이입니다. 겹침이 있으면 <b>성장 ETF와 가치 ETF를 함께 보유했을 때 같은 회사를 양쪽에서 부분적으로 담게 됩니다.</b> 겹침이 없으면 두 상품은 서로 다른 회사만 담습니다.</p>
+
+
+<h2 data-ke-size="size26">종목을 쪼개 양쪽에 나누는 방식은 어떻게 작동하나요?</h2>
+<p data-ke-size="size16">S&amp;P 스타일 지수 방법론(2026년 6월판)은 다음 순서로 종목을 배정합니다.</p>
+<table data-ke-align="alignLeft"><caption>표 2. S&amp;P 스타일 지수의 분할 배정 절차</caption>
+<thead>
+<tr>
+<th>단계</th>
+<th>방법론 내용</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>1. 점수</td>
+<td>성장 3요인(3년 주당순이익 변화/주가, 3년 주당매출 증가율, 12개월 모멘텀)과 가치 3요인(장부가/주가, 이익/주가, 매출/주가)을 표준화해 각각 평균</td>
+</tr>
+<tr>
+<td>2. 정렬</td>
+<td>모지수 안에서 성장 순위와 가치 순위를 매긴 뒤 <b>성장 순위 ÷ 가치 순위</b>의 비율로 정렬</td>
+</tr>
+<tr>
+<td>3. 바구니</td>
+<td>목록 위쪽에서 시가총액 합계 <b>33%</b>는 성장 바구니, 아래쪽 <b>33%</b>는 가치 바구니</td>
+</tr>
+<tr>
+<td>4. 중간 <b>34%</b></td>
+<td>두 바구니 중심점까지의 거리에 따라 시가총액을 성장·가치로 나눠 배정. 두 비율의 합은 1</td>
+</tr>
+<tr>
+<td>5. 반올림</td>
+<td>한쪽 배정 비율이 0.8 이상이면 그쪽에 100% 배정</td>
+</tr>
+<tr>
+<td>6. 결과</td>
+<td>모지수 전 종목을 포괄하고, 시가총액이 성장·가치에 대략 절반씩 나뉨(강제로 맞추지는 않음)</td>
+</tr>
+</tbody>
+</table>
+<figure>
+<figcaption>출처: S&amp;P Dow Jones Indices 「S&amp;P U.S. Style Indices Methodology」(2026년 6월판). 지수사 방법론 문서이며 SEC 제출 문서가 아닙니다. 2026-09-16 확인.</figcaption>
+</figure>
+<p data-ke-size="size16"><b>해석</b>: 2단계가 눈여겨볼 지점입니다. 종목을 절대 점수가 아니라 <b>두 순위의 비율</b>로 줄 세웁니다. 성장 점수가 높아도 가치 점수도 높으면 목록 가운데로 갑니다. 그리고 4단계 덕분에 경계 종목은 매년 한쪽에서 다른 쪽으로 통째로 넘어가지 않고 <b>비율이 조금씩 바뀝니다.</b> 방법론도 이 배정이 점진적 이동을 허용하고 재구성 때마다 종목이 지수를 들락거리는 것을 막는다고 설명합니다.</p>
+<p data-ke-size="size16">이 방식에서는 "성장 지수 + 가치 지수 = 모지수"가 <b>시가총액 기준으로</b> 성립합니다. 경계 종목은 두 지수에 부분적으로 동시에 들어 있습니다.</p>
+
+
+<h2 data-ke-size="size26">경계 구간을 아예 빼는 방식은 무엇이 다른가요?</h2>
+<p data-ke-size="size16">같은 S&amp;P의 퓨어 스타일 지수는 <b>성장·가치 바구니만</b> 재료로 씁니다. 방법론은 두 지수 사이에 겹치는 종목이 없다고 명시합니다.</p>
+<table data-ke-align="alignLeft"><caption>표 3. 스타일 지수와 퓨어 스타일 지수 비교</caption>
+<thead>
+<tr>
+<th>항목</th>
+<th>스타일 지수</th>
+<th>퓨어 스타일 지수</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>포괄 범위</td>
+<td>모지수 전 종목</td>
+<td>퓨어 스타일 종목만</td>
+</tr>
+<tr>
+<td>중간 지대 34%</td>
+<td>양쪽에 분할 배정</td>
+<td>제외</td>
+</tr>
+<tr>
+<td>바구니 안의 추가 조건</td>
+<td>없음</td>
+<td>해당 스타일 점수가 모지수 평균 + 0.25 초과인 종목만</td>
+</tr>
+<tr>
+<td>가중 방식</td>
+<td>상한 적용 시가총액 가중</td>
+<td><b>스타일 점수 가중</b>(점수 상한 2.0)</td>
+</tr>
+<tr>
+<td>가중치 재설정</td>
+<td>연 1회 재구성, 분기 상한 재가중</td>
+<td>연 1회(12월). 그 사이 비중은 가격 변동을 따름</td>
+</tr>
+</tbody>
+</table>
+<figure>
+<figcaption>출처: S&amp;P Dow Jones Indices 「S&amp;P U.S. Style Indices Methodology」(2026년 6월판). 2026-09-16 확인.</figcaption>
+</figure>
+<p data-ke-size="size16">RPV(Invesco S&amp;P 500 Pure Value ETF)의 요약설명서(2026-08-28자)도 같은 구조를 적습니다. 모지수 전 종목을 담을 수 있는 다른 스타일 지수와 달리, 기초지수가 <b>가치와 성장 특성을 함께 보이는 겹치는 종목을 제외</b>하고 "순수 가치" 특성을 보이는 종목만 담는다고 설명합니다.</p>
+<p data-ke-size="size16"><b>해석</b>: 중간 지대를 빼면 대가가 따릅니다. 셋째 행과 넷째 행처럼 <b>바구니 안에서도 한 번 더 거르고, 비중을 시가총액이 아니라 점수로 정합니다.</b> 그래서 퓨어 스타일 지수는 시가총액이 큰 회사가 크게 담기는 일반 지수와 다른 모습이 됩니다. 스타일을 선명하게 얻는 대신 모지수와의 거리가 멀어지는 구조입니다. <code>[판단]</code></p>
+
+<h2 data-ke-size="size26">한쪽으로만 보내는 방식은 어디에 쓰이나요?</h2>
+<p data-ke-size="size16">FEX의 기초지수(Nasdaq AlphaDEX Large Cap Core Index)는 요약설명서(2025-12-01 제출)에서 성장 요인과 가치 요인으로 순위를 매긴 뒤, <b>각 종목을 가치주 또는 성장주 중 하나로 분류</b>하고 그 분류에 해당하는 순위를 선정 점수로 쓴다고 적습니다.</p>
+<p data-ke-size="size16">이 지수는 성장 지수나 가치 지수가 아니라 둘을 합친 "코어" 지수입니다. 이분법은 <b>최종 상품을 나누는 데가 아니라 종목마다 어떤 잣대로 점수를 매길지 정하는 데</b> 쓰입니다. 가치주로 분류된 종목은 가치 순위로, 성장주로 분류된 종목은 성장 순위로 경쟁합니다.</p>
+<p data-ke-size="size16"><b>해석</b>: 이분법에서는 경계 종목의 운명이 <b>분류 한 번으로 결정됩니다.</b> 분할 배정형처럼 비율이 조금씩 움직이는 완충이 없으므로, 분류가 바뀌면 적용되는 점수 자체가 바뀝니다. 분류 기준의 세부 규칙은 요약설명서에 없습니다. <code>[확인 필요]</code></p>
+
+<h2 data-ke-size="size26">세 방식을 비교하면 무엇이 달라지나요?</h2>
+<table data-ke-align="alignLeft"><caption>표 4. 경계 처리 방식별 결과 비교</caption>
+<thead>
+<tr>
+<th>항목</th>
+<th>분할 배정형</th>
+<th>중간지대 배제형</th>
+<th>이분법형</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>모지수 포괄</td>
+<td>전부</td>
+<td>일부</td>
+<td>분류는 전부, 선정은 일부</td>
+</tr>
+<tr>
+<td>경계 종목의 이동</td>
+<td>비율이 점진적으로 변함</td>
+<td>바구니 진입·이탈로 들어오고 나감</td>
+<td>분류가 바뀌면 적용 점수가 바뀜</td>
+</tr>
+<tr>
+<td>가중(대조 사례 기준)</td>
+<td>시가총액(상한 적용)</td>
+<td>스타일 점수</td>
+<td>점수 분위</td>
+</tr>
+<tr>
+<td>함께 보유할 때</td>
+<td>같은 회사가 양쪽에 일부씩</td>
+<td>겹침 없음</td>
+<td>해당 없음(단일 코어 상품)</td>
+</tr>
+</tbody>
+</table>
+<p data-ke-size="size16"><b>해석</b>: 둘째 줄이 장기 보유자에게 중요합니다. 분할 배정형은 설계상 <b>회전율을 낮추는 쪽</b>이고, 배제형과 이분법형은 경계에서 들고 남이 더 날카로울 수 있습니다. 다만 실제 회전율은 이 글에서 비교하지 않았습니다. <code>[판단]</code></p>
+
+<h2 data-ke-size="size26">설명서와 방법론을 직접 대조하면서 무엇이 확인됐나요?</h2>
+<p data-ke-size="size16">두 가지가 확인됐습니다.</p>
+<p data-ke-size="size16">첫째, <b>"성장 + 가치 = 전체"는 지수사마다 따로 확인해야 합니다.</b> S&amp;P 스타일 지수는 방법론상 모지수 시가총액을 두 지수에 나눠 담습니다. 반면 다우존스 계열 성장 지수를 다룬 <a href="/449">SCHG 글</a>에서는 같은 질문을 확인 필요 항목으로 남겼습니다. 이번에 확인한 S&amp;P 스타일 방법론의 답을 다른 지수사 계열에 그대로 옮길 수는 없습니다.</p>
+<p data-ke-size="size16">둘째, <b>같은 지수사 안에서도 스타일 상품이 두 계열로 나뉩니다.</b> "S&amp;P 500 Value"와 "S&amp;P 500 Pure Value"는 이름이 한 단어 차이지만, 표 3처럼 포괄 범위·겹침·가중 방식이 모두 다릅니다.</p>
+<table data-ke-align="alignLeft"><caption>표 5. 이름으로 계열을 구별하는 법(S&amp;P 기준)</caption>
+<thead>
+<tr>
+<th>이름에 들어간 단어</th>
+<th>계열</th>
+<th>확인 포인트</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Growth / Value</td>
+<td>스타일 지수(분할 배정)</td>
+<td>경계 종목이 양쪽에 일부씩</td>
+</tr>
+<tr>
+<td>Pure Growth / Pure Value</td>
+<td>퓨어 스타일 지수(배제)</td>
+<td>겹침 없음, 점수 가중</td>
+</tr>
+</tbody>
+</table>
+<figure>
+<figcaption>2026-09-16에 S&amp;P 방법론 원문과 RPV 요약설명서를 직접 대조했습니다. 다른 지수사의 명명 규칙은 이 표에 적용되지 않습니다.</figcaption>
+</figure>
+
+<h2 data-ke-size="size26">내 스타일 ETF의 경계 처리는 어떤 순서로 확인하나요?</h2>
+<table data-ke-align="alignLeft"><caption>표 6. 스타일 경계 처리 확인 순서</caption>
+<thead>
+<tr>
+<th>순서</th>
+<th>확인 항목</th>
+<th>어디서</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>1</td>
+<td>기초지수를 만드는 지수사와 계열(스타일/퓨어 등)</td>
+<td>요약설명서 첫 문단</td>
+</tr>
+<tr>
+<td>2</td>
+<td>"overlapping", "excludes", "divided between" 같은 겹침 관련 표현</td>
+<td>요약설명서 투자 전략</td>
+</tr>
+<tr>
+<td>3</td>
+<td>종목을 한쪽으로만 분류하는가("classified as either")</td>
+<td>같은 항목</td>
+</tr>
+<tr>
+<td>4</td>
+<td>가중이 시가총액인가, 스타일 점수인가</td>
+<td>같은 항목</td>
+</tr>
+<tr>
+<td>5</td>
+<td>중간 지대의 비율·배정 규칙</td>
+<td>지수사 방법론 문서</td>
+</tr>
+<tr>
+<td>6</td>
+<td>성장·가치 짝 상품을 함께 보유할 때 겹치는지</td>
+<td>위 결과 종합</td>
+</tr>
+</tbody>
+</table>
+<p data-ke-size="size16"><b>해석</b>: 요약설명서는 대개 2~4번까지만 알려 줍니다. 5번의 구체 비율(33%·34%·0.8 같은 값)은 방법론 문서에서만 확인됐습니다.</p>
+
+<div>
+<h3 data-ke-size="size23">확인 우선순위</h3>
+<p data-ke-size="size16"><b>1. 겹침 여부</b></p>
+<progress value="100" max="100"></progress>
+<p data-ke-size="size16"><b>2. 가중 방식(시가총액 또는 점수)</b></p>
+<progress value="85" max="100"></progress>
+<p data-ke-size="size16"><b>3. 지수사와 계열 이름</b></p>
+<progress value="70" max="100"></progress>
+<p data-ke-size="size16"><b>4. 중간 지대 배정 규칙</b></p>
+<progress value="55" max="100"></progress>
+<p data-ke-size="size16"><b>5. 짝 상품 동시 보유 시 겹침</b></p>
+<progress value="40" max="100"></progress>

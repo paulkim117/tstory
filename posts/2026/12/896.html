@@ -1,0 +1,261 @@
+<!--
+source: https://mystock-note.tistory.com/896
+backup_date: 2026-12-05
+post_id: 896
+-->
+<p data-ke-size="size16">ETF 기초지수 중에는 종목이 아니라 다른 지수를 재료로 만드는 지수가 있습니다. 모지수에서 추리는 부분집합형, 모지수 비중을 다시 매기는 재가중형, 완성된 지수 여러 개를 더하는 합성형, 다른 지수의 명단을 빼는 차집합형을 미국 ETF 설명서 원문으로 대조했습니다. <b>재료 지수가 바뀌거나 사라지면 내 ETF가 어떻게 달라지는지</b> 확인하는 순서도 함께 정리했습니다.</p>
+<h2 data-ke-size="size26">지수가 다른 지수를 재료로 쓴다는 건 무슨 뜻인가요?</h2>
+<p data-ke-size="size16">많은 기초지수는 처음부터 종목을 고르지 않습니다. <b>이미 있는 지수를 출발점이나 부품으로 삼습니다.</b> 이때 재료 지수와의 관계가 어떤 모양이냐에 따라, 재료 지수의 변화가 내 ETF에 전달되는 방식이 달라집니다.</p>
+<p data-ke-size="size16">대조한 문서에서 관계는 네 가지로 나뉘었습니다.</p>
+<table data-ke-align="alignLeft"><caption>표 1. 지수와 재료 지수의 관계 4유형</caption>
+<thead>
+<tr>
+<th>유형</th>
+<th>재료 지수를 어떻게 쓰나</th>
+<th>연산에 비유하면</th>
+<th>확인한 사례</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><b>부분집합형</b></td>
+<td>모지수에서 조건에 맞는 종목만 추림</td>
+<td>거르기</td>
+<td>RPV · XHS</td>
+</tr>
+<tr>
+<td><b>재가중형</b></td>
+<td>모지수 종목은 그대로 두고 비중만 다시 매김</td>
+<td>곱하기</td>
+<td>SIZE</td>
+</tr>
+<tr>
+<td><b>합성형</b></td>
+<td>완성된 지수 여러 개를 정해진 비율로 합침</td>
+<td>더하기</td>
+<td>QUS</td>
+</tr>
+<tr>
+<td><b>차집합형</b></td>
+<td>다른 지수의 구성 명단에 있는 회사를 제외</td>
+<td>빼기</td>
+<td>PICK</td>
+</tr>
+</tbody>
+</table>
+<figure>
+<figcaption>출처: 각 ETF의 SEC 제출 요약설명서. 2026-09-16 확인. 유형 이름과 비유는 이 글의 분류입니다.</figcaption>
+</figure>
+<p data-ke-size="size16"><b>해석</b>: 앞의 두 유형은 흔합니다. 이 글의 중심은 뒤의 두 유형입니다. 합성형과 차집합형에서는 <b>재료 지수가 "종목의 출처"가 아니라 "규칙의 일부"</b>가 됩니다. 재료 지수의 규칙이 바뀌면 내 ETF의 규칙도 함께 바뀝니다. <code>[판단]</code></p>
+
+
+<h2 data-ke-size="size26">부분집합형과 재가중형은 어떻게 다른가요?</h2>
+<p data-ke-size="size16">둘 다 모지수 하나에서 출발하지만, <b>종목 수를 줄이느냐 비중만 바꾸느냐</b>가 다릅니다.</p>
+<p data-ke-size="size16">RPV의 요약설명서(2026-08-28자)는 기초지수를 S&amp;P 500(모지수)에서 강한 가치 특성을 보이는 종목의 부분집합이라고 적습니다. XHS의 요약설명서(2025-10-31자)는 기초지수가 S&amp;P 전체시장지수의 헬스케어 서비스 부문을 대표한다고 적습니다. 두 지수 모두 모지수에 없는 종목은 담지 않습니다.</p>
+<p data-ke-size="size16">SIZE의 요약설명서(2025-11-28자)는 기초지수가 모지수 MSCI USA의 종목을 리밸런싱마다 다시 가중하며, 리밸런싱 사이에는 조정 계수를 고정해 모지수 비중 변화를 따라간다고 적습니다.</p>
+<p data-ke-size="size16"><b>해석</b>: 두 유형 모두 <b>모지수의 편입·편출이 그대로 전달됩니다.</b> 모지수에서 빠진 종목은 부분집합에서도, 재가중 지수에서도 빠집니다. 그래서 이 유형의 상품을 이해하려면 모지수의 편입 규칙을 먼저 알아야 합니다. <code>[판단]</code></p>
+
+
+<h2 data-ke-size="size26">완성된 지수 여러 개를 더하는 방식은 어떻게 작동하나요?</h2>
+<p data-ke-size="size16">QUS(State Street SPDR MSCI USA StrategicFactors ETF)의 기초지수가 이 구조입니다. 요약설명서(2025-10-31자)는 다음과 같이 적습니다.</p>
+<table data-ke-align="alignLeft"><caption>표 2. QUS 기초지수의 합성 구조</caption>
+<thead>
+<tr>
+<th>단계</th>
+<th>요약설명서 내용</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>부품</td>
+<td>MSCI USA Value Weighted Index, MSCI USA Quality Index, MSCI USA Minimum Volatility Index(각각 "구성 지수")</td>
+</tr>
+<tr>
+<td>합성 비율</td>
+<td>리밸런싱마다 구성 지수별 <b>3분의 1</b>씩 동일 비중</td>
+</tr>
+<tr>
+<td>포함 범위</td>
+<td>각 구성 지수의 <b>전 종목</b>을 포함</td>
+</tr>
+<tr>
+<td>종목 비중</td>
+<td>① 각 구성 지수 안에서의 종목 비중과 ② 합성 지수 안에서의 구성 지수 비중으로 결정</td>
+</tr>
+<tr>
+<td>후처리</td>
+<td>MSCI A-Series 방법론 적용 — 최소 25종목(부족하면 MSCI USA 소형주 지수에서 시가총액 순으로 충원), 이어서 25/50 방법론(발행인 25% 상한, 5% 초과 발행인 합계 50% 이하)</td>
+</tr>
+<tr>
+<td>주기</td>
+<td>반기(보통 5월·11월 말), 구성 지수들의 정기 심사와 같은 시점</td>
+</tr>
+</tbody>
+</table>
+<figure>
+<figcaption>출처: State Street SPDR MSCI USA StrategicFactors ETF 요약설명서(2025-10-31자). 2026-09-16 확인. 구성 종목 수는 변동 항목이라 싣지 않았습니다.</figcaption>
+</figure>
+<p data-ke-size="size16"><b>해석</b>: 둘째 행과 넷째 행을 함께 보면, 한 종목이 여러 구성 지수에 동시에 들어 있으면 <b>그 비중이 합산됩니다.</b> 가치·품질·저변동성 지수에 모두 들어 있는 종목은 세 경로로 비중을 받습니다. 여러 팩터에 공통으로 걸리는 종목이 크게 담기는 구조입니다. <code>[판단]</code></p>
+<p data-ke-size="size16">다섯째 행의 25/50 방법론은 분산 요건을 맞추기 위한 상한 규칙입니다. 같은 규칙이 국가 지수에서 어떻게 작동하는지는 <a href="/518">EWS의 25/50 지수 구조를 다룬 글</a>에 있습니다. 팩터 ETF 여러 개를 직접 조합하는 것과 이런 합성 지수 상품을 사는 것의 차이는 <a href="/454">팩터 ETF 선택 기준을 정리한 글</a>에서 다뤘습니다.</p>
+
+<h2 data-ke-size="size26">부품 지수가 사라지면 어떻게 되나요?</h2>
+<p data-ke-size="size16">QUS 요약설명서는 <b>부품 교체 조항</b>을 둡니다.</p>
+<table data-ke-align="alignLeft"><caption>표 3. QUS 기초지수의 부품 교체 조항</caption>
+<thead>
+<tr>
+<th>항목</th>
+<th>요약설명서 내용</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>대상 부품</td>
+<td>MSCI USA Minimum Volatility Index</td>
+</tr>
+<tr>
+<td>교체 사유</td>
+<td>기반 모지수가 집중된 탓에 이용할 수 없을 때(예: 종목 수가 적거나 소수 종목이 큰 비중을 차지할 때)</td>
+</tr>
+<tr>
+<td>대체 부품</td>
+<td>MSCI USA Risk Weighted Index</td>
+</tr>
+<tr>
+<td>교체 후 구조</td>
+<td>가치·품질·리스크 가중 지수의 동일 비중 합성</td>
+</tr>
+<tr>
+<td>판단 주체</td>
+<td>지수사가 교체 필요 여부를 판단하고, 최소변동성 지수의 사용 가능성을 정기적으로 검토</td>
+</tr>
+</tbody>
+</table>
+<p data-ke-size="size16"><b>해석</b>: 조항 덕분에 부품 하나가 문제를 일으켜도 합성 지수는 계속 산출됩니다. 대신 <b>교체가 일어나면 세 팩터 중 하나의 성격이 바뀝니다.</b> 최소변동성 지수는 요약설명서 표현대로 주어진 제약 안에서 절대 위험을 가장 낮추는 방식이고, 리스크 가중 지수는 과거 3년 주간 수익률 분산이 낮은 종목에 더 큰 비중을 주는 방식입니다. 이름은 비슷해 보여도 비중을 정하는 논리가 다릅니다.</p>
+<p data-ke-size="size16">교체 조항이 과거에 실제로 발동했는지, 발동하면 어떤 방식으로 알리는지는 요약설명서에 없습니다. <code>[확인 필요]</code></p>
+
+<h2 data-ke-size="size26">다른 지수의 명단을 빼는 방식은 어떤 모습인가요?</h2>
+<p data-ke-size="size16">PICK(iShares MSCI Global Metals &amp; Mining Producers ETF)의 기초지수가 이 구조입니다. 요약설명서(2025-12-30 제출)는 다음 순서를 적습니다.</p>
+<table data-ke-align="alignLeft"><caption>표 4. PICK 기초지수의 차집합 구조</caption>
+<thead>
+<tr>
+<th>단계</th>
+<th>요약설명서 내용</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>출발 모지수</td>
+<td>MSCI ACWI Investable Market Index(IMI) — 선진국·신흥국, 대·중·소형주</td>
+</tr>
+<tr>
+<td>선별</td>
+<td>알루미늄·철강·다각화 금속의 채굴·생산에 주력하는 기업</td>
+</tr>
+<tr>
+<td><b>제외</b></td>
+<td><b>MSCI ACWI Select Gold Miners IMI 또는 MSCI ACWI Select Silver Miners IMI에 편입된 기업</b></td>
+</tr>
+<tr>
+<td>펀드 요건</td>
+<td>정상 시장에서 자산의 최소 40%를 미국 밖에 설립·소재하거나 미국 밖에서 사업하는 발행인에 투자</td>
+</tr>
+</tbody>
+</table>
+<figure>
+<figcaption>출처: iShares MSCI Global Metals &amp; Mining Producers ETF 요약설명서(2025-12-30 SEC 제출). 2026-09-16 확인.</figcaption>
+</figure>
+<p data-ke-size="size16"><b>해석</b>: 셋째 행이 이 유형의 핵심입니다. 금·은 기업을 빼는 기준이 "금 매출 비중 몇 %"처럼 <b>회사의 속성이 아니라, 다른 두 지수의 구성 명단</b>입니다. 따라서 금 채굴 지수나 은 채굴 지수의 편입 규칙이 바뀌면, PICK 기초지수가 제외하는 회사의 범위도 함께 바뀔 수 있습니다. <code>[판단]</code></p>
+<p data-ke-size="size16">이름의 "ex Gold and Silver"만 보고 "금과 은을 캐는 회사는 전부 빠진다"고 읽으면 부정확합니다. 빠지는 것은 <b>두 지수에 들어간 회사</b>입니다. 두 지수의 편입 기준은 이 요약설명서에 없으므로 각 지수의 방법론에서 확인해야 합니다. <code>[확인 필요]</code></p>
+
+<h2 data-ke-size="size26">ETF가 다른 ETF를 담는 것과는 무엇이 다른가요?</h2>
+<p data-ke-size="size16">층위가 다릅니다. 이 글의 네 유형은 <b>지수를 만드는 단계</b>에서 다른 지수를 쓰는 구조이고, ETF는 여전히 개별 종목을 담습니다. 재간접 ETF는 <b>펀드가 다른 ETF를 보유하는 구조</b>입니다.</p>
+<table data-ke-align="alignLeft"><caption>표 5. 지수 합성과 재간접 구조의 구분</caption>
+<thead>
+<tr>
+<th>항목</th>
+<th>지수 합성·차집합</th>
+<th>재간접 ETF</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>재료</td>
+<td>다른 지수의 종목 명단과 비중</td>
+<td>다른 ETF 자체</td>
+</tr>
+<tr>
+<td>ETF가 보유하는 것</td>
+<td>개별 종목</td>
+<td>다른 ETF 지분</td>
+</tr>
+<tr>
+<td>비용 구조의 확인 지점</td>
+<td>해당 ETF의 보수</td>
+<td>편입 ETF의 비용 처리 방식까지</td>
+</tr>
+</tbody>
+</table>
+<p data-ke-size="size16">재간접 구조의 사례는 <a href="/576">AOA의 자산배분 구조를 다룬 글</a>에 있습니다. AOA의 기초지수는 편입할 상품을 iShares ETF로 지정합니다. 지수가 다른 금융상품을 재료로 쓴다는 점은 같지만, 재료가 지수 명단이 아니라 상품이라는 점이 다릅니다.</p>
+
+<h2 data-ke-size="size26">설명서를 직접 대조하면서 무엇이 확인됐나요?</h2>
+<p data-ke-size="size16">세 가지가 확인됐습니다.</p>
+<p data-ke-size="size16">첫째, QUS의 대체 부품인 <b>MSCI USA Risk Weighted Index</b>는 다른 상품 문서에도 나옵니다. SIZE의 요약설명서(2025-11-28자)는 성과표 각주에서 이 지수를 <b>2018-12-02까지의 이전 기초지수</b>로 적습니다. 한 상품에서는 과거의 주 지수였던 것이 다른 상품에서는 예비 부품으로 남아 있습니다.</p>
+<p data-ke-size="size16">둘째, PICK의 상품명이 요약설명서에서 <b>iShares MSCI Global Metals &amp; Mining Producers ETF</b>로 적혀 있습니다. 기초지수 이름에는 "Select"와 "ex Gold and Silver"가 들어 있지만 상품명에는 없습니다. <b>상품명만 보면 금·은 제외 규칙이 드러나지 않습니다.</b></p>
+<p data-ke-size="size16">셋째, QUS 요약설명서는 합성 뒤에 최소 25종목과 25/50 규칙을 적용한다고 적습니다. <b>세 부품 지수를 합친 결과가 그대로 최종 지수가 되는 것이 아니라, 한 번 더 가공됩니다.</b></p>
+
+<h2 data-ke-size="size26">내 ETF의 재료 지수는 어떤 순서로 확인하나요?</h2>
+<table data-ke-align="alignLeft"><caption>표 6. 재료 지수 확인 순서</caption>
+<thead>
+<tr>
+<th>순서</th>
+<th>확인 항목</th>
+<th>찾을 표현</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>1</td>
+<td>출발 모지수가 무엇인가</td>
+<td>"Parent Index", "begins with", "subset of"</td>
+</tr>
+<tr>
+<td>2</td>
+<td>모지수 종목을 추리는가, 비중만 바꾸는가</td>
+<td>"selects", "reweights"</td>
+</tr>
+<tr>
+<td>3</td>
+<td>여러 지수를 합치는가</td>
+<td>"combination of", "Component Index"</td>
+</tr>
+<tr>
+<td>4</td>
+<td>다른 지수의 명단으로 제외하는가</td>
+<td>"excludes companies that are included in"</td>
+</tr>
+<tr>
+<td>5</td>
+<td>부품 지수가 없을 때의 대체 규칙이 있는가</td>
+<td>"is not available", "is replaced with"</td>
+</tr>
+<tr>
+<td>6</td>
+<td>합성·제외 뒤 추가 가공(최소 종목·상한)이 있는가</td>
+<td>"is then subject to"</td>
+</tr>
+</tbody>
+</table>
+<p data-ke-size="size16"><b>해석</b>: 3~5번에 해당하면 <b>재료 지수의 방법론도 함께 읽어야</b> 내 ETF를 이해할 수 있습니다. PICK 요약설명서는 제외 기준이 되는 금·은 채굴 지수의 편입 기준을 적지 않았습니다.</p>
+
+<div>
+<h3 data-ke-size="size23">확인 우선순위</h3>
+<p data-ke-size="size16"><b>1. 재료 지수와의 관계 유형</b></p>
+<progress value="100" max="100"></progress>
+<p data-ke-size="size16"><b>2. 부품 교체 조항</b></p>
+<progress value="85" max="100"></progress>
+<p data-ke-size="size16"><b>3. 명단 기준 제외의 대상 지수</b></p>
+<progress value="70" max="100"></progress>
+<p data-ke-size="size16"><b>4. 합성 뒤 추가 가공 규칙</b></p>
+<progress value="55" max="100"></progress>
+<p data-ke-size="size16"><b>5. 상품명과 기초지수명의 차이</b></p>
+<progress value="40" max="100"></progress>

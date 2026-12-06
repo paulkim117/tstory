@@ -1,0 +1,74 @@
+[
+  {
+    "@context": "http://schema.org",
+    "@type": "BlogPosting",
+    "author": {
+      "@type": "Person",
+      "logo": null,
+      "name": "Blackshoot"
+    },
+    "dateModified": "2026-12-06T02:28:00+09:00",
+    "datePublished": "2026-12-06T02:27:46+09:00",
+    "description": "ETF 기초지수 중에는 종목이 아니라 다른 지수를 재료로 만드는 지수가 있습니다. 모지수에서 추리는 부분집합형, 모지수 비중을 다시 매기는 재가중형, 완성된 지수 여러 개를 더하는 합성형, 다른 지수의 명단을 빼는 차집합형을 미국 ETF 설명서 원문으로 대조했습니다. 재료 지수가 바뀌거나 사라지면 내 ETF가 어떻게 달라지는지 확인하는 순서도 함께 정리했습니다.지수가 다른 지수를 재료로 쓴다는 건 무슨 뜻인가요?많은 기초지수는 처음부터 종목을 고르지 않습니다. 이미 있는 지수를 출발점이나 부품으로 삼습니다. 이때 재료 지수와의 관계가 어떤 모양이냐에 따라, 재료 지수의 변화가 내 ETF에 전달되는 방식이 달라집니다.대조한 문서에서 관계는 네 가지로 나뉘었습니다.표 1. 지수와 재료 지수의 관계 4유형유형..",
+    "headline": "다른 지수를 재료로 쓰는 ETF 지수 — 부분집합·재가중·합성·차집합 4유형과 부품 교체 조항",
+    "image": {
+      "@type": "ImageObject",
+      "height": "800px",
+      "url": "https://img1.daumcdn.net/thumb/R800x0/?scode=mtistory2&fname=https%3A%2F%2Ft1.daumcdn.net%2Ftistory_admin%2Fstatic%2Fimages%2FopenGraph%2Fopengraph.png",
+      "width": "800px"
+    },
+    "mainEntityOfPage": {
+      "@id": "https://mystock-note.tistory.com/896",
+      "name": null
+    },
+    "publisher": {
+      "@type": "Organization",
+      "logo": {
+        "@type": "ImageObject",
+        "height": "800px",
+        "url": "https://t1.daumcdn.net/tistory_admin/static/images/openGraph/opengraph.png",
+        "width": "800px"
+      },
+      "name": "TISTORY"
+    },
+    "url": "https://mystock-note.tistory.com/896"
+  },
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "BlogPosting",
+        "articleSection": "ETF 지수 구조",
+        "author": {
+          "@id": "https://mystock-note.tistory.com/#org"
+        },
+        "description": "ETF 기초지수 중에는 종목이 아니라 다른 지수를 재료로 만드는 지수가 있습니다. 모지수에서 추리는 부분집합형, 모지수 비중을 다시 매기는 재가중형, 완성된 지수 여러 개를 더하는 합성형, 다른 지수의 명단을 빼는 차집합형을 미국 ETF 설명서 원문으로 대조했습니다.",
+        "headline": "다른 지수를 재료로 쓰는 ETF 지수 — 부분집합·재가중·합성·차집합 4유형과 부품 교체 조항",
+        "inLanguage": "ko",
+        "isPartOf": {
+          "@id": "https://mystock-note.tistory.com/#website"
+        },
+        "keywords": "합성 지수, 멀티팩터 지수, 구성 지수, 모지수, 지수 차집합, 부품 교체 조항, 25/50 방법론, 금속 채굴 ETF, 재간접 ETF, ETF 설명서",
+        "publisher": {
+          "@id": "https://mystock-note.tistory.com/#org"
+        }
+      },
+      {
+        "@id": "https://mystock-note.tistory.com/#website",
+        "@type": "WebSite",
+        "inLanguage": "ko",
+        "name": "Stock Memo",
+        "publisher": {
+          "@id": "https://mystock-note.tistory.com/#org"
+        },
+        "url": "https://mystock-note.tistory.com/"
+      },
+      {
+        "@id": "https://mystock-note.tistory.com/#org",
+        "@type": "Organization",
+        "name": "Stock Memo",
+        "url": "https://mystock-note.tistory.com/"
+      }
+    ]
+  }
+]

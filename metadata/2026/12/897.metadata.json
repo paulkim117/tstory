@@ -1,0 +1,23 @@
+{
+  "backup_date": "2026-12-05",
+  "body_html_length": 7395,
+  "canonical_url": "https://mystock-note.tistory.com/897",
+  "content_hash": "911bfc5138bb6f8603831a8a917003bf3d7c45daf7ef04fbdcfc588d018d906b",
+  "json_ld_count": 1,
+  "meta_description": "ETF 설명서에는 익숙한 단어가 다른 뜻으로 쓰이는 곳이 있습니다. 세금을 뗀 뒤의 성과인 Net 지수, 국채에서의 시가 가중, 누가 매겼는지에 따라 무게가 달라지는 신용등급 조건을 미국 ETF 설명서와 지수사 문서 원문으로 대조했습니다. 단어를 평소 뜻으로 읽었을 때 생기는 착오와, 각 용어를 문서에서 어떻게 확인하는지 정리했습니다.왜 같은 단어가 다른 뜻이 되나요?용어는 같아도 적용되는 자산과 계산 기준이 다르기 때문입니다. 주식에서 익힌 \"시가 가중\"을 국채에 그대로 적용하거나, 등급 표기를 누가 매겼는지 확인하지 않으면 상품을 다르게 이해하게 됩니다.이번에 대조한 세 용어는 다음과 같습니다.표 1. 뜻이 달라지는 용어 3가지용어흔한 이해문서에서 확인한 의미확인한 사례지수(Net)지수의 원래 성과배..",
+  "modified_time": "2026-12-06T03:29:00+09:00",
+  "notes": [
+    "본문 regex 패턴 선택: <div\\b[^>]*class=[\\\"'][^\\\"']*contents_style[^\\\"']*[\\\"'][^>]*>(.*?)</div>",
+    {
+      "invalid_json_ld_raw": "{\"@context\":\"http://schema.org\",\"@type\":\"BlogPosting\",\"mainEntityOfPage\":{\"@id\":\"https://mystock-note.tistory.com/897\",\"name\":null},\"url\":\"https://mystock-note.tistory.com/897\",\"headline\":\"ETF 설명서의 같은 단어, 다른 의미 — Net 지수·국채 시가 가중·신용등급 조건 읽는 법\",\"description\":\"ETF 설명서에는 익숙한 단어가 다른 뜻으로 쓰이는 곳이 있습니다. 세금을 뗀 뒤의 성과인 Net 지수, 국채에서의 시가 가중, 누가 매겼는지에 따라 무게가 달라지는 신용등급 조건을 미국 ETF 설명서와 지수사 문서 원문으로 대조했습니다. 단어를 평소 뜻으로 읽었을 때 생기는 착오와, 각 용어를 문서에서 어떻게 확인하는지 정리했습니다.왜 같은 단어가 다른 뜻이 되나요?용어는 같아도 적용되는 자산과 계산 기준이 다르기 때문입니다. 주식에서 익힌 \"시가 가중\"을 국채에 그대로 적용하거나, 등급 표기를 누가 매겼는지 확인하지 않으면 상품을 다르게 이해하게 됩니다.이번에 대조한 세 용어는 다음과 같습니다.표 1. 뜻이 달라지는 용어 3가지용어흔한 이해문서에서 확인한 의미확인한 사례지수(Net)지수의 원래 성과배..\",\"author\":{\"@type\":\"Person\",\"name\":\"Blackshoot\",\"logo\":null},\"image\":{\"@type\":\"ImageObject\",\"url\":\"https://img1.daumcdn.net/thumb/R800x0/?scode=mtistory2&fname=https%3A%2F%2Ft1.daumcdn.net%2Ftistory_admin%2Fstatic%2Fimages%2FopenGraph%2Fopengraph.png\",\"width\":\"800px\",\"height\":\"800px\"},\"datePublished\":\"2026-12-06T03:28:04+09:00\",\"dateModified\":\"2026-12-06T03:29:00+09:00\",\"publisher\":{\"@type\":\"Organization\",\"name\":\"TISTORY\",\"logo\":{\"@type\":\"ImageObject\",\"url\":\"https://t1.daumcdn.net/tistory_admin/static/images/openGraph/opengraph.png\",\"width\":\"800px\",\"height\":\"800px\"}}}"
+    }
+  ],
+  "og_description": "ETF 설명서에는 익숙한 단어가 다른 뜻으로 쓰이는 곳이 있습니다. 세금을 뗀 뒤의 성과인 Net 지수, 국채에서의 시가 가중, 누가 매겼는지에 따라 무게가 달라지는 신용등급 조건을 미국 ETF 설명서와 지수사 문서 원문으로 대조했습니다. 단어를 평소 뜻으로 읽었을 때 생기는 착오와, 각 용어를 문서에서 어떻게 확인하는지 정리했습니다.왜 같은 단어가 다른 뜻이 되나요?용어는 같아도 적용되는 자산과 계산 기준이 다르기 때문입니다. 주식에서 익힌 \"시가 가중\"을 국채에 그대로 적용하거나, 등급 표기를 누가 매겼는지 확인하지 않으면 상품을 다르게 이해하게 됩니다.이번에 대조한 세 용어는 다음과 같습니다.표 1. 뜻이 달라지는 용어 3가지용어흔한 이해문서에서 확인한 의미확인한 사례지수(Net)지수의 원래 성과배..",
+  "og_title": "ETF 설명서의 같은 단어, 다른 의미 — Net 지수·국채 시가 가중·신용등급 조건 읽는 법",
+  "post_id": "897",
+  "published_time": "2026-12-06T03:28:04+09:00",
+  "source": "tistory_public_html",
+  "status": "published",
+  "title": "ETF 설명서의 같은 단어, 다른 의미 — Net 지수·국채 시가 가중·신용등급 조건 읽는 법",
+  "url": "https://mystock-note.tistory.com/897"
+}
