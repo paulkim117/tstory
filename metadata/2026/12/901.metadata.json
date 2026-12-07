@@ -1,0 +1,23 @@
+{
+  "backup_date": "2026-12-07",
+  "body_html_length": 9025,
+  "canonical_url": "https://mystock-note.tistory.com/901",
+  "content_hash": "a0a5954aeb70930bf152810ac8993fb73ba90e135d09b8e1179e5c11e0ae8f33",
+  "json_ld_count": 1,
+  "meta_description": "ETF 이름은 실제 구조와 어긋날 수 있습니다. 기능어가 빠졌는데 기능은 남은 경우, 이름만 바뀌고 지수는 그대로인 경우, 이름은 그대로인데 정의 조항이 생긴 경우, 같은 상표어에 자격 기준이 다른 경우를 미국 ETF 설명서 원문으로 대조했습니다. 이름 대신 무엇을 확인해야 하는지와 옛 이름을 추적하는 순서를 함께 정리했습니다.이름과 실제는 어떤 방식으로 어긋나나요?이름은 짧고, 구조는 깁니다. 운용사가 이름을 바꾸거나 바꾸지 않을 때마다 이름이 전달하는 정보와 설명서의 규칙 사이에 틈이 생길 수 있습니다. 대조한 문서에서 네 가지 방식이 확인됐습니다.표 1. 이름과 실제가 어긋나는 4가지 방식방식이름에서 일어난 일실제 구조확인한 사례기능어 삭제\"Currency Hedged\"가 빠짐환헤지 기능은 그대로D..",
+  "modified_time": "2026-12-07T03:27:00+09:00",
+  "notes": [
+    "본문 regex 패턴 선택: <div\\b[^>]*class=[\\\"'][^\\\"']*contents_style[^\\\"']*[\\\"'][^>]*>(.*?)</div>",
+    {
+      "invalid_json_ld_raw": "{\"@context\":\"http://schema.org\",\"@type\":\"BlogPosting\",\"mainEntityOfPage\":{\"@id\":\"https://mystock-note.tistory.com/901\",\"name\":null},\"url\":\"https://mystock-note.tistory.com/901\",\"headline\":\"ETF 이름과 실제가 어긋나는 4가지 경우 — 기능어 삭제·이름만 교체·정의 조항 신설·상표어 공유\",\"description\":\"ETF 이름은 실제 구조와 어긋날 수 있습니다. 기능어가 빠졌는데 기능은 남은 경우, 이름만 바뀌고 지수는 그대로인 경우, 이름은 그대로인데 정의 조항이 생긴 경우, 같은 상표어에 자격 기준이 다른 경우를 미국 ETF 설명서 원문으로 대조했습니다. 이름 대신 무엇을 확인해야 하는지와 옛 이름을 추적하는 순서를 함께 정리했습니다.이름과 실제는 어떤 방식으로 어긋나나요?이름은 짧고, 구조는 깁니다. 운용사가 이름을 바꾸거나 바꾸지 않을 때마다 이름이 전달하는 정보와 설명서의 규칙 사이에 틈이 생길 수 있습니다. 대조한 문서에서 네 가지 방식이 확인됐습니다.표 1. 이름과 실제가 어긋나는 4가지 방식방식이름에서 일어난 일실제 구조확인한 사례기능어 삭제\"Currency Hedged\"가 빠짐환헤지 기능은 그대로D..\",\"author\":{\"@type\":\"Person\",\"name\":\"Blackshoot\",\"logo\":null},\"image\":{\"@type\":\"ImageObject\",\"url\":\"https://img1.daumcdn.net/thumb/R800x0/?scode=mtistory2&fname=https%3A%2F%2Ft1.daumcdn.net%2Ftistory_admin%2Fstatic%2Fimages%2FopenGraph%2Fopengraph.png\",\"width\":\"800px\",\"height\":\"800px\"},\"datePublished\":\"2026-12-07T03:26:40+09:00\",\"dateModified\":\"2026-12-07T03:27:00+09:00\",\"publisher\":{\"@type\":\"Organization\",\"name\":\"TISTORY\",\"logo\":{\"@type\":\"ImageObject\",\"url\":\"https://t1.daumcdn.net/tistory_admin/static/images/openGraph/opengraph.png\",\"width\":\"800px\",\"height\":\"800px\"}}}"
+    }
+  ],
+  "og_description": "ETF 이름은 실제 구조와 어긋날 수 있습니다. 기능어가 빠졌는데 기능은 남은 경우, 이름만 바뀌고 지수는 그대로인 경우, 이름은 그대로인데 정의 조항이 생긴 경우, 같은 상표어에 자격 기준이 다른 경우를 미국 ETF 설명서 원문으로 대조했습니다. 이름 대신 무엇을 확인해야 하는지와 옛 이름을 추적하는 순서를 함께 정리했습니다.이름과 실제는 어떤 방식으로 어긋나나요?이름은 짧고, 구조는 깁니다. 운용사가 이름을 바꾸거나 바꾸지 않을 때마다 이름이 전달하는 정보와 설명서의 규칙 사이에 틈이 생길 수 있습니다. 대조한 문서에서 네 가지 방식이 확인됐습니다.표 1. 이름과 실제가 어긋나는 4가지 방식방식이름에서 일어난 일실제 구조확인한 사례기능어 삭제\"Currency Hedged\"가 빠짐환헤지 기능은 그대로D..",
+  "og_title": "ETF 이름과 실제가 어긋나는 4가지 경우 — 기능어 삭제·이름만 교체·정의 조항 신설·상표어 공유",
+  "post_id": "901",
+  "published_time": "2026-12-07T03:26:40+09:00",
+  "source": "tistory_public_html",
+  "status": "published",
+  "title": "ETF 이름과 실제가 어긋나는 4가지 경우 — 기능어 삭제·이름만 교체·정의 조항 신설·상표어 공유",
+  "url": "https://mystock-note.tistory.com/901"
+}

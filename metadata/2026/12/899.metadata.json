@@ -1,0 +1,23 @@
+{
+  "backup_date": "2026-12-07",
+  "body_html_length": 8130,
+  "canonical_url": "https://mystock-note.tistory.com/899",
+  "content_hash": "dfeafe1d6bca69a9e1e7a1cf86d3d6d0ca05a9e2a843f9a289a72a27145cd7ec",
+  "json_ld_count": 1,
+  "meta_description": "ETF의 종목 선정 기준에는 숫자로 확인할 수 있는 조건만 있지 않습니다. 영향이 클 것 같은지, 미래 전략의 최전선인지, 배당을 늘릴 의지가 있는지 같은 판단 문구를 미국 ETF 설명서 원문에서 찾아 검증 가능성에 따라 세 층으로 나눴습니다. 기준 문장에서 판단하는 주체와 판단의 시점을 가려내는 법과, 지수형과 액티브형에서 그 판단이 누구에게 있는지도 함께 정리했습니다.선정 기준에 판단이 들어간다는 건 무슨 뜻인가요?\"매출의 50% 이상\"은 재무 보고서로 누구나 확인할 수 있습니다. 반면 \"주가에 중대한 영향을 미칠 가능성이 있는\"은 누군가의 판단이 있어야 성립합니다. 설명서에 이런 문구가 있으면, 같은 규칙을 적용해도 결과가 판단하는 사람에 따라 달라질 수 있습니다.대조한 문서의 기준 문장을 검증 가..",
+  "modified_time": "2026-12-07T01:29:00+09:00",
+  "notes": [
+    "본문 regex 패턴 선택: <div\\b[^>]*class=[\\\"'][^\\\"']*contents_style[^\\\"']*[\\\"'][^>]*>(.*?)</div>",
+    {
+      "invalid_json_ld_raw": "{\"@context\":\"http://schema.org\",\"@type\":\"BlogPosting\",\"mainEntityOfPage\":{\"@id\":\"https://mystock-note.tistory.com/899\",\"name\":null},\"url\":\"https://mystock-note.tistory.com/899\",\"headline\":\"ETF 선정 기준에 '판단'이 들어가는 곳 — 수치·판단 주체·예측 문구 3층과 확인 순서\",\"description\":\"ETF의 종목 선정 기준에는 숫자로 확인할 수 있는 조건만 있지 않습니다. 영향이 클 것 같은지, 미래 전략의 최전선인지, 배당을 늘릴 의지가 있는지 같은 판단 문구를 미국 ETF 설명서 원문에서 찾아 검증 가능성에 따라 세 층으로 나눴습니다. 기준 문장에서 판단하는 주체와 판단의 시점을 가려내는 법과, 지수형과 액티브형에서 그 판단이 누구에게 있는지도 함께 정리했습니다.선정 기준에 판단이 들어간다는 건 무슨 뜻인가요?\"매출의 50% 이상\"은 재무 보고서로 누구나 확인할 수 있습니다. 반면 \"주가에 중대한 영향을 미칠 가능성이 있는\"은 누군가의 판단이 있어야 성립합니다. 설명서에 이런 문구가 있으면, 같은 규칙을 적용해도 결과가 판단하는 사람에 따라 달라질 수 있습니다.대조한 문서의 기준 문장을 검증 가..\",\"author\":{\"@type\":\"Person\",\"name\":\"Blackshoot\",\"logo\":null},\"image\":{\"@type\":\"ImageObject\",\"url\":\"https://img1.daumcdn.net/thumb/R800x0/?scode=mtistory2&fname=https%3A%2F%2Ft1.daumcdn.net%2Ftistory_admin%2Fstatic%2Fimages%2FopenGraph%2Fopengraph.png\",\"width\":\"800px\",\"height\":\"800px\"},\"datePublished\":\"2026-12-07T01:28:50+09:00\",\"dateModified\":\"2026-12-07T01:29:00+09:00\",\"publisher\":{\"@type\":\"Organization\",\"name\":\"TISTORY\",\"logo\":{\"@type\":\"ImageObject\",\"url\":\"https://t1.daumcdn.net/tistory_admin/static/images/openGraph/opengraph.png\",\"width\":\"800px\",\"height\":\"800px\"}}}"
+    }
+  ],
+  "og_description": "ETF의 종목 선정 기준에는 숫자로 확인할 수 있는 조건만 있지 않습니다. 영향이 클 것 같은지, 미래 전략의 최전선인지, 배당을 늘릴 의지가 있는지 같은 판단 문구를 미국 ETF 설명서 원문에서 찾아 검증 가능성에 따라 세 층으로 나눴습니다. 기준 문장에서 판단하는 주체와 판단의 시점을 가려내는 법과, 지수형과 액티브형에서 그 판단이 누구에게 있는지도 함께 정리했습니다.선정 기준에 판단이 들어간다는 건 무슨 뜻인가요?\"매출의 50% 이상\"은 재무 보고서로 누구나 확인할 수 있습니다. 반면 \"주가에 중대한 영향을 미칠 가능성이 있는\"은 누군가의 판단이 있어야 성립합니다. 설명서에 이런 문구가 있으면, 같은 규칙을 적용해도 결과가 판단하는 사람에 따라 달라질 수 있습니다.대조한 문서의 기준 문장을 검증 가..",
+  "og_title": "ETF 선정 기준에 '판단'이 들어가는 곳 — 수치·판단 주체·예측 문구 3층과 확인 순서",
+  "post_id": "899",
+  "published_time": "2026-12-07T01:28:50+09:00",
+  "source": "tistory_public_html",
+  "status": "published",
+  "title": "ETF 선정 기준에 '판단'이 들어가는 곳 — 수치·판단 주체·예측 문구 3층과 확인 순서",
+  "url": "https://mystock-note.tistory.com/899"
+}
