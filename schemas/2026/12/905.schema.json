@@ -1,0 +1,74 @@
+[
+  {
+    "@context": "http://schema.org",
+    "@type": "BlogPosting",
+    "author": {
+      "@type": "Person",
+      "logo": null,
+      "name": "Blackshoot"
+    },
+    "dateModified": "2026-12-08T03:28:00+09:00",
+    "datePublished": "2026-12-08T03:27:57+09:00",
+    "description": "ETF 설명서에서 낯선 조항을 만나면 그 상품만의 특징으로 읽기 쉽다. 그러나 같은 문장이 수백 건의 다른 공시에 그대로 들어 있는 경우가 있다. 이 글은 문구의 출처를 지수·운용사·계열 세 갈래로 가르고, 공시 전문검색으로 직접 대조하는 방법을 정리한다.이 구분이 필요한 이유는 단순하다. 상품 비교는 차이를 찾는 작업인데, 출처를 모르면 차이가 아닌 것을 차이로 세게 된다. 두 상품의 설명서에 같은 문장이 있으면 비교 항목이 아니고, 한쪽에만 있으면 비교 항목이 된다. 그런데 그 판단을 눈으로만 하면 거의 매번 틀린다.설명서의 문장은 어디서 오나?운용사가 그 상품을 위해 새로 쓴 문장은 생각보다 적다. 대부분은 다른 문서에서 내려온 것이고, 내려온 경로가 세 가지로 갈린다.표 1. 설명서 문구의 출처 ..",
+    "headline": "설명서의 그 조항, 이 ETF만의 규칙이 아닐 수 있다 — 문구 출처 3유형과 공시 대조법",
+    "image": {
+      "@type": "ImageObject",
+      "height": "800px",
+      "url": "https://img1.daumcdn.net/thumb/R800x0/?scode=mtistory2&fname=https%3A%2F%2Ft1.daumcdn.net%2Ftistory_admin%2Fstatic%2Fimages%2FopenGraph%2Fopengraph.png",
+      "width": "800px"
+    },
+    "mainEntityOfPage": {
+      "@id": "https://mystock-note.tistory.com/905",
+      "name": null
+    },
+    "publisher": {
+      "@type": "Organization",
+      "logo": {
+        "@type": "ImageObject",
+        "height": "800px",
+        "url": "https://t1.daumcdn.net/tistory_admin/static/images/openGraph/opengraph.png",
+        "width": "800px"
+      },
+      "name": "TISTORY"
+    },
+    "url": "https://mystock-note.tistory.com/905"
+  },
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "BlogPosting",
+        "articleSection": "ETF 구조",
+        "author": {
+          "@id": "https://mystock-note.tistory.com/#org"
+        },
+        "description": "ETF 설명서에서 낯선 조항을 만나면 그 상품만의 특징으로 읽기 쉽다. 그러나 같은 문장이 수백 건의 다른 공시에 그대로 들어 있는 경우가 있다. 이 글은 문구의 출처를 지수·운용사·계열 세 갈래로 가르고, 공시 전문검색으로 직접 대조하는 방법을 정리한다.",
+        "headline": "설명서의 그 조항, 이 ETF만의 규칙이 아닐 수 있다 — 문구 출처 3유형과 공시 대조법",
+        "inLanguage": "ko",
+        "isPartOf": {
+          "@id": "https://mystock-note.tistory.com/#website"
+        },
+        "keywords": "ETF 설명서, 요약설명서, 지수 방법론, 표준 문구, 공시 전문검색, SEC EDGAR, 종목 수 하한, 현금 환매 위험, ETF 비교 방법",
+        "publisher": {
+          "@id": "https://mystock-note.tistory.com/#org"
+        }
+      },
+      {
+        "@id": "https://mystock-note.tistory.com/#website",
+        "@type": "WebSite",
+        "inLanguage": "ko",
+        "name": "Stock Memo",
+        "publisher": {
+          "@id": "https://mystock-note.tistory.com/#org"
+        },
+        "url": "https://mystock-note.tistory.com/"
+      },
+      {
+        "@id": "https://mystock-note.tistory.com/#org",
+        "@type": "Organization",
+        "name": "Stock Memo",
+        "url": "https://mystock-note.tistory.com/"
+      }
+    ]
+  }
+]

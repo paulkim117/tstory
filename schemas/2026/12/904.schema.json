@@ -1,0 +1,74 @@
+[
+  {
+    "@context": "http://schema.org",
+    "@type": "BlogPosting",
+    "author": {
+      "@type": "Person",
+      "logo": null,
+      "name": "Blackshoot"
+    },
+    "dateModified": "2026-12-08T02:28:00+09:00",
+    "datePublished": "2026-12-08T02:27:34+09:00",
+    "description": "ETF 보충서는 설명서의 일부를 고치는 공지로, 청산 예고부터 운용역 교체까지 무게가 크게 다릅니다. 청산, 지수·전략 교체, 지수 방법론 변경, 편입 요건 변경, 운용 인력 변경의 보충서를 미국 ETF의 SEC 제출 원문으로 대조했습니다. 보충서 없이 바뀌는 개정판·새 일자 판본도 함께 대조해, 어떤 공지를 먼저 읽고 무엇을 확인해야 하는지 순서를 정리했습니다.보충서는 무엇이고 왜 따로 읽어야 하나요?보충서(supplement)는 이미 효력이 있는 설명서의 내용을 일부 바꾸거나 덧붙이는 문서입니다. 이번에 조회한 상품들은 대체로 매년 같은 시기에 요약설명서를 새로 냈고, 그 사이의 변경은 보충서로 알렸습니다. 따라서 기본 설명서만 읽으면 그 뒤의 변경을 놓칠 수 있습니다.대조한 문서에서 변경 내용은 다..",
+    "headline": "ETF 보충서 읽는 법 — 청산·지수 교체·방법론 변경·운용역 교체, 무엇이 중요한 공지인가",
+    "image": {
+      "@type": "ImageObject",
+      "height": "800px",
+      "url": "https://img1.daumcdn.net/thumb/R800x0/?scode=mtistory2&fname=https%3A%2F%2Ft1.daumcdn.net%2Ftistory_admin%2Fstatic%2Fimages%2FopenGraph%2Fopengraph.png",
+      "width": "800px"
+    },
+    "mainEntityOfPage": {
+      "@id": "https://mystock-note.tistory.com/904",
+      "name": null
+    },
+    "publisher": {
+      "@type": "Organization",
+      "logo": {
+        "@type": "ImageObject",
+        "height": "800px",
+        "url": "https://t1.daumcdn.net/tistory_admin/static/images/openGraph/opengraph.png",
+        "width": "800px"
+      },
+      "name": "TISTORY"
+    },
+    "url": "https://mystock-note.tistory.com/904"
+  },
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "BlogPosting",
+        "articleSection": "ETF 지수 구조",
+        "author": {
+          "@id": "https://mystock-note.tistory.com/#org"
+        },
+        "description": "ETF 보충서는 설명서의 일부를 고치는 공지로, 청산 예고부터 운용역 교체까지 무게가 크게 다릅니다. 청산, 지수·전략 교체, 지수 방법론 변경, 편입 요건 변경, 운용 인력 변경의 보충서를 미국 ETF의 SEC 제출 원문으로 대조했습니다.",
+        "headline": "ETF 보충서 읽는 법 — 청산·지수 교체·방법론 변경·운용역 교체, 무엇이 중요한 공지인가",
+        "inLanguage": "ko",
+        "isPartOf": {
+          "@id": "https://mystock-note.tistory.com/#website"
+        },
+        "keywords": "ETF 보충서, 설명서 보충, ETF 청산 공지, 지수 변경 공지, 티커 변경, 방법론 변경, 운용역 교체, 설명서 개정판, SEC EDGAR, ETF 공시",
+        "publisher": {
+          "@id": "https://mystock-note.tistory.com/#org"
+        }
+      },
+      {
+        "@id": "https://mystock-note.tistory.com/#website",
+        "@type": "WebSite",
+        "inLanguage": "ko",
+        "name": "Stock Memo",
+        "publisher": {
+          "@id": "https://mystock-note.tistory.com/#org"
+        },
+        "url": "https://mystock-note.tistory.com/"
+      },
+      {
+        "@id": "https://mystock-note.tistory.com/#org",
+        "@type": "Organization",
+        "name": "Stock Memo",
+        "url": "https://mystock-note.tistory.com/"
+      }
+    ]
+  }
+]

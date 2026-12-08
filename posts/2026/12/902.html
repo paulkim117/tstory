@@ -1,0 +1,263 @@
+<!--
+source: https://mystock-note.tistory.com/902
+backup_date: 2026-12-08
+post_id: 902
+-->
+<p data-ke-size="size16">자산배분 ETF의 비율은 순자산을 나눈 것일 수도, 선물의 명목 노출을 나눈 것일 수도 있습니다. 합이 100%인 순자산 기준과 150%·210%가 되는 명목 노출 기준을 미국 ETF 설명서 원문으로 대조하고, 담보가 배분 대상도 되는 구조를 정리했습니다. <b>배분 비율의 합이 100%를 넘을 때 무엇을 확인해야 하는지</b> 순서도 함께 다룹니다.</p>
+<h2 data-ke-size="size26">배분 비율의 합이 100%를 넘을 수 있나요?</h2>
+<p data-ke-size="size16">넘을 수 있습니다. 비율의 <b>분모가 무엇이냐</b>에 따라 다릅니다. 펀드 순자산을 나누면 합은 100%입니다. 선물처럼 적은 증거금으로 큰 금액에 노출되는 수단을 쓰고 그 <b>명목 금액</b>으로 비율을 적으면, 합이 순자산을 넘을 수 있습니다.</p>
+<table data-ke-align="alignLeft"><caption>표 1. 자산배분 기준 2유형</caption>
+<thead>
+<tr>
+<th>유형</th>
+<th>비율의 분모</th>
+<th>비율의 합</th>
+<th>주된 수단</th>
+<th>사례</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><b>순자산 기준</b></td>
+<td>펀드 순자산</td>
+<td>100%</td>
+<td>현물 또는 다른 ETF</td>
+<td>AOA(80/20) · AOR(60/40)</td>
+</tr>
+<tr>
+<td><b>명목 노출 기준</b></td>
+<td>펀드 순자산 대비 명목 금액</td>
+<td>100% 초과</td>
+<td>현물 + 선물, 또는 선물 중심</td>
+<td>NTSX(90/60) · ESBG(70/70/70)</td>
+</tr>
+</tbody>
+</table>
+<figure>
+<figcaption>출처: 각 ETF의 SEC 제출 요약설명서. 2026-09-16 확인. AOA·AOR의 구조는 관련 글에서 다뤘습니다.</figcaption>
+</figure>
+<p data-ke-size="size16"><b>해석</b>: "90/60"이나 "210%"라는 숫자는 순자산을 나눈 비율이 아닙니다. <b>같은 1달러로 1달러보다 큰 금액에 노출된다는 뜻</b>이며, 설명서는 이를 레버리지로 적습니다. 순자산 기준 배분 상품의 예는 <a href="/576">AOA의 80/20 구조를 다룬 글</a>과 <a href="/577">AOR의 60/40 라벨을 다룬 글</a>에 있습니다.</p>
+
+
+<h2 data-ke-size="size26">90/60은 어떤 구조인가요?</h2>
+<p data-ke-size="size16">NTSX(WisdomTree U.S. Efficient Core Fund)의 요약설명서(2025-11-01자)는 다음과 같이 적습니다.</p>
+<table data-ke-align="alignLeft"><caption>표 2. NTSX의 90/60 구조</caption>
+<thead>
+<tr>
+<th>항목</th>
+<th>요약설명서 내용</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>주식</td>
+<td>순자산의 약 <b>90%</b>를 미국 대형주에 직접 투자(대체로 시가총액 가중)</td>
+</tr>
+<tr>
+<td>나머지 순자산</td>
+<td>현금·현금성 자산으로 두고 미국 국채 선물의 <b>담보</b>로 사용</td>
+</tr>
+<tr>
+<td>국채 노출</td>
+<td>만기 2~30년 국채 선물의 명목 노출 합계가 순자산의 약 <b>60%</b></td>
+</tr>
+<tr>
+<td>목표 듀레이션</td>
+<td>3~8년</td>
+</tr>
+<tr>
+<td>명목 노출의 정의</td>
+<td>선물 계약 규모 × 인도 예정 국채의 시장가격</td>
+</tr>
+<tr>
+<td>리밸런싱</td>
+<td>분기 1회. 목표 대비 5% 이상 벗어나면 분기 중에도 조정 예정</td>
+</tr>
+<tr>
+<td>운용 방식</td>
+<td>모델 기반 액티브</td>
+</tr>
+</tbody>
+</table>
+<figure>
+<figcaption>출처: WisdomTree U.S. Efficient Core Fund 요약설명서(2025-11-01자). 2026-09-16 확인.</figcaption>
+</figure>
+<p data-ke-size="size16"><b>해석</b>: 주식 90%는 <b>현물</b>이고, 국채 60%는 <b>선물의 명목 노출</b>입니다. 두 숫자는 서로 다른 방식으로 만든 노출이라 단순히 더해 "150% 투자"로만 읽으면 구조가 가려집니다. 현물로 채운 부분과 선물로 만든 부분을 나눠 봐야 합니다. <code>[판단]</code></p>
+<p data-ke-size="size16">둘째 행이 이 구조의 핵심입니다. 순자산의 나머지 약 10%는 <b>따로 투자되는 것이 아니라 선물 60%를 떠받치는 담보</b> 역할을 합니다.</p>
+
+
+<h2 data-ke-size="size26">세 자산을 70%씩 담는 구조는 어떻게 작동하나요?</h2>
+<p data-ke-size="size16">ESBG(First Trust Enhanced Stocks, Bonds &amp; Gold ETF)의 요약설명서(2025-11-19 제출)는 더 큰 명목 노출을 적습니다.</p>
+<table data-ke-align="alignLeft"><caption>표 3. ESBG의 명목 210% 구조</caption>
+<thead>
+<tr>
+<th>항목</th>
+<th>요약설명서 내용</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>목표 명목 노출</td>
+<td>약 <b>210%</b></td>
+</tr>
+<tr>
+<td>배분</td>
+<td>S&amp;P 500·중기 미국 국채·금에 약 <b>70%씩</b> 균등 배분(월 1회 재설정)</td>
+</tr>
+<tr>
+<td>주식·국채 노출 수단</td>
+<td>거래소 선물을 펀드가 직접 보유(국채는 직접 투자도 가능)</td>
+</tr>
+<tr>
+<td>금 노출 수단</td>
+<td>케이맨 제도 자회사가 보유한 금 선물. 자회사 투자는 총자산의 25% 이내</td>
+</tr>
+<tr>
+<td>담보</td>
+<td>미국 국채 및 현금·현금성 자산</td>
+</tr>
+<tr>
+<td>재설정 사이</td>
+<td>시장 움직임에 따라 노출이 달라짐. 필요 시 월중 조정 가능</td>
+</tr>
+<tr>
+<td>운용 방식</td>
+<td>액티브, 비분산형</td>
+</tr>
+</tbody>
+</table>
+<figure>
+<figcaption>출처: First Trust Enhanced Stocks, Bonds &amp; Gold ETF 요약설명서(2025-11-19 SEC 제출). 2026-09-16 확인.</figcaption>
+</figure>
+<p data-ke-size="size16"><b>해석</b>: NTSX가 <b>현물 주식 + 국채 선물</b>이라면, ESBG는 <b>세 자산 모두를 선물 중심으로</b> 만듭니다. 순자산 대부분은 담보로 남고, 노출은 선물이 만듭니다. 요약설명서는 선물의 합산 명목 노출이 총자산을 넘을 수 있으며, 이로 인한 레버리지로 <b>원금보다 많이 잃을 수 있다</b>고 적습니다.</p>
+<p data-ke-size="size16">금 선물을 자회사를 통해 보유하는 이유로 요약설명서는 투자회사에 적용되는 미국 연방 소득세법상의 제한을 듭니다. 케이맨 자회사 구조의 일반적인 의미는 <a href="/538">DBMF의 관리선물 구조를 다룬 글</a>에서 다뤘습니다.</p>
+
+<h2 data-ke-size="size26">담보가 배분 대상도 된다는 건 무슨 뜻인가요?</h2>
+<p data-ke-size="size16">ESBG 요약설명서의 두 문장을 함께 읽으면 드러납니다.</p>
+<table data-ke-align="alignLeft"><caption>표 4. ESBG에서 국채가 맡는 두 역할</caption>
+<thead>
+<tr>
+<th>역할</th>
+<th>요약설명서 문장(요지)</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>배분 대상</td>
+<td>중기 국채 노출은 국채 <b>직접 투자</b> 및/또는 국채 선물에서 나올 수 있음</td>
+</tr>
+<tr>
+<td>담보</td>
+<td>펀드의 담보는 <b>미국 국채</b> 및/또는 현금·현금성 자산에 투자</td>
+</tr>
+</tbody>
+</table>
+<p data-ke-size="size16"><b>해석</b>: 국채가 <b>선물의 담보이면서 동시에 70% 국채 노출의 일부</b>가 될 수 있는 구조로 읽힙니다. 담보 자산의 가격 변동이 곧 배분 대상의 가격 변동이 됩니다. 반면 NTSX는 담보를 현금·현금성 자산으로 적어 담보와 배분 대상이 분리돼 있습니다. 두 상품에서 "담보"의 무게가 다릅니다. <code>[판단]</code></p>
+
+<h2 data-ke-size="size26">순자산 기준과 명목 노출 기준은 무엇이 달라지나요?</h2>
+<table data-ke-align="alignLeft"><caption>표 5. 배분 기준별 비교</caption>
+<thead>
+<tr>
+<th>항목</th>
+<th>순자산 기준(AOA·AOR)</th>
+<th>현물+선물(NTSX)</th>
+<th>선물 중심(ESBG)</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>비율의 합</td>
+<td>100%</td>
+<td>약 150%</td>
+<td>약 210%</td>
+</tr>
+<tr>
+<td>레버리지</td>
+<td>(관련 글 참조)</td>
+<td>있음(선물)</td>
+<td>있음(선물, 자회사)</td>
+</tr>
+<tr>
+<td>담보</td>
+<td>해당 없음</td>
+<td>현금·현금성 자산</td>
+<td>국채·현금성 자산</td>
+</tr>
+<tr>
+<td>재설정 주기</td>
+<td>(관련 글 참조)</td>
+<td>분기, 5% 이탈 시 수시</td>
+<td>월 1회, 필요 시 월중</td>
+</tr>
+<tr>
+<td>선물 교체(롤)</td>
+<td>해당 없음</td>
+<td>만기 전 새 계약으로 교체</td>
+<td>만기 전 새 계약으로 교체, 회전율 상승 가능</td>
+</tr>
+</tbody>
+</table>
+<p data-ke-size="size16"><b>해석</b>: 명목 노출 기준 상품은 <b>같은 비율 표기라도 손익의 크기가 다릅니다.</b> 70%씩 세 자산이면 각 자산이 순자산 대비 70%만큼 손익에 영향을 줍니다. 세 자산이 같은 방향으로 움직이는 시기에는 손익이 순자산 기준 상품보다 크게 나타날 수 있습니다. <code>[판단]</code></p>
+
+<h2 data-ke-size="size26">설명서를 직접 대조하면서 무엇이 확인됐나요?</h2>
+<p data-ke-size="size16">세 가지가 확인됐습니다.</p>
+<p data-ke-size="size16">첫째, <b>명목 노출의 정의가 문서에 적혀 있었습니다.</b> NTSX는 "계약 규모 × 인도 예정 국채의 시장가격", ESBG는 "선물이 가격 노출을 갖는 자산의 시장가치"와 "명목 노출 절대값의 합"을 적습니다. 비율을 읽기 전에 분모의 정의부터 확인할 수 있습니다.</p>
+<p data-ke-size="size16">둘째, <b>두 상품 모두 목표 비율에서 벗어나는 기간을 명시했습니다.</b> NTSX는 분기 리밸런싱 사이에 90/60에서 벗어날 수 있다고, ESBG는 재설정 사이에 노출이 시장에 따라 달라진다고 적습니다. 광고 문구의 비율은 <b>재설정 시점의 목표</b>입니다.</p>
+<p data-ke-size="size16">셋째, <b>두 상품 모두 액티브 ETF</b>입니다. NTSX는 모델 기반 액티브, ESBG는 액티브로 분류됩니다. 지수를 따라가는 자산배분 상품과는 배분 결정의 주체가 다릅니다.</p>
+
+<h2 data-ke-size="size26">배분 비율의 합이 100%를 넘는 상품은 어떤 순서로 확인하나요?</h2>
+<table data-ke-align="alignLeft"><caption>표 6. 명목 노출 상품 확인 순서</caption>
+<thead>
+<tr>
+<th>순서</th>
+<th>확인 항목</th>
+<th>찾을 표현</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>1</td>
+<td>비율의 분모가 순자산인가 명목 노출인가</td>
+<td>"notional exposure", "of net assets"</td>
+</tr>
+<tr>
+<td>2</td>
+<td>각 자산이 현물인가 선물인가</td>
+<td>"invests in ... securities", "futures contracts"</td>
+</tr>
+<tr>
+<td>3</td>
+<td>담보가 무엇이며 배분 대상과 겹치는가</td>
+<td>"collateral"</td>
+</tr>
+<tr>
+<td>4</td>
+<td>재설정 주기와 이탈 허용 범위</td>
+<td>"rebalanced", "reset", "deviates"</td>
+</tr>
+<tr>
+<td>5</td>
+<td>원금 이상 손실 가능성과 레버리지 위험 문구</td>
+<td>"leverage", "losing more than"</td>
+</tr>
+<tr>
+<td>6</td>
+<td>자회사 등 별도 구조가 있는가</td>
+<td>"subsidiary"</td>
+</tr>
+</tbody>
+</table>
+<p data-ke-size="size16"><b>해석</b>: 1번과 2번이 비율 숫자의 의미를 정합니다. 3번은 담보가 단순한 현금인지, 그 자체로 가격 위험을 가진 자산인지를 알려 줍니다.</p>
+
+<div>
+<h3 data-ke-size="size23">확인 우선순위</h3>
+<p data-ke-size="size16"><b>1. 비율의 분모(순자산·명목)</b></p>
+<progress value="100" max="100"></progress>
+<p data-ke-size="size16"><b>2. 현물과 선물의 구분</b></p>
+<progress value="85" max="100"></progress>
+<p data-ke-size="size16"><b>3. 담보의 종류와 역할</b></p>
+<progress value="70" max="100"></progress>
+<p data-ke-size="size16"><b>4. 재설정 주기와 이탈 범위</b></p>
+<progress value="55" max="100"></progress>
+<p data-ke-size="size16"><b>5. 자회사 구조</b></p>
+<progress value="40" max="100"></progress>
