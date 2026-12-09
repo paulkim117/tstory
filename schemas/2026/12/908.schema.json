@@ -1,0 +1,80 @@
+[
+  {
+    "@context": "http://schema.org",
+    "@type": "BlogPosting",
+    "author": {
+      "@type": "Person",
+      "logo": null,
+      "name": "Blackshoot"
+    },
+    "dateModified": "2026-12-09T02:17:00+09:00",
+    "datePublished": "2026-12-09T02:16:20+09:00",
+    "description": "OEF는 S&P 100을 추종하는 미국 상장 ETF다. S&P 500의 부분집합이지만 「시가총액 상위 100」이 아니라 상장 옵션이 있는 대형주를 위원회가 고른다. VOO와 무엇이 겹치고 무엇이 다른지, 편입 요건과 복제 방식을 1차 문서로 정리한다.이 상품을 검토하는 사람은 대개 「S&P 500보다 더 대형주에 집중된 상품」을 찾고 있다. 그 목적 자체는 이 상품과 맞는다. 다만 어떻게 100개가 정해지는지를 알고 나면 판단이 달라질 수 있다. 선정 기준에 시가총액 순위가 아닌 조건이 하나 더 들어 있기 때문이다.OEF는 어떤 ETF인가?표 1. 기본 구조항목확인값구분정식 명칭iShares S&P 100 ETF[사실]기초지수S&P 100[사실]모지수S&P 500[사실]상장 거래소NYSE Arca[사실]..",
+    "headline": "OEF ETF란? VOO와 차이, S&P 100 편입 요건과 표본추출 구조 확인",
+    "image": {
+      "@type": "ImageObject",
+      "height": "800px",
+      "url": "https://img1.daumcdn.net/thumb/R800x0/?scode=mtistory2&fname=https%3A%2F%2Ft1.daumcdn.net%2Ftistory_admin%2Fstatic%2Fimages%2FopenGraph%2Fopengraph.png",
+      "width": "800px"
+    },
+    "mainEntityOfPage": {
+      "@id": "https://mystock-note.tistory.com/908",
+      "name": null
+    },
+    "publisher": {
+      "@type": "Organization",
+      "logo": {
+        "@type": "ImageObject",
+        "height": "800px",
+        "url": "https://t1.daumcdn.net/tistory_admin/static/images/openGraph/opengraph.png",
+        "width": "800px"
+      },
+      "name": "TISTORY"
+    },
+    "url": "https://mystock-note.tistory.com/908"
+  },
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "BlogPosting",
+        "about": {
+          "@type": "Thing",
+          "alternateName": "iShares S&P 100 ETF",
+          "description": "S&P 500의 부분집합인 S&P 100을 표본추출로 추종하는 미국 상장 대형주 ETF",
+          "name": "OEF"
+        },
+        "articleSection": "미국 ETF",
+        "author": {
+          "@id": "https://mystock-note.tistory.com/#org"
+        },
+        "description": "OEF는 S&P 100을 추종하는 미국 상장 ETF다. S&P 500의 부분집합이지만 「시가총액 상위 100」이 아니라 상장 옵션이 있는 대형주를 위원회가 고른다. VOO와 무엇이 겹치고 무엇이 다른지, 편입 요건과 복제 방식을 1차 문서로 정리한다.",
+        "headline": "OEF ETF란? VOO와 차이, S&P 100 편입 요건과 표본추출 구조 확인",
+        "inLanguage": "ko",
+        "isPartOf": {
+          "@id": "https://mystock-note.tistory.com/#website"
+        },
+        "keywords": "OEF, S&P 100, S&P 500 부분집합, 상장 옵션 요건, 표본추출, 비분산, 대형주 ETF, VOO 중복, 미국 ETF 세금",
+        "publisher": {
+          "@id": "https://mystock-note.tistory.com/#org"
+        }
+      },
+      {
+        "@id": "https://mystock-note.tistory.com/#website",
+        "@type": "WebSite",
+        "inLanguage": "ko",
+        "name": "Stock Memo",
+        "publisher": {
+          "@id": "https://mystock-note.tistory.com/#org"
+        },
+        "url": "https://mystock-note.tistory.com/"
+      },
+      {
+        "@id": "https://mystock-note.tistory.com/#org",
+        "@type": "Organization",
+        "name": "Stock Memo",
+        "url": "https://mystock-note.tistory.com/"
+      }
+    ]
+  }
+]
