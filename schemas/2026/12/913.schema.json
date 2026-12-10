@@ -1,0 +1,80 @@
+[
+  {
+    "@context": "http://schema.org",
+    "@type": "BlogPosting",
+    "author": {
+      "@type": "Person",
+      "logo": null,
+      "name": "Blackshoot"
+    },
+    "dateModified": "2026-12-10T03:54:00+09:00",
+    "datePublished": "2026-12-10T03:53:05+09:00",
+    "description": "XOEF는 S&P 500에서 S&P 100 기업을 뺀 나머지를 담는 ETF다. 상위를 덜어낸 지수인데도 단일 종목 22.5% 상한이 붙어 있다. 2025년에 만들어진 신생 상품이라 성과 이력이 아직 없다. 구조와 제약을 1차 문서로 정리한다.이 상품을 검토하는 사람은 대개 「대형주 중에서도 최상위는 빼고 싶다」는 목적을 갖고 있다. 그 목적 자체는 이 상품과 맞는다. 다만 남은 것이 무엇이고, 무엇을 아직 확인할 수 없는지를 알고 나면 판단이 달라질 수 있다.XOEF는 어떤 ETF인가?표 1. 기본 구조항목확인값구분정식 명칭iShares S&P 500 ex S&P 100 ETF[사실]기초지수S&P 500 ex-S&P 100 Select Index[사실]지수 제공자S&P Dow Jones Indices —..",
+    "headline": "XOEF ETF란? S&P 500에서 상위 100기업을 뺀 잔여 — 22.5% 상한이 붙는 이유",
+    "image": {
+      "@type": "ImageObject",
+      "height": "800px",
+      "url": "https://img1.daumcdn.net/thumb/R800x0/?scode=mtistory2&fname=https%3A%2F%2Ft1.daumcdn.net%2Ftistory_admin%2Fstatic%2Fimages%2FopenGraph%2Fopengraph.png",
+      "width": "800px"
+    },
+    "mainEntityOfPage": {
+      "@id": "https://mystock-note.tistory.com/913",
+      "name": null
+    },
+    "publisher": {
+      "@type": "Organization",
+      "logo": {
+        "@type": "ImageObject",
+        "height": "800px",
+        "url": "https://t1.daumcdn.net/tistory_admin/static/images/openGraph/opengraph.png",
+        "width": "800px"
+      },
+      "name": "TISTORY"
+    },
+    "url": "https://mystock-note.tistory.com/913"
+  },
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "BlogPosting",
+        "about": {
+          "@type": "Thing",
+          "alternateName": "iShares S&P 500 ex S&P 100 ETF",
+          "description": "S&P 500에서 S&P 100 구성기업을 제외한 대형주 지수를 상한을 두고 표본추출로 추종하는 미국 상장 ETF",
+          "name": "XOEF"
+        },
+        "articleSection": "미국 ETF",
+        "author": {
+          "@id": "https://mystock-note.tistory.com/#org"
+        },
+        "description": "XOEF는 S&P 500에서 S&P 100 기업을 뺀 나머지를 담는 ETF다. 상위를 덜어낸 지수인데도 단일 종목 22.5% 상한이 붙어 있다. 2025년에 만들어진 신생 상품이라 성과 이력이 아직 없다. 구조와 제약을 1차 문서로 정리한다.",
+        "headline": "XOEF ETF란? S&P 500에서 상위 100기업을 뺀 잔여 — 22.5% 상한이 붙는 이유",
+        "inLanguage": "ko",
+        "isPartOf": {
+          "@id": "https://mystock-note.tistory.com/#website"
+        },
+        "keywords": "XOEF, S&P 500 ex S&P 100, 잔여 지수, 22.5% 상한, 분기 리밸런싱, 표본추출, 신생 ETF, 추적오차, 섹터 편중",
+        "publisher": {
+          "@id": "https://mystock-note.tistory.com/#org"
+        }
+      },
+      {
+        "@id": "https://mystock-note.tistory.com/#website",
+        "@type": "WebSite",
+        "inLanguage": "ko",
+        "name": "Stock Memo",
+        "publisher": {
+          "@id": "https://mystock-note.tistory.com/#org"
+        },
+        "url": "https://mystock-note.tistory.com/"
+      },
+      {
+        "@id": "https://mystock-note.tistory.com/#org",
+        "@type": "Organization",
+        "name": "Stock Memo",
+        "url": "https://mystock-note.tistory.com/"
+      }
+    ]
+  }
+]

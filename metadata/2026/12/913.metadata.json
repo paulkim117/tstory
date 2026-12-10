@@ -1,0 +1,20 @@
+{
+  "backup_date": "2026-12-10",
+  "body_html_length": 8360,
+  "canonical_url": "https://mystock-note.tistory.com/913",
+  "content_hash": "8fd8ec02a988f9aabdec36a3126f1df73a331c9039d28fccc2f2642009220884",
+  "json_ld_count": 2,
+  "meta_description": "XOEF는 S&P 500에서 S&P 100 기업을 뺀 나머지를 담는 ETF다. 상위를 덜어낸 지수인데도 단일 종목 22.5% 상한이 붙어 있다. 2025년에 만들어진 신생 상품이라 성과 이력이 아직 없다. 구조와 제약을 1차 문서로 정리한다.이 상품을 검토하는 사람은 대개 「대형주 중에서도 최상위는 빼고 싶다」는 목적을 갖고 있다. 그 목적 자체는 이 상품과 맞는다. 다만 남은 것이 무엇이고, 무엇을 아직 확인할 수 없는지를 알고 나면 판단이 달라질 수 있다.XOEF는 어떤 ETF인가?표 1. 기본 구조항목확인값구분정식 명칭iShares S&P 500 ex S&P 100 ETF[사실]기초지수S&P 500 ex-S&P 100 Select Index[사실]지수 제공자S&P Dow Jones Indices —..",
+  "modified_time": "2026-12-10T03:54:00+09:00",
+  "notes": [
+    "본문 regex 패턴 선택: <div\\b[^>]*class=[\\\"'][^\\\"']*contents_style[^\\\"']*[\\\"'][^>]*>(.*?)</div>"
+  ],
+  "og_description": "XOEF는 S&P 500에서 S&P 100 기업을 뺀 나머지를 담는 ETF다. 상위를 덜어낸 지수인데도 단일 종목 22.5% 상한이 붙어 있다. 2025년에 만들어진 신생 상품이라 성과 이력이 아직 없다. 구조와 제약을 1차 문서로 정리한다.이 상품을 검토하는 사람은 대개 「대형주 중에서도 최상위는 빼고 싶다」는 목적을 갖고 있다. 그 목적 자체는 이 상품과 맞는다. 다만 남은 것이 무엇이고, 무엇을 아직 확인할 수 없는지를 알고 나면 판단이 달라질 수 있다.XOEF는 어떤 ETF인가?표 1. 기본 구조항목확인값구분정식 명칭iShares S&P 500 ex S&P 100 ETF[사실]기초지수S&P 500 ex-S&P 100 Select Index[사실]지수 제공자S&P Dow Jones Indices —..",
+  "og_title": "XOEF ETF란? S&P 500에서 상위 100기업을 뺀 잔여 — 22.5% 상한이 붙는 이유",
+  "post_id": "913",
+  "published_time": "2026-12-10T03:53:05+09:00",
+  "source": "tistory_public_html",
+  "status": "published",
+  "title": "XOEF ETF란? S&P 500에서 상위 100기업을 뺀 잔여 — 22.5% 상한이 붙는 이유",
+  "url": "https://mystock-note.tistory.com/913"
+}

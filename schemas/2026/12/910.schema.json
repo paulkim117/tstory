@@ -1,0 +1,74 @@
+[
+  {
+    "@context": "http://schema.org",
+    "@type": "BlogPosting",
+    "author": {
+      "@type": "Person",
+      "logo": null,
+      "name": "Blackshoot"
+    },
+    "dateModified": "2026-12-10T00:17:01+09:00",
+    "datePublished": "2026-12-10T00:16:58+09:00",
+    "description": "지수 추종 ETF는 종목을 고르지 않는다. 그러나 보유한 주식의 의결권은 누군가 행사한다. 그 권한은 이사회에서 운용사로 위임되고, 적용 정책은 펀드 종류에 따라 갈린다. 투자자가 직접 정책을 고르는 제도도 있으나 대상이 한정된다.이 글이 다루는 것은 권한의 경로다. 누가 누구에게 위임했고, 무엇을 기준으로 투표하며, 투표하지 않기로 하는 경우는 언제이고, 그 기록은 어디에 남는가. 상품 선택을 바꾸는 항목은 아니지만, 「나는 무엇을 산 것인가」의 범위를 정확히 하는 데는 필요한 확인이다.ETF 투자자에게 의결권이 있나?두 층을 나눠야 한다. 섞으면 매번 틀린다.표 1. 의결권의 두 층층대상투자자의 권리펀드 층펀드 자체의 안건(이사 선임 등)있다. 펀드 주주로서 행사기초 종목 층펀드가 담은 개별 기업의 ..",
+    "headline": "내가 산 ETF의 의결권은 누가 쓰나 — 위임 경로와 펀드마다 갈리는 정책",
+    "image": {
+      "@type": "ImageObject",
+      "height": "800px",
+      "url": "https://img1.daumcdn.net/thumb/R800x0/?scode=mtistory2&fname=https%3A%2F%2Ft1.daumcdn.net%2Ftistory_admin%2Fstatic%2Fimages%2FopenGraph%2Fopengraph.png",
+      "width": "800px"
+    },
+    "mainEntityOfPage": {
+      "@id": "https://mystock-note.tistory.com/910",
+      "name": null
+    },
+    "publisher": {
+      "@type": "Organization",
+      "logo": {
+        "@type": "ImageObject",
+        "height": "800px",
+        "url": "https://t1.daumcdn.net/tistory_admin/static/images/openGraph/opengraph.png",
+        "width": "800px"
+      },
+      "name": "TISTORY"
+    },
+    "url": "https://mystock-note.tistory.com/910"
+  },
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "BlogPosting",
+        "articleSection": "ETF 구조",
+        "author": {
+          "@id": "https://mystock-note.tistory.com/#org"
+        },
+        "description": "지수 추종 ETF는 종목을 고르지 않는다. 그러나 보유한 주식의 의결권은 누군가 행사한다. 그 권한은 이사회에서 운용사로 위임되고, 적용 정책은 펀드 종류에 따라 갈린다. 투자자가 직접 정책을 고르는 제도도 있으나 대상이 한정된다.",
+        "headline": "내가 산 ETF의 의결권은 누가 쓰나 — 위임 경로와 펀드마다 갈리는 정책",
+        "inLanguage": "ko",
+        "isPartOf": {
+          "@id": "https://mystock-note.tistory.com/#website"
+        },
+        "keywords": "ETF 의결권, 의결권 행사 정책, 스튜어드십, 위임자문사, 추가정보서, 이해상충, 증권대여, 주주 지위, ETF 공시 문서",
+        "publisher": {
+          "@id": "https://mystock-note.tistory.com/#org"
+        }
+      },
+      {
+        "@id": "https://mystock-note.tistory.com/#website",
+        "@type": "WebSite",
+        "inLanguage": "ko",
+        "name": "Stock Memo",
+        "publisher": {
+          "@id": "https://mystock-note.tistory.com/#org"
+        },
+        "url": "https://mystock-note.tistory.com/"
+      },
+      {
+        "@id": "https://mystock-note.tistory.com/#org",
+        "@type": "Organization",
+        "name": "Stock Memo",
+        "url": "https://mystock-note.tistory.com/"
+      }
+    ]
+  }
+]
