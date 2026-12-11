@@ -1,0 +1,80 @@
+[
+  {
+    "@context": "http://schema.org",
+    "@type": "BlogPosting",
+    "author": {
+      "@type": "Person",
+      "logo": null,
+      "name": "Blackshoot"
+    },
+    "dateModified": "2026-12-11T03:02:00+09:00",
+    "datePublished": "2026-12-11T03:01:11+09:00",
+    "description": "JPST는 만기가 아주 짧은 채권을 담는 상품이라 현금 대기자금 자리에 놓이는 경우가 많다. 그런데 설명서를 열면 다른 문장이 나온다. 이 펀드는 은행업에 투자를 집중하며, 정상적 조건에서 자산의 25%를 넘겨 은행이 발행한 증권을 담는다고 스스로 적어 두었다. 이 글은 그 조항이 왜 보통의 산업 집중 서술과 방향이 반대인지, 그것이 무엇을 바꾸는지를 1차 출처 기준으로 정리한다. JPST는 어떤 ETF인가?JPST 기본 사양 (출처: 497K 요약설명서)항목내용정식 명칭JPMorgan Ultra-Short Income ETF신탁J.P. Morgan Exchange-Traded Fund Trust운용 방식액티브 — 추종 지수 없음편입 대상투자등급 달러표시 단기 고정·변동·유동금리 채무증권세부 자산회사채 ..",
+    "headline": "JPST ETF란? 현금 대기자금 상품이 은행업에 집중한다고 적는 이유 — 초단기 국채형과 차이 확인",
+    "image": {
+      "@type": "ImageObject",
+      "height": "800px",
+      "url": "https://img1.daumcdn.net/thumb/R800x0/?scode=mtistory2&fname=https%3A%2F%2Ft1.daumcdn.net%2Ftistory_admin%2Fstatic%2Fimages%2FopenGraph%2Fopengraph.png",
+      "width": "800px"
+    },
+    "mainEntityOfPage": {
+      "@id": "https://mystock-note.tistory.com/917",
+      "name": null
+    },
+    "publisher": {
+      "@type": "Organization",
+      "logo": {
+        "@type": "ImageObject",
+        "height": "800px",
+        "url": "https://t1.daumcdn.net/tistory_admin/static/images/openGraph/opengraph.png",
+        "width": "800px"
+      },
+      "name": "TISTORY"
+    },
+    "url": "https://mystock-note.tistory.com/917"
+  },
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "BlogPosting",
+        "about": {
+          "@type": "Thing",
+          "alternateName": "JPMorgan Ultra-Short Income ETF",
+          "description": "추종 지수 없이 운용하며 은행업 집중을 명시하는 미국 초단기 투자등급 채권 ETF",
+          "name": "JPST"
+        },
+        "articleSection": "미국 ETF",
+        "author": {
+          "@id": "https://mystock-note.tistory.com/#org"
+        },
+        "description": "JPMorgan Ultra-Short Income ETF(JPST)를 1차 출처로 정리했다. 자산의 25% 초과를 은행업에 투자한다고 명시하는 집중 조항, 지수형 상품의 사전 고지와의 방향 차이, 듀레이션 1년 목표의 예외 조항을 확인한다.",
+        "headline": "JPST ETF란? 현금 대기자금 상품이 은행업에 집중한다고 적는 이유 — 초단기 국채형과 차이 확인",
+        "inLanguage": "ko",
+        "isPartOf": {
+          "@id": "https://mystock-note.tistory.com/#website"
+        },
+        "keywords": "JPST, 미국 초단기 채권 ETF, 액티브 채권 ETF, 산업 집중 조항, 은행업 집중, 신용 위험, 듀레이션, 미국 ETF 세금",
+        "publisher": {
+          "@id": "https://mystock-note.tistory.com/#org"
+        }
+      },
+      {
+        "@id": "https://mystock-note.tistory.com/#website",
+        "@type": "WebSite",
+        "inLanguage": "ko",
+        "name": "Stock Memo",
+        "publisher": {
+          "@id": "https://mystock-note.tistory.com/#org"
+        },
+        "url": "https://mystock-note.tistory.com/"
+      },
+      {
+        "@id": "https://mystock-note.tistory.com/#org",
+        "@type": "Organization",
+        "name": "Stock Memo",
+        "url": "https://mystock-note.tistory.com/"
+      }
+    ]
+  }
+]

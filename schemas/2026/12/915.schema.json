@@ -1,0 +1,87 @@
+[
+  {
+    "@context": "http://schema.org",
+    "@type": "BlogPosting",
+    "author": {
+      "@type": "Person",
+      "logo": null,
+      "name": "Blackshoot"
+    },
+    "dateModified": "2026-12-11T01:54:00+09:00",
+    "datePublished": "2026-12-11T01:53:45+09:00",
+    "description": "ETF가 추종하는 지수는 보통 바깥 회사가 만든다. SCHK는 다르다. 이 상품이 따라가는 Schwab 1000 지수는 운용사와 같은 그룹 안에서 만들어졌고, 2025년 3월에는 그 지수를 관리하는 자리가 계열사에서 운용사 자신에게로 넘어왔다. 같은 지수를 쓰는 형제 펀드와 투자 하한이 다르다는 점도 함께 확인된다. 이 글은 그 구조와 그것이 무엇을 바꾸는지를 1차 출처 기준으로 정리한다. SCHK는 어떤 ETF인가?SCHK 기본 사양 (출처: 발행사 SEC 제출 서류)항목내용정식 명칭Schwab 1000 Index ETF추종 지수Schwab 1000 Index지수 구성미국 상장 기업 중 시가총액 상위 1,000종목가중 방식부동주 조정 시가총액 가중상장일2017-10-11상장 거래소NYSE Arca최소 ..",
+    "headline": "SCHK ETF란? 추종 지수의 주인이 2025년에 바뀌었다 — 계열사에서 운용사로, 90% 투자 정책 확인",
+    "image": {
+      "@type": "ImageObject",
+      "height": "800px",
+      "url": "https://img1.daumcdn.net/thumb/R800x0/?scode=mtistory2&fname=https%3A%2F%2Ft1.daumcdn.net%2Ftistory_admin%2Fstatic%2Fimages%2FopenGraph%2Fopengraph.png",
+      "width": "800px"
+    },
+    "mainEntityOfPage": {
+      "@id": "https://mystock-note.tistory.com/915",
+      "name": null
+    },
+    "publisher": {
+      "@type": "Organization",
+      "logo": {
+        "@type": "ImageObject",
+        "height": "800px",
+        "url": "https://t1.daumcdn.net/tistory_admin/static/images/openGraph/opengraph.png",
+        "width": "800px"
+      },
+      "name": "TISTORY"
+    },
+    "url": "https://mystock-note.tistory.com/915"
+  },
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "BlogPosting",
+        "about": {
+          "@type": "Thing",
+          "alternateName": "Schwab 1000 Index ETF",
+          "description": "운용사가 직접 관리하는 Schwab 1000 지수를 추종하는 미국 대형·중형주 ETF",
+          "name": "SCHK"
+        },
+        "articleSection": "미국 ETF",
+        "author": {
+          "@id": "https://mystock-note.tistory.com/#org"
+        },
+        "description": "Schwab 1000 Index ETF(SCHK)를 1차 출처로 정리했다. 2025-03-31 지수 스폰서십이 계열사에서 운용사로 이전된 경위, 구성종목 결정 권한, 같은 지수를 쓰는 뮤추얼펀드와의 투자 하한 차이(90% 대 80%)를 확인한다.",
+        "headline": "SCHK ETF란? 추종 지수의 주인이 2025년에 바뀌었다 — 계열사에서 운용사로, 90% 투자 정책 확인",
+        "inLanguage": "ko",
+        "isPartOf": {
+          "@id": "https://mystock-note.tistory.com/#website"
+        },
+        "keywords": "SCHK, Schwab 1000 Index ETF, 자체 지수, 계열 지수, 지수 스폰서, 미국 대형주 ETF, 90% 투자 정책, 미국 ETF 세금",
+        "mentions": [
+          {
+            "@type": "Thing",
+            "alternateName": "Schwab 1000 Index Fund",
+            "name": "SNXFX"
+          }
+        ],
+        "publisher": {
+          "@id": "https://mystock-note.tistory.com/#org"
+        }
+      },
+      {
+        "@id": "https://mystock-note.tistory.com/#website",
+        "@type": "WebSite",
+        "inLanguage": "ko",
+        "name": "Stock Memo",
+        "publisher": {
+          "@id": "https://mystock-note.tistory.com/#org"
+        },
+        "url": "https://mystock-note.tistory.com/"
+      },
+      {
+        "@id": "https://mystock-note.tistory.com/#org",
+        "@type": "Organization",
+        "name": "Stock Memo",
+        "url": "https://mystock-note.tistory.com/"
+      }
+    ]
+  }
+]

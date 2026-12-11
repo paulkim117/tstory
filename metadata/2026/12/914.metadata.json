@@ -1,0 +1,20 @@
+{
+  "backup_date": "2026-12-11",
+  "body_html_length": 7876,
+  "canonical_url": "https://mystock-note.tistory.com/914",
+  "content_hash": "83fbc8becbf2186d2391056ea9ddc45e8e9b2b638ae7c678d2381e7823056a8b",
+  "json_ld_count": 2,
+  "meta_description": "XLG는 S&P 500 안에서 시가총액 상위 50개 기업만 담는 ETF다. 판단이 들어가지 않는 단순 규모 기준이고, 복제는 전종목 보유 방식이다. 다만 구성종목 수는 50이 아니며, 성과 이력의 앞부분은 다른 펀드의 것이다.이 상품을 찾는 사람은 대개 「S&P 500보다 더 위쪽에 집중하고 싶다」는 목적을 갖고 있다. 그 목적에는 정확히 맞는 상품이다. 확인이 필요한 것은 집중의 정도와 성과표를 어디서부터 읽어야 하는가다.XLG는 어떤 ETF인가?표 1. 기본 구조항목확인값구분정식 명칭Invesco S&P 500 Top 50 ETF[사실]기초지수S&P 500 Top 50 Index[사실]지수 제공자S&P Dow Jones Indices — 발행사와 별개[사실]상장 거래소NYSE Arca[사실]설정일20..",
+  "modified_time": "2026-12-11T00:54:00+09:00",
+  "notes": [
+    "본문 regex 패턴 선택: <div\\b[^>]*class=[\\\"'][^\\\"']*contents_style[^\\\"']*[\\\"'][^>]*>(.*?)</div>"
+  ],
+  "og_description": "XLG는 S&P 500 안에서 시가총액 상위 50개 기업만 담는 ETF다. 판단이 들어가지 않는 단순 규모 기준이고, 복제는 전종목 보유 방식이다. 다만 구성종목 수는 50이 아니며, 성과 이력의 앞부분은 다른 펀드의 것이다.이 상품을 찾는 사람은 대개 「S&P 500보다 더 위쪽에 집중하고 싶다」는 목적을 갖고 있다. 그 목적에는 정확히 맞는 상품이다. 확인이 필요한 것은 집중의 정도와 성과표를 어디서부터 읽어야 하는가다.XLG는 어떤 ETF인가?표 1. 기본 구조항목확인값구분정식 명칭Invesco S&P 500 Top 50 ETF[사실]기초지수S&P 500 Top 50 Index[사실]지수 제공자S&P Dow Jones Indices — 발행사와 별개[사실]상장 거래소NYSE Arca[사실]설정일20..",
+  "og_title": "XLG ETF란? S&P 500 상위 50만 담는 구조 — 50기업인데 51종목인 이유",
+  "post_id": "914",
+  "published_time": "2026-12-11T00:53:21+09:00",
+  "source": "tistory_public_html",
+  "status": "published",
+  "title": "XLG ETF란? S&P 500 상위 50만 담는 구조 — 50기업인데 51종목인 이유",
+  "url": "https://mystock-note.tistory.com/914"
+}

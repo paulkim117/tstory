@@ -1,0 +1,20 @@
+{
+  "backup_date": "2026-12-11",
+  "body_html_length": 7683,
+  "canonical_url": "https://mystock-note.tistory.com/917",
+  "content_hash": "789470f5a98bbeb9fd91a9c5767dc0497f7d6bc234fae35f138827aacb2198ba",
+  "json_ld_count": 2,
+  "meta_description": "JPST는 만기가 아주 짧은 채권을 담는 상품이라 현금 대기자금 자리에 놓이는 경우가 많다. 그런데 설명서를 열면 다른 문장이 나온다. 이 펀드는 은행업에 투자를 집중하며, 정상적 조건에서 자산의 25%를 넘겨 은행이 발행한 증권을 담는다고 스스로 적어 두었다. 이 글은 그 조항이 왜 보통의 산업 집중 서술과 방향이 반대인지, 그것이 무엇을 바꾸는지를 1차 출처 기준으로 정리한다. JPST는 어떤 ETF인가?JPST 기본 사양 (출처: 497K 요약설명서)항목내용정식 명칭JPMorgan Ultra-Short Income ETF신탁J.P. Morgan Exchange-Traded Fund Trust운용 방식액티브 — 추종 지수 없음편입 대상투자등급 달러표시 단기 고정·변동·유동금리 채무증권세부 자산회사채 ..",
+  "modified_time": "2026-12-11T03:02:00+09:00",
+  "notes": [
+    "본문 regex 패턴 선택: <div\\b[^>]*class=[\\\"'][^\\\"']*contents_style[^\\\"']*[\\\"'][^>]*>(.*?)</div>"
+  ],
+  "og_description": "JPST는 만기가 아주 짧은 채권을 담는 상품이라 현금 대기자금 자리에 놓이는 경우가 많다. 그런데 설명서를 열면 다른 문장이 나온다. 이 펀드는 은행업에 투자를 집중하며, 정상적 조건에서 자산의 25%를 넘겨 은행이 발행한 증권을 담는다고 스스로 적어 두었다. 이 글은 그 조항이 왜 보통의 산업 집중 서술과 방향이 반대인지, 그것이 무엇을 바꾸는지를 1차 출처 기준으로 정리한다. JPST는 어떤 ETF인가?JPST 기본 사양 (출처: 497K 요약설명서)항목내용정식 명칭JPMorgan Ultra-Short Income ETF신탁J.P. Morgan Exchange-Traded Fund Trust운용 방식액티브 — 추종 지수 없음편입 대상투자등급 달러표시 단기 고정·변동·유동금리 채무증권세부 자산회사채 ..",
+  "og_title": "JPST ETF란? 현금 대기자금 상품이 은행업에 집중한다고 적는 이유 — 초단기 국채형과 차이 확인",
+  "post_id": "917",
+  "published_time": "2026-12-11T03:01:11+09:00",
+  "source": "tistory_public_html",
+  "status": "published",
+  "title": "JPST ETF란? 현금 대기자금 상품이 은행업에 집중한다고 적는 이유 — 초단기 국채형과 차이 확인",
+  "url": "https://mystock-note.tistory.com/917"
+}

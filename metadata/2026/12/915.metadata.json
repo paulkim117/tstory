@@ -1,0 +1,20 @@
+{
+  "backup_date": "2026-12-11",
+  "body_html_length": 10169,
+  "canonical_url": "https://mystock-note.tistory.com/915",
+  "content_hash": "ad41aa4c9b5f0471b0f3912cdb289e9749b18cbb7c94c821816dec39ce1696bc",
+  "json_ld_count": 2,
+  "meta_description": "ETF가 추종하는 지수는 보통 바깥 회사가 만든다. SCHK는 다르다. 이 상품이 따라가는 Schwab 1000 지수는 운용사와 같은 그룹 안에서 만들어졌고, 2025년 3월에는 그 지수를 관리하는 자리가 계열사에서 운용사 자신에게로 넘어왔다. 같은 지수를 쓰는 형제 펀드와 투자 하한이 다르다는 점도 함께 확인된다. 이 글은 그 구조와 그것이 무엇을 바꾸는지를 1차 출처 기준으로 정리한다. SCHK는 어떤 ETF인가?SCHK 기본 사양 (출처: 발행사 SEC 제출 서류)항목내용정식 명칭Schwab 1000 Index ETF추종 지수Schwab 1000 Index지수 구성미국 상장 기업 중 시가총액 상위 1,000종목가중 방식부동주 조정 시가총액 가중상장일2017-10-11상장 거래소NYSE Arca최소 ..",
+  "modified_time": "2026-12-11T01:54:00+09:00",
+  "notes": [
+    "본문 regex 패턴 선택: <div\\b[^>]*class=[\\\"'][^\\\"']*contents_style[^\\\"']*[\\\"'][^>]*>(.*?)</div>"
+  ],
+  "og_description": "ETF가 추종하는 지수는 보통 바깥 회사가 만든다. SCHK는 다르다. 이 상품이 따라가는 Schwab 1000 지수는 운용사와 같은 그룹 안에서 만들어졌고, 2025년 3월에는 그 지수를 관리하는 자리가 계열사에서 운용사 자신에게로 넘어왔다. 같은 지수를 쓰는 형제 펀드와 투자 하한이 다르다는 점도 함께 확인된다. 이 글은 그 구조와 그것이 무엇을 바꾸는지를 1차 출처 기준으로 정리한다. SCHK는 어떤 ETF인가?SCHK 기본 사양 (출처: 발행사 SEC 제출 서류)항목내용정식 명칭Schwab 1000 Index ETF추종 지수Schwab 1000 Index지수 구성미국 상장 기업 중 시가총액 상위 1,000종목가중 방식부동주 조정 시가총액 가중상장일2017-10-11상장 거래소NYSE Arca최소 ..",
+  "og_title": "SCHK ETF란? 추종 지수의 주인이 2025년에 바뀌었다 — 계열사에서 운용사로, 90% 투자 정책 확인",
+  "post_id": "915",
+  "published_time": "2026-12-11T01:53:45+09:00",
+  "source": "tistory_public_html",
+  "status": "published",
+  "title": "SCHK ETF란? 추종 지수의 주인이 2025년에 바뀌었다 — 계열사에서 운용사로, 90% 투자 정책 확인",
+  "url": "https://mystock-note.tistory.com/915"
+}
