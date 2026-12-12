@@ -1,0 +1,50 @@
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "BlogPosting",
+      "articleSection": "미국 ETF",
+      "author": {
+        "@id": "https://mystock-note.tistory.com/#org"
+      },
+      "description": "OIH와 IEZ를 1차 출처로 대조했다. 매출 비율(신규 50%·기존 25%)로 기업을 고르는 방식과 지수 제공자의 업종 분류로 고르는 방식의 차이, 규모 범위, 소급 산출 구간을 확인한다.",
+      "headline": "오일서비스 ETF 비교: OIH·IEZ — 매출 비율로 고르나, 업종 분류로 고르나",
+      "inLanguage": "ko",
+      "isPartOf": {
+        "@id": "https://mystock-note.tistory.com/#website"
+      },
+      "keywords": "OIH, IEZ, 오일서비스 ETF, 석유 장비 ETF, 에너지 하위산업, 매출 요건, 업종 분류, 미국 ETF 세금",
+      "mentions": [
+        {
+          "@type": "Thing",
+          "alternateName": "VanEck Oil Services ETF",
+          "name": "OIH"
+        },
+        {
+          "@type": "Thing",
+          "alternateName": "iShares U.S. Oil Equipment & Services ETF",
+          "name": "IEZ"
+        }
+      ],
+      "publisher": {
+        "@id": "https://mystock-note.tistory.com/#org"
+      }
+    },
+    {
+      "@id": "https://mystock-note.tistory.com/#website",
+      "@type": "WebSite",
+      "inLanguage": "ko",
+      "name": "Stock Memo",
+      "publisher": {
+        "@id": "https://mystock-note.tistory.com/#org"
+      },
+      "url": "https://mystock-note.tistory.com/"
+    },
+    {
+      "@id": "https://mystock-note.tistory.com/#org",
+      "@type": "Organization",
+      "name": "Stock Memo",
+      "url": "https://mystock-note.tistory.com/"
+    }
+  ]
+}

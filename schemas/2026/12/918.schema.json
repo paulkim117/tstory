@@ -1,0 +1,55 @@
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "BlogPosting",
+      "articleSection": "미국 ETF",
+      "author": {
+        "@id": "https://mystock-note.tistory.com/#org"
+      },
+      "description": "MINT·ICSH·GSY를 1차 출처로 대조했다. 듀레이션과 만기 중 무엇을 한도로 적었는지, 평균만기 180일과 3년의 차이, 투자 정책의 기준 자산이 순자산인지 총자산인지까지 확인한다.",
+      "headline": "미국 초단기 채권 ETF 비교: MINT·ICSH·GSY — '초단기'가 가리키는 기간이 서로 다르다",
+      "inLanguage": "ko",
+      "isPartOf": {
+        "@id": "https://mystock-note.tistory.com/#website"
+      },
+      "keywords": "MINT, ICSH, GSY, 미국 초단기 채권 ETF, 액티브 채권 ETF, 듀레이션, 가중평균만기, 현금성 자산, 미국 ETF 세금",
+      "mentions": [
+        {
+          "@type": "Thing",
+          "alternateName": "PIMCO Enhanced Short Maturity Active ETF",
+          "name": "MINT"
+        },
+        {
+          "@type": "Thing",
+          "alternateName": "iShares Ultra Short Duration Bond Active ETF",
+          "name": "ICSH"
+        },
+        {
+          "@type": "Thing",
+          "alternateName": "Invesco Ultra Short Duration ETF",
+          "name": "GSY"
+        }
+      ],
+      "publisher": {
+        "@id": "https://mystock-note.tistory.com/#org"
+      }
+    },
+    {
+      "@id": "https://mystock-note.tistory.com/#website",
+      "@type": "WebSite",
+      "inLanguage": "ko",
+      "name": "Stock Memo",
+      "publisher": {
+        "@id": "https://mystock-note.tistory.com/#org"
+      },
+      "url": "https://mystock-note.tistory.com/"
+    },
+    {
+      "@id": "https://mystock-note.tistory.com/#org",
+      "@type": "Organization",
+      "name": "Stock Memo",
+      "url": "https://mystock-note.tistory.com/"
+    }
+  ]
+}

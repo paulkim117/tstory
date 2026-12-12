@@ -1,0 +1,23 @@
+{
+  "backup_date": "2026-12-12",
+  "body_html_length": 7040,
+  "canonical_url": "https://mystock-note.tistory.com/921",
+  "content_hash": "b87cc7bcca6c9df843bcdf53b43329c45bbd12f02b5fcf4a7331163a5bb2cf0f",
+  "json_ld_count": 1,
+  "meta_description": "석유 회사에 장비를 대고 시추를 대행하는 기업들을 \"오일서비스\"라고 부른다. 이 영역에 투자하는 미국 ETF 중 OIH와 IEZ는 같은 범주로 묶이지만 편입 기준을 정하는 방식이 다르다. OIH의 지수는 매출의 몇 퍼센트가 오일서비스에서 나오는지로 기업을 고르고, IEZ의 지수는 지수 제공자의 업종 분류로 고른다. 이 글은 그 차이가 무엇을 바꾸는지를 1차 출처 기준으로 정리한다. 두 상품은 각각 무엇을 추종하나?기본 사양 (출처: SEC 제출 서류)항목OIHIEZ정식 명칭VanEck Oil Services ETFiShares U.S. Oil Equipment & Services ETF추종 지수MVIS US Listed Oil Services 25 IndexDow Jones U.S. Select Oil ..",
+  "modified_time": "2026-12-12T03:32:00+09:00",
+  "notes": [
+    "본문 regex 패턴 선택: <div\\b[^>]*class=[\\\"'][^\\\"']*contents_style[^\\\"']*[\\\"'][^>]*>(.*?)</div>",
+    {
+      "invalid_json_ld_raw": "{\"@context\":\"http://schema.org\",\"@type\":\"BlogPosting\",\"mainEntityOfPage\":{\"@id\":\"https://mystock-note.tistory.com/921\",\"name\":null},\"url\":\"https://mystock-note.tistory.com/921\",\"headline\":\"오일서비스 ETF 비교: OIH·IEZ — 매출 비율로 고르나, 업종 분류로 고르나\",\"description\":\"석유 회사에 장비를 대고 시추를 대행하는 기업들을 \"오일서비스\"라고 부른다. 이 영역에 투자하는 미국 ETF 중 OIH와 IEZ는 같은 범주로 묶이지만 편입 기준을 정하는 방식이 다르다. OIH의 지수는 매출의 몇 퍼센트가 오일서비스에서 나오는지로 기업을 고르고, IEZ의 지수는 지수 제공자의 업종 분류로 고른다. 이 글은 그 차이가 무엇을 바꾸는지를 1차 출처 기준으로 정리한다. 두 상품은 각각 무엇을 추종하나?기본 사양 (출처: SEC 제출 서류)항목OIHIEZ정식 명칭VanEck Oil Services ETFiShares U.S. Oil Equipment & Services ETF추종 지수MVIS US Listed Oil Services 25 IndexDow Jones U.S. Select Oil ..\",\"author\":{\"@type\":\"Person\",\"name\":\"Blackshoot\",\"logo\":null},\"image\":{\"@type\":\"ImageObject\",\"url\":\"https://img1.daumcdn.net/thumb/R800x0/?scode=mtistory2&fname=https%3A%2F%2Ft1.daumcdn.net%2Ftistory_admin%2Fstatic%2Fimages%2FopenGraph%2Fopengraph.png\",\"width\":\"800px\",\"height\":\"800px\"},\"datePublished\":\"2026-12-12T03:31:37+09:00\",\"dateModified\":\"2026-12-12T03:32:00+09:00\",\"publisher\":{\"@type\":\"Organization\",\"name\":\"TISTORY\",\"logo\":{\"@type\":\"ImageObject\",\"url\":\"https://t1.daumcdn.net/tistory_admin/static/images/openGraph/opengraph.png\",\"width\":\"800px\",\"height\":\"800px\"}}}"
+    }
+  ],
+  "og_description": "석유 회사에 장비를 대고 시추를 대행하는 기업들을 \"오일서비스\"라고 부른다. 이 영역에 투자하는 미국 ETF 중 OIH와 IEZ는 같은 범주로 묶이지만 편입 기준을 정하는 방식이 다르다. OIH의 지수는 매출의 몇 퍼센트가 오일서비스에서 나오는지로 기업을 고르고, IEZ의 지수는 지수 제공자의 업종 분류로 고른다. 이 글은 그 차이가 무엇을 바꾸는지를 1차 출처 기준으로 정리한다. 두 상품은 각각 무엇을 추종하나?기본 사양 (출처: SEC 제출 서류)항목OIHIEZ정식 명칭VanEck Oil Services ETFiShares U.S. Oil Equipment & Services ETF추종 지수MVIS US Listed Oil Services 25 IndexDow Jones U.S. Select Oil ..",
+  "og_title": "오일서비스 ETF 비교: OIH·IEZ — 매출 비율로 고르나, 업종 분류로 고르나",
+  "post_id": "921",
+  "published_time": "2026-12-12T03:31:37+09:00",
+  "source": "tistory_public_html",
+  "status": "published",
+  "title": "오일서비스 ETF 비교: OIH·IEZ — 매출 비율로 고르나, 업종 분류로 고르나",
+  "url": "https://mystock-note.tistory.com/921"
+}

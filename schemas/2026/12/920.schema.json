@@ -1,0 +1,44 @@
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "BlogPosting",
+      "about": {
+        "@type": "Thing",
+        "alternateName": "Vanguard Information Technology ETF",
+        "description": "미국 상장 대·중·소형 IT 기업을 MSCI US IMI 25/50 지수로 담는 섹터 ETF",
+        "name": "VGT"
+      },
+      "articleSection": "미국 ETF",
+      "author": {
+        "@id": "https://mystock-note.tistory.com/#org"
+      },
+      "description": "VGT를 1차 출처로 정리했다. XLK·IYW와 모집단 차이(S&P 500·Russell 1000·MSCI US IMI), 25/50 캡핑, 2010년과 2018년 지수 변경 이력, ETF 주식 클래스 구조를 확인한다.",
+      "headline": "VGT ETF란? XLK·IYW와 차이 — 소형주까지 담는 IT 섹터 지수와 25/50 캡 확인",
+      "inLanguage": "ko",
+      "isPartOf": {
+        "@id": "https://mystock-note.tistory.com/#website"
+      },
+      "keywords": "VGT, 뱅가드 IT ETF, 미국 기술주 ETF, XLK 차이, IYW 차이, MSCI US IMI, 25/50 캡, 섹터 ETF, 미국 ETF 세금",
+      "publisher": {
+        "@id": "https://mystock-note.tistory.com/#org"
+      }
+    },
+    {
+      "@id": "https://mystock-note.tistory.com/#website",
+      "@type": "WebSite",
+      "inLanguage": "ko",
+      "name": "Stock Memo",
+      "publisher": {
+        "@id": "https://mystock-note.tistory.com/#org"
+      },
+      "url": "https://mystock-note.tistory.com/"
+    },
+    {
+      "@id": "https://mystock-note.tistory.com/#org",
+      "@type": "Organization",
+      "name": "Stock Memo",
+      "url": "https://mystock-note.tistory.com/"
+    }
+  ]
+}

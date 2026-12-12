@@ -1,0 +1,23 @@
+{
+  "backup_date": "2026-12-12",
+  "body_html_length": 8596,
+  "canonical_url": "https://mystock-note.tistory.com/918",
+  "content_hash": "d0fcfde64b55b353ecc590f300ad8b047fa2b6e5b60c01e2b5d43cf61cda17cf",
+  "json_ld_count": 1,
+  "meta_description": "현금 대기자금 자리에 놓는 미국 채권 ETF들은 대부분 \"초단기\"라는 말을 쓴다. 그런데 설명서를 펴보면 그 말이 가리키는 기간이 상품마다 다르다. 어떤 상품은 만기를 180일로 묶고, 어떤 상품은 평균 만기 3년까지 허용한다. 같은 범주 이름 안에서 6배 넘는 차이가 난다. 이 글은 MINT·ICSH·GSY 세 상품이 시간을 어떻게 재고 어디까지 허용하는지를 1차 출처 기준으로 나란히 정리한다. 세 상품은 각각 무엇인가?기본 사양 (출처: 각 발행사 SEC 제출 서류)항목MINTICSHGSY정식 명칭PIMCO Enhanced Short Maturity Active ETFiShares Ultra Short Duration Bond Active ETFInvesco Ultra Short Duration ET..",
+  "modified_time": "2026-12-12T00:07:23+09:00",
+  "notes": [
+    "본문 regex 패턴 선택: <div\\b[^>]*class=[\\\"'][^\\\"']*contents_style[^\\\"']*[\\\"'][^>]*>(.*?)</div>",
+    {
+      "invalid_json_ld_raw": "{\"@context\":\"http://schema.org\",\"@type\":\"BlogPosting\",\"mainEntityOfPage\":{\"@id\":\"https://mystock-note.tistory.com/918\",\"name\":null},\"url\":\"https://mystock-note.tistory.com/918\",\"headline\":\"미국 초단기 채권 ETF 비교: MINT·ICSH·GSY — '초단기'가 가리키는 기간이 서로 다르다\",\"description\":\"현금 대기자금 자리에 놓는 미국 채권 ETF들은 대부분 \"초단기\"라는 말을 쓴다. 그런데 설명서를 펴보면 그 말이 가리키는 기간이 상품마다 다르다. 어떤 상품은 만기를 180일로 묶고, 어떤 상품은 평균 만기 3년까지 허용한다. 같은 범주 이름 안에서 6배 넘는 차이가 난다. 이 글은 MINT·ICSH·GSY 세 상품이 시간을 어떻게 재고 어디까지 허용하는지를 1차 출처 기준으로 나란히 정리한다. 세 상품은 각각 무엇인가?기본 사양 (출처: 각 발행사 SEC 제출 서류)항목MINTICSHGSY정식 명칭PIMCO Enhanced Short Maturity Active ETFiShares Ultra Short Duration Bond Active ETFInvesco Ultra Short Duration ET..\",\"author\":{\"@type\":\"Person\",\"name\":\"Blackshoot\",\"logo\":null},\"image\":{\"@type\":\"ImageObject\",\"url\":\"https://img1.daumcdn.net/thumb/R800x0/?scode=mtistory2&fname=https%3A%2F%2Ft1.daumcdn.net%2Ftistory_admin%2Fstatic%2Fimages%2FopenGraph%2Fopengraph.png\",\"width\":\"800px\",\"height\":\"800px\"},\"datePublished\":\"2026-12-12T00:01:28+09:00\",\"dateModified\":\"2026-12-12T00:07:23+09:00\",\"publisher\":{\"@type\":\"Organization\",\"name\":\"TISTORY\",\"logo\":{\"@type\":\"ImageObject\",\"url\":\"https://t1.daumcdn.net/tistory_admin/static/images/openGraph/opengraph.png\",\"width\":\"800px\",\"height\":\"800px\"}}}"
+    }
+  ],
+  "og_description": "현금 대기자금 자리에 놓는 미국 채권 ETF들은 대부분 \"초단기\"라는 말을 쓴다. 그런데 설명서를 펴보면 그 말이 가리키는 기간이 상품마다 다르다. 어떤 상품은 만기를 180일로 묶고, 어떤 상품은 평균 만기 3년까지 허용한다. 같은 범주 이름 안에서 6배 넘는 차이가 난다. 이 글은 MINT·ICSH·GSY 세 상품이 시간을 어떻게 재고 어디까지 허용하는지를 1차 출처 기준으로 나란히 정리한다. 세 상품은 각각 무엇인가?기본 사양 (출처: 각 발행사 SEC 제출 서류)항목MINTICSHGSY정식 명칭PIMCO Enhanced Short Maturity Active ETFiShares Ultra Short Duration Bond Active ETFInvesco Ultra Short Duration ET..",
+  "og_title": "미국 초단기 채권 ETF 비교: MINT·ICSH·GSY — '초단기'가 가리키는 기간이 서로 다르다",
+  "post_id": "918",
+  "published_time": "2026-12-12T00:01:28+09:00",
+  "source": "tistory_public_html",
+  "status": "published",
+  "title": "미국 초단기 채권 ETF 비교: MINT·ICSH·GSY — '초단기'가 가리키는 기간이 서로 다르다",
+  "url": "https://mystock-note.tistory.com/918"
+}

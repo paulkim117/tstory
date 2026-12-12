@@ -1,0 +1,106 @@
+[
+  {
+    "@context": "http://schema.org",
+    "@type": "BlogPosting",
+    "author": {
+      "@type": "Person",
+      "logo": null,
+      "name": "Blackshoot"
+    },
+    "dateModified": "2026-12-12T01:04:34+09:00",
+    "datePublished": "2026-12-12T01:01:45+09:00",
+    "description": "미국에 상장된 통화 상품 중 상당수는 선물로 환율을 따라간다. CurrencyShares 계열 여섯 상품은 다르다. 유로·엔·스위스프랑·파운드·캐나다달러·호주달러를 실제 은행 예금으로 보유한다. 예금이므로 이자가 붙고, 이자가 수수료를 넘으면 분배가 나오며, 모자라면 1주가 대표하는 외화가 줄어든다. 금리가 음수였던 시기에는 예금에서 돈이 빠져나갔다. 이 글은 그 구조를 여섯 상품의 SEC 연차보고서 기준으로 정리한다. 여섯 상품은 각각 무엇을 담나?CurrencyShares 통화 신탁 6종 (출처: 각 신탁 SEC 연차·분기보고서)티커보유 통화후원사 수수료FXE유로연 0.40%FXY일본 엔연 0.40%FXF스위스 프랑연 0.40%FXB영국 파운드연 0.40%FXC캐나다 달러연 0.40%FXA호주 달러연..",
+    "headline": "통화 신탁 FXE·FXY·FXF·FXB·FXC·FXA 비교 — 외화 예금 이자와 0.40% 수수료가 분배를 가른다",
+    "image": {
+      "@type": "ImageObject",
+      "height": "800px",
+      "url": "https://img1.daumcdn.net/thumb/R800x0/?scode=mtistory2&fname=https%3A%2F%2Ft1.daumcdn.net%2Ftistory_admin%2Fstatic%2Fimages%2FopenGraph%2Fopengraph.png",
+      "width": "800px"
+    },
+    "mainEntityOfPage": {
+      "@id": "https://mystock-note.tistory.com/919",
+      "name": null
+    },
+    "publisher": {
+      "@type": "Organization",
+      "logo": {
+        "@type": "ImageObject",
+        "height": "800px",
+        "url": "https://t1.daumcdn.net/tistory_admin/static/images/openGraph/opengraph.png",
+        "width": "800px"
+      },
+      "name": "TISTORY"
+    },
+    "url": "https://mystock-note.tistory.com/919"
+  },
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "BlogPosting",
+        "articleSection": "미국 ETF",
+        "author": {
+          "@id": "https://mystock-note.tistory.com/#org"
+        },
+        "description": "CurrencyShares 통화 신탁 6종을 SEC 연차보고서로 정리했다. 외화를 은행 예금으로 보유하는 구조, 예금 금리와 0.40% 수수료가 분배와 1주당 외화량을 정하는 방식, 음수 금리 시기의 비용, 예금보험 부재를 확인한다.",
+        "headline": "통화 신탁 FXE·FXY·FXF·FXB·FXC·FXA 비교 — 외화 예금 이자와 0.40% 수수료가 분배를 가른다",
+        "inLanguage": "ko",
+        "isPartOf": {
+          "@id": "https://mystock-note.tistory.com/#website"
+        },
+        "keywords": "FXE, FXY, FXF, FXB, FXC, FXA, 통화 ETF, CurrencyShares, 외화 예금, 음수 금리, 그랜터 신탁, 미국 ETF 세금",
+        "mentions": [
+          {
+            "@type": "Thing",
+            "alternateName": "Invesco CurrencyShares Euro Currency Trust",
+            "name": "FXE"
+          },
+          {
+            "@type": "Thing",
+            "alternateName": "Invesco CurrencyShares Japanese Yen Trust",
+            "name": "FXY"
+          },
+          {
+            "@type": "Thing",
+            "alternateName": "Invesco CurrencyShares Swiss Franc Trust",
+            "name": "FXF"
+          },
+          {
+            "@type": "Thing",
+            "alternateName": "Invesco CurrencyShares British Pound Sterling Trust",
+            "name": "FXB"
+          },
+          {
+            "@type": "Thing",
+            "alternateName": "Invesco CurrencyShares Canadian Dollar Trust",
+            "name": "FXC"
+          },
+          {
+            "@type": "Thing",
+            "alternateName": "Invesco CurrencyShares Australian Dollar Trust",
+            "name": "FXA"
+          }
+        ],
+        "publisher": {
+          "@id": "https://mystock-note.tistory.com/#org"
+        }
+      },
+      {
+        "@id": "https://mystock-note.tistory.com/#website",
+        "@type": "WebSite",
+        "inLanguage": "ko",
+        "name": "Stock Memo",
+        "publisher": {
+          "@id": "https://mystock-note.tistory.com/#org"
+        },
+        "url": "https://mystock-note.tistory.com/"
+      },
+      {
+        "@id": "https://mystock-note.tistory.com/#org",
+        "@type": "Organization",
+        "name": "Stock Memo",
+        "url": "https://mystock-note.tistory.com/"
+      }
+    ]
+  }
+]
