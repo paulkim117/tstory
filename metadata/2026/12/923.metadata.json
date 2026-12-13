@@ -1,0 +1,23 @@
+{
+  "backup_date": "2026-12-13",
+  "body_html_length": 7165,
+  "canonical_url": "https://mystock-note.tistory.com/923",
+  "content_hash": "f198a5197179ebdee87949c746a9368071c9116738d658187a75a54add6e5096",
+  "json_ld_count": 1,
+  "meta_description": "MGC는 미국 주식시장을 시가총액 순으로 세운 뒤 위에서부터 약 70%까지만 담는다. 대형주 ETF보다 더 좁게 자른 \"메가캡\" 상품이다. 2026년 7월 29일에는 이름도 바뀌었다. Vanguard Mega Cap ETF에서 Vanguard Morningstar Mega Cap ETF로. 지수를 만들던 CRSP를 Morningstar가 인수했기 때문이다. 이 글은 메가캡 절단의 구조와 명칭 변경이 실제로 무엇을 바꾸고 무엇을 바꾸지 않는지를 1차 출처 기준으로 정리한다. MGC는 어떤 ETF인가?MGC 기본 사양 (출처: 발행사 SEC 제출 서류·상품 자료)항목내용현재 명칭Vanguard Morningstar Mega Cap ETF (2026-07-29부터)이전 명칭Vanguard Mega Cap ET..",
+  "modified_time": "2026-12-13T01:33:01+09:00",
+  "notes": [
+    "본문 regex 패턴 선택: <div\\b[^>]*class=[\\\"'][^\\\"']*contents_style[^\\\"']*[\\\"'][^>]*>(.*?)</div>",
+    {
+      "invalid_json_ld_raw": "{\"@context\":\"http://schema.org\",\"@type\":\"BlogPosting\",\"mainEntityOfPage\":{\"@id\":\"https://mystock-note.tistory.com/923\",\"name\":null},\"url\":\"https://mystock-note.tistory.com/923\",\"headline\":\"MGC ETF란? 미국 시가총액 상위 70%만 담는 메가캡 — 2026년 Morningstar 명칭 변경 확인\",\"description\":\"MGC는 미국 주식시장을 시가총액 순으로 세운 뒤 위에서부터 약 70%까지만 담는다. 대형주 ETF보다 더 좁게 자른 \"메가캡\" 상품이다. 2026년 7월 29일에는 이름도 바뀌었다. Vanguard Mega Cap ETF에서 Vanguard Morningstar Mega Cap ETF로. 지수를 만들던 CRSP를 Morningstar가 인수했기 때문이다. 이 글은 메가캡 절단의 구조와 명칭 변경이 실제로 무엇을 바꾸고 무엇을 바꾸지 않는지를 1차 출처 기준으로 정리한다. MGC는 어떤 ETF인가?MGC 기본 사양 (출처: 발행사 SEC 제출 서류·상품 자료)항목내용현재 명칭Vanguard Morningstar Mega Cap ETF (2026-07-29부터)이전 명칭Vanguard Mega Cap ET..\",\"author\":{\"@type\":\"Person\",\"name\":\"Blackshoot\",\"logo\":null},\"image\":{\"@type\":\"ImageObject\",\"url\":\"https://img1.daumcdn.net/thumb/R800x0/?scode=mtistory2&fname=https%3A%2F%2Ft1.daumcdn.net%2Ftistory_admin%2Fstatic%2Fimages%2FopenGraph%2Fopengraph.png\",\"width\":\"800px\",\"height\":\"800px\"},\"datePublished\":\"2026-12-13T01:32:16+09:00\",\"dateModified\":\"2026-12-13T01:33:01+09:00\",\"publisher\":{\"@type\":\"Organization\",\"name\":\"TISTORY\",\"logo\":{\"@type\":\"ImageObject\",\"url\":\"https://t1.daumcdn.net/tistory_admin/static/images/openGraph/opengraph.png\",\"width\":\"800px\",\"height\":\"800px\"}}}"
+    }
+  ],
+  "og_description": "MGC는 미국 주식시장을 시가총액 순으로 세운 뒤 위에서부터 약 70%까지만 담는다. 대형주 ETF보다 더 좁게 자른 \"메가캡\" 상품이다. 2026년 7월 29일에는 이름도 바뀌었다. Vanguard Mega Cap ETF에서 Vanguard Morningstar Mega Cap ETF로. 지수를 만들던 CRSP를 Morningstar가 인수했기 때문이다. 이 글은 메가캡 절단의 구조와 명칭 변경이 실제로 무엇을 바꾸고 무엇을 바꾸지 않는지를 1차 출처 기준으로 정리한다. MGC는 어떤 ETF인가?MGC 기본 사양 (출처: 발행사 SEC 제출 서류·상품 자료)항목내용현재 명칭Vanguard Morningstar Mega Cap ETF (2026-07-29부터)이전 명칭Vanguard Mega Cap ET..",
+  "og_title": "MGC ETF란? 미국 시가총액 상위 70%만 담는 메가캡 — 2026년 Morningstar 명칭 변경 확인",
+  "post_id": "923",
+  "published_time": "2026-12-13T01:32:16+09:00",
+  "source": "tistory_public_html",
+  "status": "published",
+  "title": "MGC ETF란? 미국 시가총액 상위 70%만 담는 메가캡 — 2026년 Morningstar 명칭 변경 확인",
+  "url": "https://mystock-note.tistory.com/923"
+}

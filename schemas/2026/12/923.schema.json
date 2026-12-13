@@ -1,0 +1,44 @@
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "BlogPosting",
+      "about": {
+        "@type": "Thing",
+        "alternateName": "Vanguard Morningstar Mega Cap ETF",
+        "description": "미국 투자 가능 시가총액 상위 약 70%를 담는 메가캡 ETF",
+        "name": "MGC"
+      },
+      "articleSection": "미국 ETF",
+      "author": {
+        "@id": "https://mystock-note.tistory.com/#org"
+      },
+      "description": "MGC를 1차 출처로 정리했다. 시가총액 누적 상위 약 70%로 자르는 메가캡 구조, 2026-07-29 CRSP에서 Morningstar로 바뀐 명칭 변경의 범위, 분산 제한의 지수 추종 예외, 2013년 지수 교체를 확인한다.",
+      "headline": "MGC ETF란? 미국 시가총액 상위 70%만 담는 메가캡 — 2026년 Morningstar 명칭 변경 확인",
+      "inLanguage": "ko",
+      "isPartOf": {
+        "@id": "https://mystock-note.tistory.com/#website"
+      },
+      "keywords": "MGC, 뱅가드 메가캡 ETF, Morningstar Mega Cap, CRSP, 미국 대형주 ETF, 명칭 변경, 미국 ETF 세금",
+      "publisher": {
+        "@id": "https://mystock-note.tistory.com/#org"
+      }
+    },
+    {
+      "@id": "https://mystock-note.tistory.com/#website",
+      "@type": "WebSite",
+      "inLanguage": "ko",
+      "name": "Stock Memo",
+      "publisher": {
+        "@id": "https://mystock-note.tistory.com/#org"
+      },
+      "url": "https://mystock-note.tistory.com/"
+    },
+    {
+      "@id": "https://mystock-note.tistory.com/#org",
+      "@type": "Organization",
+      "name": "Stock Memo",
+      "url": "https://mystock-note.tistory.com/"
+    }
+  ]
+}

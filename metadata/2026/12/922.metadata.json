@@ -1,0 +1,20 @@
+{
+  "backup_date": "2026-12-13",
+  "body_html_length": 7522,
+  "canonical_url": "https://mystock-note.tistory.com/922",
+  "content_hash": "5419de28c457cafeeff293821eac7e2d23de86ea654adcc8f9811c6492365b84",
+  "json_ld_count": 2,
+  "meta_description": "뱅가드의 BSV·BIV·BLV는 이름만 보면 단기·중기·장기 채권 ETF다. 구조를 보면 하나의 지수 계열을 만기 1년, 5년, 10년 경계로 잘라 세 상품에 나눠 담은 것이다. 세 상품은 같은 날 상장했고 같은 종류의 채권을 담는다. 다른 것은 만기 구간 하나뿐이다. 그런데 채권은 시간이 지나면 만기가 줄어든다. 장기 구간에 있던 채권은 몇 년 뒤 중기 구간으로 넘어간다. 이 글은 그 구조와 그것이 무엇을 바꾸는지를 발행사 1차 자료 기준으로 정리한다. 세 상품은 각각 무엇을 추종하나?기본 사양 (출처: Vanguard 팩트시트·설명서)항목BSVBIVBLV정식 명칭Vanguard Short-Term Bond ETFVanguard Intermediate-Term Bond ETFVanguard Long-T..",
+  "modified_time": "2026-12-13T00:32:00+09:00",
+  "notes": [
+    "본문 regex 패턴 선택: <div\\b[^>]*class=[\\\"'][^\\\"']*contents_style[^\\\"']*[\\\"'][^>]*>(.*?)</div>"
+  ],
+  "og_description": "뱅가드의 BSV·BIV·BLV는 이름만 보면 단기·중기·장기 채권 ETF다. 구조를 보면 하나의 지수 계열을 만기 1년, 5년, 10년 경계로 잘라 세 상품에 나눠 담은 것이다. 세 상품은 같은 날 상장했고 같은 종류의 채권을 담는다. 다른 것은 만기 구간 하나뿐이다. 그런데 채권은 시간이 지나면 만기가 줄어든다. 장기 구간에 있던 채권은 몇 년 뒤 중기 구간으로 넘어간다. 이 글은 그 구조와 그것이 무엇을 바꾸는지를 발행사 1차 자료 기준으로 정리한다. 세 상품은 각각 무엇을 추종하나?기본 사양 (출처: Vanguard 팩트시트·설명서)항목BSVBIVBLV정식 명칭Vanguard Short-Term Bond ETFVanguard Intermediate-Term Bond ETFVanguard Long-T..",
+  "og_title": "뱅가드 채권 ETF 비교: BSV·BIV·BLV — 같은 지수를 1·5·10년으로 자르면 무엇이 달라지나",
+  "post_id": "922",
+  "published_time": "2026-12-13T00:31:59+09:00",
+  "source": "tistory_public_html",
+  "status": "published",
+  "title": "뱅가드 채권 ETF 비교: BSV·BIV·BLV — 같은 지수를 1·5·10년으로 자르면 무엇이 달라지나",
+  "url": "https://mystock-note.tistory.com/922"
+}

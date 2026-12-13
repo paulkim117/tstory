@@ -1,0 +1,92 @@
+[
+  {
+    "@context": "http://schema.org",
+    "@type": "BlogPosting",
+    "author": {
+      "@type": "Person",
+      "logo": null,
+      "name": "Blackshoot"
+    },
+    "dateModified": "2026-12-13T03:33:00+09:00",
+    "datePublished": "2026-12-13T03:32:52+09:00",
+    "description": "IWR은 러셀 1000에서 가장 큰 발행자를 뺀 나머지를 담는 중형주 ETF다. 그래서 「800개」는 규칙이 아닌 결과이고 설명서 숫자는 824·808·806으로 바뀌었다. IJH·VO와 정의 차이, 2026년 반기 재구성까지 정리했다.핵심 요약IWR의 기초지수 러셀 미드캡은 러셀 1000의 부분집합으로, 러셀 1000에서 가장 작은 발행자들로 구성된다. 2026년 3월 31일 기준 806개 발행자다.설명서의 발행자 수는 2022년 약 824개, 2024년 808개, 2026년 806개로 바뀌었다. 「800개」는 반올림한 통칭이다.같은 「미국 중형주」라도 IWR은 시가총액 순위, IJH는 400개 고정과 위원회 선정, VO는 누적 시가총액 구간으로 정의한다.FTSE Russell은 2026년부터 러셀 미..",
+    "headline": "IWR ETF란? IJH·VO와 차이, 중형주 800개가 고정 숫자가 아닌 이유와 2026년 반기 재구성",
+    "image": {
+      "@type": "ImageObject",
+      "height": "800px",
+      "url": "https://img1.daumcdn.net/thumb/R800x0/?scode=mtistory2&fname=https%3A%2F%2Ft1.daumcdn.net%2Ftistory_admin%2Fstatic%2Fimages%2FopenGraph%2Fopengraph.png",
+      "width": "800px"
+    },
+    "mainEntityOfPage": {
+      "@id": "https://mystock-note.tistory.com/925",
+      "name": null
+    },
+    "publisher": {
+      "@type": "Organization",
+      "logo": {
+        "@type": "ImageObject",
+        "height": "800px",
+        "url": "https://t1.daumcdn.net/tistory_admin/static/images/openGraph/opengraph.png",
+        "width": "800px"
+      },
+      "name": "TISTORY"
+    },
+    "url": "https://mystock-note.tistory.com/925"
+  },
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "BlogPosting",
+        "about": {
+          "@type": "Thing",
+          "alternateName": "iShares Russell Mid-Cap ETF",
+          "description": "러셀 1000에서 최상위 발행자를 제외한 중형주로 구성된 러셀 미드캡 지수를 추종하는 미국 상장 ETF",
+          "name": "IWR"
+        },
+        "articleSection": "미국 ETF",
+        "author": {
+          "@id": "https://mystock-note.tistory.com/#org"
+        },
+        "description": "IWR은 러셀 1000에서 가장 큰 발행자를 뺀 나머지를 담는 중형주 ETF다. 그래서 「800개」는 규칙이 아닌 결과이고 설명서 숫자는 824·808·806으로 바뀌었다. IJH·VO와 정의 차이, 2026년 반기 재구성까지 정리했다.",
+        "headline": "IWR ETF란? IJH·VO와 차이, 중형주 800개가 고정 숫자가 아닌 이유와 2026년 반기 재구성",
+        "inLanguage": "ko",
+        "isPartOf": {
+          "@id": "https://mystock-note.tistory.com/#website"
+        },
+        "keywords": "IWR, 러셀 미드캡, 미국 중형주 ETF, IJH 비교, VO 비교, 러셀 재구성, 반기 재구성, 표본추출",
+        "mentions": [
+          {
+            "@type": "Thing",
+            "alternateName": "iShares Core S&P Mid-Cap ETF",
+            "name": "IJH"
+          },
+          {
+            "@type": "Thing",
+            "alternateName": "Vanguard Mid-Cap ETF",
+            "name": "VO"
+          }
+        ],
+        "publisher": {
+          "@id": "https://mystock-note.tistory.com/#org"
+        }
+      },
+      {
+        "@id": "https://mystock-note.tistory.com/#website",
+        "@type": "WebSite",
+        "inLanguage": "ko",
+        "name": "Stock Memo",
+        "publisher": {
+          "@id": "https://mystock-note.tistory.com/#org"
+        },
+        "url": "https://mystock-note.tistory.com/"
+      },
+      {
+        "@id": "https://mystock-note.tistory.com/#org",
+        "@type": "Organization",
+        "name": "Stock Memo",
+        "url": "https://mystock-note.tistory.com/"
+      }
+    ]
+  }
+]
