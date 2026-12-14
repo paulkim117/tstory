@@ -1,0 +1,87 @@
+[
+  {
+    "@context": "http://schema.org",
+    "@type": "BlogPosting",
+    "author": {
+      "@type": "Person",
+      "logo": null,
+      "name": "Blackshoot"
+    },
+    "dateModified": "2026-12-14T03:45:00+09:00",
+    "datePublished": "2026-12-14T03:44:07+09:00",
+    "description": "SJNK의 기초지수 이름은 발행 규모·현금 이자·5년 미만 만기·발행자 상한 네 규칙을 담고 있다. 만기는 조기상환 옵션을 무시한 명목 기준이다. 등급 중간값 판정, 제외 목록, 네 번 바뀐 명칭까지 정리했다.핵심 요약기초지수 「Bloomberg US High Yield 350mn Cash Pay 0-5 Yr 2% Capped」의 네 요소는 액면 3억 5,000만 달러 이상, 현금 이자 지급, 잔존만기 5년 미만, 발행자 기준 상한이다.잔존만기는 「옵션 여부와 무관하게」 명목 만기로 센다. 조기상환(콜) 조항은 구간 판정에 쓰이지 않는다.신용등급은 무디스·S&P·피치 세 곳의 중간값으로 판정하며, 범위는 Caa3/CCC- ~ Ba1/BB+다.PIK·전환사채·신흥시장·변동금리·채무불이행·제로쿠폰·사모 채권..",
+    "headline": "SJNK ETF란? HYG와 차이, 단기 하이일드 지수 이름에 담긴 편입 규칙과 확인 기준",
+    "image": {
+      "@type": "ImageObject",
+      "height": "800px",
+      "url": "https://img1.daumcdn.net/thumb/R800x0/?scode=mtistory2&fname=https%3A%2F%2Ft1.daumcdn.net%2Ftistory_admin%2Fstatic%2Fimages%2FopenGraph%2Fopengraph.png",
+      "width": "800px"
+    },
+    "mainEntityOfPage": {
+      "@id": "https://mystock-note.tistory.com/929",
+      "name": null
+    },
+    "publisher": {
+      "@type": "Organization",
+      "logo": {
+        "@type": "ImageObject",
+        "height": "800px",
+        "url": "https://t1.daumcdn.net/tistory_admin/static/images/openGraph/opengraph.png",
+        "width": "800px"
+      },
+      "name": "TISTORY"
+    },
+    "url": "https://mystock-note.tistory.com/929"
+  },
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "BlogPosting",
+        "about": {
+          "@type": "Thing",
+          "alternateName": "State Street SPDR Bloomberg Short Term High Yield Bond ETF",
+          "description": "잔존만기 5년 미만 달러 표시 하이일드 회사채 지수를 추종하는 미국 상장 ETF",
+          "name": "SJNK"
+        },
+        "articleSection": "미국 ETF",
+        "author": {
+          "@id": "https://mystock-note.tistory.com/#org"
+        },
+        "description": "SJNK의 기초지수 이름은 발행 규모·현금 이자·5년 미만 만기·발행자 상한 네 규칙을 담고 있다. 만기는 조기상환 옵션을 무시한 명목 기준이다. 등급 중간값 판정, 제외 목록, 네 번 바뀐 명칭까지 정리했다.",
+        "headline": "SJNK ETF란? HYG와 차이, 단기 하이일드 지수 이름에 담긴 편입 규칙과 확인 기준",
+        "inLanguage": "ko",
+        "isPartOf": {
+          "@id": "https://mystock-note.tistory.com/#website"
+        },
+        "keywords": "SJNK, 단기 하이일드 ETF, 하이일드 회사채, HYG 비교, PIK, 콜 옵션, 신용등급 중간값, State Street SPDR",
+        "mentions": [
+          {
+            "@type": "Thing",
+            "alternateName": "iShares iBoxx $ High Yield Corporate Bond ETF",
+            "name": "HYG"
+          }
+        ],
+        "publisher": {
+          "@id": "https://mystock-note.tistory.com/#org"
+        }
+      },
+      {
+        "@id": "https://mystock-note.tistory.com/#website",
+        "@type": "WebSite",
+        "inLanguage": "ko",
+        "name": "Stock Memo",
+        "publisher": {
+          "@id": "https://mystock-note.tistory.com/#org"
+        },
+        "url": "https://mystock-note.tistory.com/"
+      },
+      {
+        "@id": "https://mystock-note.tistory.com/#org",
+        "@type": "Organization",
+        "name": "Stock Memo",
+        "url": "https://mystock-note.tistory.com/"
+      }
+    ]
+  }
+]

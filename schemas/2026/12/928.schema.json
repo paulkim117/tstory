@@ -1,0 +1,87 @@
+[
+  {
+    "@context": "http://schema.org",
+    "@type": "BlogPosting",
+    "author": {
+      "@type": "Person",
+      "logo": null,
+      "name": "Blackshoot"
+    },
+    "dateModified": "2026-12-14T02:44:00+09:00",
+    "datePublished": "2026-12-14T02:43:47+09:00",
+    "description": "FLOT은 잔존만기 5년 미만의 투자등급 달러 변동금리채를 담는다. 편입 요건 4가지는 10년간 그대로이고 발행자는 한국 포함 16개국이다. 금리보다 신용이 가격을 움직이는 구조와 USFR과의 차이를 정리했다.핵심 요약FLOT의 기초지수는 Bloomberg US Floating Rate Note 편입 요건 네 가지는 2016년판 설명서부터 현재까지 같다.2025년 10월 31일 기준 발행자 국가는 한국을 포함한 16곳이며, 설명서는 비미국 정부 관련 채권과 회사채, 그중 금융업을 상당 부분으로 적는다.이자는 SOFR 같은 기준금리에 가산금리를 더해 주기적으로 다시 정해진다. 금리 변동의 가격 영향은 작고 신용 가산금리가 주된 가격 변수다.자산의 80%는 지수 구성 종목, 90%는 지수 유형 채권에 투자하..",
+    "headline": "FLOT ETF란? USFR과 차이, 투자등급 변동금리채 지수의 편입 기준과 금리·신용 위험 확인 기준",
+    "image": {
+      "@type": "ImageObject",
+      "height": "800px",
+      "url": "https://img1.daumcdn.net/thumb/R800x0/?scode=mtistory2&fname=https%3A%2F%2Ft1.daumcdn.net%2Ftistory_admin%2Fstatic%2Fimages%2FopenGraph%2Fopengraph.png",
+      "width": "800px"
+    },
+    "mainEntityOfPage": {
+      "@id": "https://mystock-note.tistory.com/928",
+      "name": null
+    },
+    "publisher": {
+      "@type": "Organization",
+      "logo": {
+        "@type": "ImageObject",
+        "height": "800px",
+        "url": "https://t1.daumcdn.net/tistory_admin/static/images/openGraph/opengraph.png",
+        "width": "800px"
+      },
+      "name": "TISTORY"
+    },
+    "url": "https://mystock-note.tistory.com/928"
+  },
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "BlogPosting",
+        "about": {
+          "@type": "Thing",
+          "alternateName": "iShares Floating Rate Bond ETF",
+          "description": "잔존만기 1개월 이상 5년 미만의 달러 표시 투자등급 변동금리채 지수를 추종하는 미국 상장 ETF",
+          "name": "FLOT"
+        },
+        "articleSection": "미국 ETF",
+        "author": {
+          "@id": "https://mystock-note.tistory.com/#org"
+        },
+        "description": "FLOT은 잔존만기 5년 미만의 투자등급 달러 변동금리채를 담는다. 편입 요건 4가지는 10년간 그대로이고 발행자는 한국 포함 16개국이다. 금리보다 신용이 가격을 움직이는 구조와 USFR과의 차이를 정리했다.",
+        "headline": "FLOT ETF란? USFR과 차이, 투자등급 변동금리채 지수의 편입 기준과 금리·신용 위험 확인 기준",
+        "inLanguage": "ko",
+        "isPartOf": {
+          "@id": "https://mystock-note.tistory.com/#website"
+        },
+        "keywords": "FLOT, 변동금리채 ETF, FRN, SOFR, USFR 비교, 투자등급 회사채, 단기채 ETF, 신용 스프레드",
+        "mentions": [
+          {
+            "@type": "Thing",
+            "alternateName": "WisdomTree Floating Rate Treasury Fund",
+            "name": "USFR"
+          }
+        ],
+        "publisher": {
+          "@id": "https://mystock-note.tistory.com/#org"
+        }
+      },
+      {
+        "@id": "https://mystock-note.tistory.com/#website",
+        "@type": "WebSite",
+        "inLanguage": "ko",
+        "name": "Stock Memo",
+        "publisher": {
+          "@id": "https://mystock-note.tistory.com/#org"
+        },
+        "url": "https://mystock-note.tistory.com/"
+      },
+      {
+        "@id": "https://mystock-note.tistory.com/#org",
+        "@type": "Organization",
+        "name": "Stock Memo",
+        "url": "https://mystock-note.tistory.com/"
+      }
+    ]
+  }
+]

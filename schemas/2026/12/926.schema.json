@@ -1,0 +1,106 @@
+[
+  {
+    "@context": "http://schema.org",
+    "@type": "BlogPosting",
+    "author": {
+      "@type": "Person",
+      "logo": null,
+      "name": "Blackshoot"
+    },
+    "dateModified": "2026-12-14T00:44:00+09:00",
+    "datePublished": "2026-12-14T00:43:12+09:00",
+    "description": "Schwab 펀더멘털 ETF 6종은 시가총액 대신 매출·현금흐름·주주환원 점수로 종목과 비중을 정한다. 누적 점수 상위 87.5%가 대형, 하위 12.5%가 소형이라 중형이 없다. 2024년 지수 교체와 분기 4분할 재구성까지 정리했다.핵심 요약FNDX·FNDA·FNDB(미국), FNDF·FNDC(선진 해외), FNDE(신흥)는 모두 RAFI Fundamental High Liquidity 계열 지수를 추종한다.종목 선정·순위·비중을 조정 매출, 유보 영업현금흐름, 배당+자사주매입 세 지표로 정한다. 시가총액은 쓰지 않는다.대형은 누적 펀더멘털 점수 상위 87.5%, 소형은 하위 12.5%다. 두 값을 더하면 100%이므로 중형 구간이 없다.구성은 연 1회 결정하되, 지수를 4등분해 분기마다 4분의 1씩..",
+    "headline": "Schwab 펀더멘털 ETF 6종 비교: FNDX·FNDA·FNDF 등, 시가총액 대신 재무지표로 대형·소형을 나누는 방식",
+    "image": {
+      "@type": "ImageObject",
+      "height": "800px",
+      "url": "https://img1.daumcdn.net/thumb/R800x0/?scode=mtistory2&fname=https%3A%2F%2Ft1.daumcdn.net%2Ftistory_admin%2Fstatic%2Fimages%2FopenGraph%2Fopengraph.png",
+      "width": "800px"
+    },
+    "mainEntityOfPage": {
+      "@id": "https://mystock-note.tistory.com/926",
+      "name": null
+    },
+    "publisher": {
+      "@type": "Organization",
+      "logo": {
+        "@type": "ImageObject",
+        "height": "800px",
+        "url": "https://t1.daumcdn.net/tistory_admin/static/images/openGraph/opengraph.png",
+        "width": "800px"
+      },
+      "name": "TISTORY"
+    },
+    "url": "https://mystock-note.tistory.com/926"
+  },
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "BlogPosting",
+        "about": [
+          {
+            "@type": "Thing",
+            "alternateName": "Schwab Fundamental U.S. Large Company ETF",
+            "name": "FNDX"
+          },
+          {
+            "@type": "Thing",
+            "alternateName": "Schwab Fundamental U.S. Small Company ETF",
+            "name": "FNDA"
+          },
+          {
+            "@type": "Thing",
+            "alternateName": "Schwab Fundamental U.S. Broad Market ETF",
+            "name": "FNDB"
+          },
+          {
+            "@type": "Thing",
+            "alternateName": "Schwab Fundamental International Equity ETF",
+            "name": "FNDF"
+          },
+          {
+            "@type": "Thing",
+            "alternateName": "Schwab Fundamental International Small Equity ETF",
+            "name": "FNDC"
+          },
+          {
+            "@type": "Thing",
+            "alternateName": "Schwab Fundamental Emerging Markets Equity ETF",
+            "name": "FNDE"
+          }
+        ],
+        "articleSection": "미국 ETF",
+        "author": {
+          "@id": "https://mystock-note.tistory.com/#org"
+        },
+        "description": "Schwab 펀더멘털 ETF 6종은 시가총액 대신 매출·현금흐름·주주환원 점수로 종목과 비중을 정한다. 누적 점수 상위 87.5%가 대형, 하위 12.5%가 소형이라 중형이 없다. 2024년 지수 교체와 분기 4분할 재구성까지 정리했다.",
+        "headline": "Schwab 펀더멘털 ETF 6종 비교: FNDX·FNDA·FNDF 등, 시가총액 대신 재무지표로 대형·소형을 나누는 방식",
+        "inLanguage": "ko",
+        "isPartOf": {
+          "@id": "https://mystock-note.tistory.com/#website"
+        },
+        "keywords": "FNDX, FNDA, FNDB, FNDF, FNDC, FNDE, 펀더멘털 가중, RAFI, 스마트베타, 분할 재구성",
+        "publisher": {
+          "@id": "https://mystock-note.tistory.com/#org"
+        }
+      },
+      {
+        "@id": "https://mystock-note.tistory.com/#website",
+        "@type": "WebSite",
+        "inLanguage": "ko",
+        "name": "Stock Memo",
+        "publisher": {
+          "@id": "https://mystock-note.tistory.com/#org"
+        },
+        "url": "https://mystock-note.tistory.com/"
+      },
+      {
+        "@id": "https://mystock-note.tistory.com/#org",
+        "@type": "Organization",
+        "name": "Stock Memo",
+        "url": "https://mystock-note.tistory.com/"
+      }
+    ]
+  }
+]

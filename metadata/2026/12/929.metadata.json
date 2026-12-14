@@ -1,0 +1,20 @@
+{
+  "backup_date": "2026-12-14",
+  "body_html_length": 10374,
+  "canonical_url": "https://mystock-note.tistory.com/929",
+  "content_hash": "cf17f6958e617fa485983e49f230450ff6e84998aaf86afd1e087fb72004d6a7",
+  "json_ld_count": 2,
+  "meta_description": "SJNK의 기초지수 이름은 발행 규모·현금 이자·5년 미만 만기·발행자 상한 네 규칙을 담고 있다. 만기는 조기상환 옵션을 무시한 명목 기준이다. 등급 중간값 판정, 제외 목록, 네 번 바뀐 명칭까지 정리했다.핵심 요약기초지수 「Bloomberg US High Yield 350mn Cash Pay 0-5 Yr 2% Capped」의 네 요소는 액면 3억 5,000만 달러 이상, 현금 이자 지급, 잔존만기 5년 미만, 발행자 기준 상한이다.잔존만기는 「옵션 여부와 무관하게」 명목 만기로 센다. 조기상환(콜) 조항은 구간 판정에 쓰이지 않는다.신용등급은 무디스·S&P·피치 세 곳의 중간값으로 판정하며, 범위는 Caa3/CCC- ~ Ba1/BB+다.PIK·전환사채·신흥시장·변동금리·채무불이행·제로쿠폰·사모 채권..",
+  "modified_time": "2026-12-14T03:45:00+09:00",
+  "notes": [
+    "본문 regex 패턴 선택: <div\\b[^>]*class=[\\\"'][^\\\"']*contents_style[^\\\"']*[\\\"'][^>]*>(.*?)</div>"
+  ],
+  "og_description": "SJNK의 기초지수 이름은 발행 규모·현금 이자·5년 미만 만기·발행자 상한 네 규칙을 담고 있다. 만기는 조기상환 옵션을 무시한 명목 기준이다. 등급 중간값 판정, 제외 목록, 네 번 바뀐 명칭까지 정리했다.핵심 요약기초지수 「Bloomberg US High Yield 350mn Cash Pay 0-5 Yr 2% Capped」의 네 요소는 액면 3억 5,000만 달러 이상, 현금 이자 지급, 잔존만기 5년 미만, 발행자 기준 상한이다.잔존만기는 「옵션 여부와 무관하게」 명목 만기로 센다. 조기상환(콜) 조항은 구간 판정에 쓰이지 않는다.신용등급은 무디스·S&P·피치 세 곳의 중간값으로 판정하며, 범위는 Caa3/CCC- ~ Ba1/BB+다.PIK·전환사채·신흥시장·변동금리·채무불이행·제로쿠폰·사모 채권..",
+  "og_title": "SJNK ETF란? HYG와 차이, 단기 하이일드 지수 이름에 담긴 편입 규칙과 확인 기준",
+  "post_id": "929",
+  "published_time": "2026-12-14T03:44:07+09:00",
+  "source": "tistory_public_html",
+  "status": "published",
+  "title": "SJNK ETF란? HYG와 차이, 단기 하이일드 지수 이름에 담긴 편입 규칙과 확인 기준",
+  "url": "https://mystock-note.tistory.com/929"
+}
