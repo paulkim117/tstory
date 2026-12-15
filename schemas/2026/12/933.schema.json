@@ -1,0 +1,86 @@
+[
+  {
+    "@context": "http://schema.org",
+    "@type": "BlogPosting",
+    "author": {
+      "@type": "Person",
+      "logo": null,
+      "name": "Blackshoot"
+    },
+    "dateModified": "2026-12-15T03:33:00+09:00",
+    "datePublished": "2026-12-15T03:32:00+09:00",
+    "description": "IAT 지수는 은행 업종 자산 대비 비중이 작은 은행을 지역은행으로 고르고, KBWB 지수는 머니센터 은행을 포함한 24개를 수정 시가총액 가중으로 담는다. 두 방식과 비분산형 분류, KRE와의 차이를 정리했다.핵심 요약IAT는 Dow Jones U.S. Select Regional Banks 지수를 추종하며, 모지수 전체 은행의 3년 평균 총자산 대비 각 은행의 비중으로 지역은행을 고른다.2026년 3월 31일 기준 IAT 지수의 모든 은행은 그 비중이 5% 미만이었다. 초대형 은행은 들어 있지 않다.KBWB는 KBW Nasdaq Bank 지수를 추종하며 대형 머니센터 은행, 지역은행, 저축기관 24개(2025-10-31)를 수정 시가총액 가중으로 담는다.두 상품 모두 1940년 투자회사법상 비분산형이..",
+    "headline": "미국 은행 ETF 비교: IAT·KBWB, 대형 은행을 빼는 지역은행 지수와 대형 은행 중심 24종목 지수",
+    "image": {
+      "@type": "ImageObject",
+      "height": "800px",
+      "url": "https://img1.daumcdn.net/thumb/R800x0/?scode=mtistory2&fname=https%3A%2F%2Ft1.daumcdn.net%2Ftistory_admin%2Fstatic%2Fimages%2FopenGraph%2Fopengraph.png",
+      "width": "800px"
+    },
+    "mainEntityOfPage": {
+      "@id": "https://mystock-note.tistory.com/933",
+      "name": null
+    },
+    "publisher": {
+      "@type": "Organization",
+      "logo": {
+        "@type": "ImageObject",
+        "height": "800px",
+        "url": "https://t1.daumcdn.net/tistory_admin/static/images/openGraph/opengraph.png",
+        "width": "800px"
+      },
+      "name": "TISTORY"
+    },
+    "url": "https://mystock-note.tistory.com/933"
+  },
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "BlogPosting",
+        "about": [
+          {
+            "@type": "Thing",
+            "alternateName": "iShares U.S. Regional Banks ETF",
+            "name": "IAT"
+          },
+          {
+            "@type": "Thing",
+            "alternateName": "Invesco KBW Bank ETF",
+            "name": "KBWB"
+          }
+        ],
+        "articleSection": "미국 ETF",
+        "author": {
+          "@id": "https://mystock-note.tistory.com/#org"
+        },
+        "description": "IAT 지수는 은행 업종 자산 대비 비중이 작은 은행을 지역은행으로 고르고, KBWB 지수는 머니센터 은행을 포함한 24개를 수정 시가총액 가중으로 담는다. 두 방식과 비분산형 분류, KRE와의 차이를 정리했다.",
+        "headline": "미국 은행 ETF 비교: IAT·KBWB, 대형 은행을 빼는 지역은행 지수와 대형 은행 중심 24종목 지수",
+        "inLanguage": "ko",
+        "isPartOf": {
+          "@id": "https://mystock-note.tistory.com/#website"
+        },
+        "keywords": "IAT, KBWB, 은행 ETF, 지역은행 ETF, KRE 비교, 비분산형, KBW Nasdaq Bank, 동일가중",
+        "publisher": {
+          "@id": "https://mystock-note.tistory.com/#org"
+        }
+      },
+      {
+        "@id": "https://mystock-note.tistory.com/#website",
+        "@type": "WebSite",
+        "inLanguage": "ko",
+        "name": "Stock Memo",
+        "publisher": {
+          "@id": "https://mystock-note.tistory.com/#org"
+        },
+        "url": "https://mystock-note.tistory.com/"
+      },
+      {
+        "@id": "https://mystock-note.tistory.com/#org",
+        "@type": "Organization",
+        "name": "Stock Memo",
+        "url": "https://mystock-note.tistory.com/"
+      }
+    ]
+  }
+]

@@ -1,0 +1,20 @@
+{
+  "backup_date": "2026-12-15",
+  "body_html_length": 9301,
+  "canonical_url": "https://mystock-note.tistory.com/931",
+  "content_hash": "de4d36ead17d2355a6292911ac98fb0dd469be86a71a47af3a39c16a772375c5",
+  "json_ld_count": 2,
+  "meta_description": "JPXN이 추종하는 JPX-Nikkei 400은 ROE 40%·영업이익 40%·시가총액 20% 점수와 지배구조 요소로 400종목을 고른다. 1.5% 상한, 8월 정기 심사, 2015년 명칭·티커·지수 교체, EWJ·TOPIX와 차이를 정리했다.핵심 요약JPXN은 일본거래소그룹(JPX)과 니혼게이자이신문사(Nikkei)가 공동 산출하는 JPX-Nikkei 400 지수를 추종한다.거래대금·시가총액으로 1,000개를 추린 뒤 3년 평균 ROE 40%·3년 누적 영업이익 40%·시가총액 20% 순위 점수로 400개를 고른다.독립이사 과반, 여성 이사·임원, IFRS, 영문 공시 같은 정성 요소가 점수에 보조적으로 더해진다.비중은 유동시가총액으로 정하되 개별 종목 상한 1.5%(2020년 팩트시트 기준)가 걸린다..",
+  "modified_time": "2026-12-15T01:32:00+09:00",
+  "notes": [
+    "본문 regex 패턴 선택: <div\\b[^>]*class=[\\\"'][^\\\"']*contents_style[^\\\"']*[\\\"'][^>]*>(.*?)</div>"
+  ],
+  "og_description": "JPXN이 추종하는 JPX-Nikkei 400은 ROE 40%·영업이익 40%·시가총액 20% 점수와 지배구조 요소로 400종목을 고른다. 1.5% 상한, 8월 정기 심사, 2015년 명칭·티커·지수 교체, EWJ·TOPIX와 차이를 정리했다.핵심 요약JPXN은 일본거래소그룹(JPX)과 니혼게이자이신문사(Nikkei)가 공동 산출하는 JPX-Nikkei 400 지수를 추종한다.거래대금·시가총액으로 1,000개를 추린 뒤 3년 평균 ROE 40%·3년 누적 영업이익 40%·시가총액 20% 순위 점수로 400개를 고른다.독립이사 과반, 여성 이사·임원, IFRS, 영문 공시 같은 정성 요소가 점수에 보조적으로 더해진다.비중은 유동시가총액으로 정하되 개별 종목 상한 1.5%(2020년 팩트시트 기준)가 걸린다..",
+  "og_title": "JPXN ETF란? EWJ·TOPIX와 차이, ROE·영업이익으로 400종목을 고르는 일본 지수의 확인 기준",
+  "post_id": "931",
+  "published_time": "2026-12-15T01:31:20+09:00",
+  "source": "tistory_public_html",
+  "status": "published",
+  "title": "JPXN ETF란? EWJ·TOPIX와 차이, ROE·영업이익으로 400종목을 고르는 일본 지수의 확인 기준",
+  "url": "https://mystock-note.tistory.com/931"
+}

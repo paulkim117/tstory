@@ -1,0 +1,86 @@
+[
+  {
+    "@context": "http://schema.org",
+    "@type": "BlogPosting",
+    "author": {
+      "@type": "Person",
+      "logo": null,
+      "name": "Blackshoot"
+    },
+    "dateModified": "2026-12-15T02:32:00+09:00",
+    "datePublished": "2026-12-15T02:31:42+09:00",
+    "description": "IWC의 러셀 마이크로캡 지수는 크기 순위로 약 2,000개 발행자를 담고, FDM의 지수는 거래대금·5개 비율·적자 조건으로 150개를 고른다. 두 정의 방식과 러셀 2000 중복, 10년 전 설명서와의 차이를 정리했다.핵심 요약IWC의 기초지수는 러셀 3000의 가장 작은 약 1,000개 발행자와 그다음 작은 약 1,000개 발행자를 더한 러셀 마이크로캡이다.FDM의 기초지수는 Dow Jones 미국 전체 주식 지수의 마이크로캡에서 규모·거래대금 3조건, 5개 비율 배제, 적자 배제를 거쳐 150개(2026-03-31)를 남긴다.가장 큰 차이는 적자 기업이다. IWC 지수에는 재무 조건이 없고, FDM 지수는 P/E 음수·영업이익률 음수 종목을 뺀다.IWC는 구조상 러셀 2000의 하위 약 1,000..",
+    "headline": "미국 마이크로캡 ETF 비교: IWC·FDM, 2,000종목 순위 지수와 적자 기업을 빼는 150종목 지수",
+    "image": {
+      "@type": "ImageObject",
+      "height": "800px",
+      "url": "https://img1.daumcdn.net/thumb/R800x0/?scode=mtistory2&fname=https%3A%2F%2Ft1.daumcdn.net%2Ftistory_admin%2Fstatic%2Fimages%2FopenGraph%2Fopengraph.png",
+      "width": "800px"
+    },
+    "mainEntityOfPage": {
+      "@id": "https://mystock-note.tistory.com/932",
+      "name": null
+    },
+    "publisher": {
+      "@type": "Organization",
+      "logo": {
+        "@type": "ImageObject",
+        "height": "800px",
+        "url": "https://t1.daumcdn.net/tistory_admin/static/images/openGraph/opengraph.png",
+        "width": "800px"
+      },
+      "name": "TISTORY"
+    },
+    "url": "https://mystock-note.tistory.com/932"
+  },
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "BlogPosting",
+        "about": [
+          {
+            "@type": "Thing",
+            "alternateName": "iShares Micro-Cap ETF",
+            "name": "IWC"
+          },
+          {
+            "@type": "Thing",
+            "alternateName": "First Trust Dow Jones Select MicroCap Index Fund",
+            "name": "FDM"
+          }
+        ],
+        "articleSection": "미국 ETF",
+        "author": {
+          "@id": "https://mystock-note.tistory.com/#org"
+        },
+        "description": "IWC의 러셀 마이크로캡 지수는 크기 순위로 약 2,000개 발행자를 담고, FDM의 지수는 거래대금·5개 비율·적자 조건으로 150개를 고른다. 두 정의 방식과 러셀 2000 중복, 10년 전 설명서와의 차이를 정리했다.",
+        "headline": "미국 마이크로캡 ETF 비교: IWC·FDM, 2,000종목 순위 지수와 적자 기업을 빼는 150종목 지수",
+        "inLanguage": "ko",
+        "isPartOf": {
+          "@id": "https://mystock-note.tistory.com/#website"
+        },
+        "keywords": "IWC, FDM, 마이크로캡 ETF, 초소형주, 러셀 마이크로캡, Dow Jones Select MicroCap, 소형주 비교, IWM",
+        "publisher": {
+          "@id": "https://mystock-note.tistory.com/#org"
+        }
+      },
+      {
+        "@id": "https://mystock-note.tistory.com/#website",
+        "@type": "WebSite",
+        "inLanguage": "ko",
+        "name": "Stock Memo",
+        "publisher": {
+          "@id": "https://mystock-note.tistory.com/#org"
+        },
+        "url": "https://mystock-note.tistory.com/"
+      },
+      {
+        "@id": "https://mystock-note.tistory.com/#org",
+        "@type": "Organization",
+        "name": "Stock Memo",
+        "url": "https://mystock-note.tistory.com/"
+      }
+    ]
+  }
+]

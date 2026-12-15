@@ -1,0 +1,91 @@
+[
+  {
+    "@context": "http://schema.org",
+    "@type": "BlogPosting",
+    "author": {
+      "@type": "Person",
+      "logo": null,
+      "name": "Blackshoot"
+    },
+    "dateModified": "2026-12-15T00:45:00+09:00",
+    "datePublished": "2026-12-15T00:44:26+09:00",
+    "description": "VIS·IYJ·FXR은 모두 미국 산업재 ETF지만 산업재를 정하는 주체가 GICS·FTSE Russell·지수 제공사로 다르다. 모집단, 가중 방식, 상한 규칙도 셋 다 다르다. FXR의 점수 선별과 IYJ의 2021년 지수 교체까지 정리했다.핵심 요약VIS는 MSCI US IMI 산업재 25/50 지수로 GICS 산업재 섹터의 대·중·소형주를 담는다.IYJ는 러셀 1000 산업재 지수로 FTSE Russell이 정의한 산업재의 대·중형주를 담고, 상한을 15%·22.5%로 낮게 잡아 매일 점검한다.FXR은 러셀 1000 산업재 종목을 성장·가치 점수로 줄 세워 상위 75%와 40종목 중 많은 쪽을 담고, 점수 5분위로 비중을 나눈다.IYJ의 기초지수는 2021년 9월 19일까지 Dow Jones U...",
+    "headline": "미국 산업재 ETF 비교: VIS·IYJ·FXR, 산업재를 정의하는 세 가지 방식과 선택 기준",
+    "image": {
+      "@type": "ImageObject",
+      "height": "800px",
+      "url": "https://img1.daumcdn.net/thumb/R800x0/?scode=mtistory2&fname=https%3A%2F%2Ft1.daumcdn.net%2Ftistory_admin%2Fstatic%2Fimages%2FopenGraph%2Fopengraph.png",
+      "width": "800px"
+    },
+    "mainEntityOfPage": {
+      "@id": "https://mystock-note.tistory.com/930",
+      "name": null
+    },
+    "publisher": {
+      "@type": "Organization",
+      "logo": {
+        "@type": "ImageObject",
+        "height": "800px",
+        "url": "https://t1.daumcdn.net/tistory_admin/static/images/openGraph/opengraph.png",
+        "width": "800px"
+      },
+      "name": "TISTORY"
+    },
+    "url": "https://mystock-note.tistory.com/930"
+  },
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "BlogPosting",
+        "about": [
+          {
+            "@type": "Thing",
+            "alternateName": "Vanguard Industrials ETF",
+            "name": "VIS"
+          },
+          {
+            "@type": "Thing",
+            "alternateName": "iShares U.S. Industrials ETF",
+            "name": "IYJ"
+          },
+          {
+            "@type": "Thing",
+            "alternateName": "First Trust Industrials/Producer Durables AlphaDEX Fund",
+            "name": "FXR"
+          }
+        ],
+        "articleSection": "미국 ETF",
+        "author": {
+          "@id": "https://mystock-note.tistory.com/#org"
+        },
+        "description": "VIS·IYJ·FXR은 모두 미국 산업재 ETF지만 산업재를 정하는 주체가 GICS·FTSE Russell·지수 제공사로 다르다. 모집단, 가중 방식, 상한 규칙도 셋 다 다르다. FXR의 점수 선별과 IYJ의 2021년 지수 교체까지 정리했다.",
+        "headline": "미국 산업재 ETF 비교: VIS·IYJ·FXR, 산업재를 정의하는 세 가지 방식과 선택 기준",
+        "inLanguage": "ko",
+        "isPartOf": {
+          "@id": "https://mystock-note.tistory.com/#website"
+        },
+        "keywords": "VIS, IYJ, FXR, 미국 산업재 ETF, 섹터 ETF 비교, GICS, AlphaDEX, 25/50 캡, XLI",
+        "publisher": {
+          "@id": "https://mystock-note.tistory.com/#org"
+        }
+      },
+      {
+        "@id": "https://mystock-note.tistory.com/#website",
+        "@type": "WebSite",
+        "inLanguage": "ko",
+        "name": "Stock Memo",
+        "publisher": {
+          "@id": "https://mystock-note.tistory.com/#org"
+        },
+        "url": "https://mystock-note.tistory.com/"
+      },
+      {
+        "@id": "https://mystock-note.tistory.com/#org",
+        "@type": "Organization",
+        "name": "Stock Memo",
+        "url": "https://mystock-note.tistory.com/"
+      }
+    ]
+  }
+]

@@ -1,0 +1,20 @@
+{
+  "backup_date": "2026-12-15",
+  "body_html_length": 9667,
+  "canonical_url": "https://mystock-note.tistory.com/930",
+  "content_hash": "6122eb913b033ccad0374e05ba97dacf7ac2c1b3a36b0481edcd54f46a9b36ea",
+  "json_ld_count": 2,
+  "meta_description": "VIS·IYJ·FXR은 모두 미국 산업재 ETF지만 산업재를 정하는 주체가 GICS·FTSE Russell·지수 제공사로 다르다. 모집단, 가중 방식, 상한 규칙도 셋 다 다르다. FXR의 점수 선별과 IYJ의 2021년 지수 교체까지 정리했다.핵심 요약VIS는 MSCI US IMI 산업재 25/50 지수로 GICS 산업재 섹터의 대·중·소형주를 담는다.IYJ는 러셀 1000 산업재 지수로 FTSE Russell이 정의한 산업재의 대·중형주를 담고, 상한을 15%·22.5%로 낮게 잡아 매일 점검한다.FXR은 러셀 1000 산업재 종목을 성장·가치 점수로 줄 세워 상위 75%와 40종목 중 많은 쪽을 담고, 점수 5분위로 비중을 나눈다.IYJ의 기초지수는 2021년 9월 19일까지 Dow Jones U...",
+  "modified_time": "2026-12-15T00:45:00+09:00",
+  "notes": [
+    "본문 regex 패턴 선택: <div\\b[^>]*class=[\\\"'][^\\\"']*contents_style[^\\\"']*[\\\"'][^>]*>(.*?)</div>"
+  ],
+  "og_description": "VIS·IYJ·FXR은 모두 미국 산업재 ETF지만 산업재를 정하는 주체가 GICS·FTSE Russell·지수 제공사로 다르다. 모집단, 가중 방식, 상한 규칙도 셋 다 다르다. FXR의 점수 선별과 IYJ의 2021년 지수 교체까지 정리했다.핵심 요약VIS는 MSCI US IMI 산업재 25/50 지수로 GICS 산업재 섹터의 대·중·소형주를 담는다.IYJ는 러셀 1000 산업재 지수로 FTSE Russell이 정의한 산업재의 대·중형주를 담고, 상한을 15%·22.5%로 낮게 잡아 매일 점검한다.FXR은 러셀 1000 산업재 종목을 성장·가치 점수로 줄 세워 상위 75%와 40종목 중 많은 쪽을 담고, 점수 5분위로 비중을 나눈다.IYJ의 기초지수는 2021년 9월 19일까지 Dow Jones U...",
+  "og_title": "미국 산업재 ETF 비교: VIS·IYJ·FXR, 산업재를 정의하는 세 가지 방식과 선택 기준",
+  "post_id": "930",
+  "published_time": "2026-12-15T00:44:26+09:00",
+  "source": "tistory_public_html",
+  "status": "published",
+  "title": "미국 산업재 ETF 비교: VIS·IYJ·FXR, 산업재를 정의하는 세 가지 방식과 선택 기준",
+  "url": "https://mystock-note.tistory.com/930"
+}
