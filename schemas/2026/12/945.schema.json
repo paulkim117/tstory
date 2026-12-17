@@ -1,0 +1,91 @@
+[
+  {
+    "@context": "http://schema.org",
+    "@type": "BlogPosting",
+    "author": {
+      "@type": "Person",
+      "logo": null,
+      "name": "Blackshoot"
+    },
+    "dateModified": "2026-12-18T03:45:00+09:00",
+    "datePublished": "2026-12-18T03:44:55+09:00",
+    "description": "FEUZ·FKU·FSZ는 같은 AlphaDEX 방식으로 유로존·영국·스위스 주식을 고른다. 성장·가치 점수로 상위 150·75·40종목을 뽑아 5분위로 가중하고, 산업 비중은 기초지수보다 15%p까지만 높인다. 국가 정의도 지수 제공사 기준이다.핵심 요약세 상품 모두 Nasdaq이 소유·산출하는 AlphaDEX 지수를 추종하며, 순자산의 90% 이상을 지수 구성 종목에 투자한다.기초 유니버스에서 중복 주식·유동성 미달·중형 문턱(50퍼센타일) 이하 종목을 걸러낸 뒤, 성장·가치 점수 중 더 나은 값으로 순위를 매긴다.편입 종목 수는 지수마다 고정이다. FEUZ 150, FKU 75, FSZ 40종목이며 2026년 3월 31일 기준 실제 구성도 같다.점수 5분위로 나눠 높은 분위에 큰 비중을 주고, 산업 ..",
+    "headline": "AlphaDEX 유럽 ETF 비교: FEUZ·FKU·FSZ, 점수로 뽑는 유로존·영국·스위스 주식",
+    "image": {
+      "@type": "ImageObject",
+      "height": "800px",
+      "url": "https://img1.daumcdn.net/thumb/R800x0/?scode=mtistory2&fname=https%3A%2F%2Ft1.daumcdn.net%2Ftistory_admin%2Fstatic%2Fimages%2FopenGraph%2Fopengraph.png",
+      "width": "800px"
+    },
+    "mainEntityOfPage": {
+      "@id": "https://mystock-note.tistory.com/945",
+      "name": null
+    },
+    "publisher": {
+      "@type": "Organization",
+      "logo": {
+        "@type": "ImageObject",
+        "height": "800px",
+        "url": "https://t1.daumcdn.net/tistory_admin/static/images/openGraph/opengraph.png",
+        "width": "800px"
+      },
+      "name": "TISTORY"
+    },
+    "url": "https://mystock-note.tistory.com/945"
+  },
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "BlogPosting",
+        "about": [
+          {
+            "@type": "Thing",
+            "alternateName": "First Trust Eurozone AlphaDEX ETF",
+            "name": "FEUZ"
+          },
+          {
+            "@type": "Thing",
+            "alternateName": "First Trust United Kingdom AlphaDEX Fund",
+            "name": "FKU"
+          },
+          {
+            "@type": "Thing",
+            "alternateName": "First Trust Switzerland AlphaDEX Fund",
+            "name": "FSZ"
+          }
+        ],
+        "articleSection": "미국 ETF",
+        "author": {
+          "@id": "https://mystock-note.tistory.com/#org"
+        },
+        "description": "FEUZ·FKU·FSZ는 같은 AlphaDEX 방식으로 유로존·영국·스위스 주식을 고른다. 성장·가치 점수로 상위 150·75·40종목을 뽑아 5분위로 가중하고, 산업 비중은 기초지수보다 15%p까지만 높인다. 국가 정의도 지수 제공사 기준이다.",
+        "headline": "AlphaDEX 유럽 ETF 비교: FEUZ·FKU·FSZ, 점수로 뽑는 유로존·영국·스위스 주식",
+        "inLanguage": "ko",
+        "isPartOf": {
+          "@id": "https://mystock-note.tistory.com/#website"
+        },
+        "keywords": "FEUZ, FKU, FSZ, AlphaDEX, 유로존 ETF, 영국 ETF, 스위스 ETF, 스마트베타, 국가 ETF",
+        "publisher": {
+          "@id": "https://mystock-note.tistory.com/#org"
+        }
+      },
+      {
+        "@id": "https://mystock-note.tistory.com/#website",
+        "@type": "WebSite",
+        "inLanguage": "ko",
+        "name": "Stock Memo",
+        "publisher": {
+          "@id": "https://mystock-note.tistory.com/#org"
+        },
+        "url": "https://mystock-note.tistory.com/"
+      },
+      {
+        "@id": "https://mystock-note.tistory.com/#org",
+        "@type": "Organization",
+        "name": "Stock Memo",
+        "url": "https://mystock-note.tistory.com/"
+      }
+    ]
+  }
+]

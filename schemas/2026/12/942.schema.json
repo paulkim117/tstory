@@ -1,0 +1,86 @@
+[
+  {
+    "@context": "http://schema.org",
+    "@type": "BlogPosting",
+    "author": {
+      "@type": "Person",
+      "logo": null,
+      "name": "Blackshoot"
+    },
+    "dateModified": "2026-12-18T00:44:00+09:00",
+    "datePublished": "2026-12-18T00:43:52+09:00",
+    "description": "IAK는 미국 보험 섹터 전체를, KBWP는 손해보험(재산·상해) 회사만 담는다. 보험은 생명·손해·중개로 사업 구조가 갈리고 손익을 움직이는 변수도 다르다. 두 지수의 범위와 가중 방식, 손해율 구조를 정리했다.핵심 요약IAK는 Dow Jones U.S. Select Insurance 지수를 추종한다. S&P DJI가 정의한 미국 보험 섹터 전체가 대상이며 대·중·소형주를 포함한다.KBWP는 KBW Nasdaq Property & Casualty 지수를 추종한다. 미국 손해보험 사업을 주로 하는 기업만 담고, 2025년 10월 31일 기준 24개 종목이다.IAK는 표본추출·순자산 80%, KBWP는 완전복제·총자산 90% 기준이다. 두 상품 모두 비분산형이다.보험은 생명보험·손해보험·중개업의 손익 동인..",
+    "headline": "미국 보험 ETF 비교: IAK·KBWP, 보험 섹터 전체와 손해보험 24종목의 차이",
+    "image": {
+      "@type": "ImageObject",
+      "height": "800px",
+      "url": "https://img1.daumcdn.net/thumb/R800x0/?scode=mtistory2&fname=https%3A%2F%2Ft1.daumcdn.net%2Ftistory_admin%2Fstatic%2Fimages%2FopenGraph%2Fopengraph.png",
+      "width": "800px"
+    },
+    "mainEntityOfPage": {
+      "@id": "https://mystock-note.tistory.com/942",
+      "name": null
+    },
+    "publisher": {
+      "@type": "Organization",
+      "logo": {
+        "@type": "ImageObject",
+        "height": "800px",
+        "url": "https://t1.daumcdn.net/tistory_admin/static/images/openGraph/opengraph.png",
+        "width": "800px"
+      },
+      "name": "TISTORY"
+    },
+    "url": "https://mystock-note.tistory.com/942"
+  },
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "BlogPosting",
+        "about": [
+          {
+            "@type": "Thing",
+            "alternateName": "iShares U.S. Insurance ETF",
+            "name": "IAK"
+          },
+          {
+            "@type": "Thing",
+            "alternateName": "Invesco KBW Property & Casualty Insurance ETF",
+            "name": "KBWP"
+          }
+        ],
+        "articleSection": "미국 ETF",
+        "author": {
+          "@id": "https://mystock-note.tistory.com/#org"
+        },
+        "description": "IAK는 미국 보험 섹터 전체를, KBWP는 손해보험(재산·상해) 회사만 담는다. 보험은 생명·손해·중개로 사업 구조가 갈리고 손익을 움직이는 변수도 다르다. 두 지수의 범위와 가중 방식, 손해율 구조를 정리했다.",
+        "headline": "미국 보험 ETF 비교: IAK·KBWP, 보험 섹터 전체와 손해보험 24종목의 차이",
+        "inLanguage": "ko",
+        "isPartOf": {
+          "@id": "https://mystock-note.tistory.com/#website"
+        },
+        "keywords": "IAK, KBWP, 보험 ETF, 손해보험, 생명보험, 합산비율, 금융 섹터, XLF 비교",
+        "publisher": {
+          "@id": "https://mystock-note.tistory.com/#org"
+        }
+      },
+      {
+        "@id": "https://mystock-note.tistory.com/#website",
+        "@type": "WebSite",
+        "inLanguage": "ko",
+        "name": "Stock Memo",
+        "publisher": {
+          "@id": "https://mystock-note.tistory.com/#org"
+        },
+        "url": "https://mystock-note.tistory.com/"
+      },
+      {
+        "@id": "https://mystock-note.tistory.com/#org",
+        "@type": "Organization",
+        "name": "Stock Memo",
+        "url": "https://mystock-note.tistory.com/"
+      }
+    ]
+  }
+]

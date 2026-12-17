@@ -1,0 +1,20 @@
+{
+  "backup_date": "2026-12-17",
+  "body_html_length": 7860,
+  "canonical_url": "https://mystock-note.tistory.com/943",
+  "content_hash": "1dd48f9847179f24797d31ed51a628b4a02ca78d9edb7632bbc3825439118cf4",
+  "json_ld_count": 2,
+  "meta_description": "IYT는 2021년 7월 19일 기초지수를 Dow Jones Transportation Average에서 S&P 운송 선택산업 지수로 바꿨다. 가격 가중 지수에서 유동시총 가중에 22.5/45 상한이 붙는 구조로 바뀐 것이다. 상품명도 함께 바뀌었다.핵심 요약IYT의 현재 기초지수는 S&P Transportation Select Industry FMC Capped Index다. 유동시가총액으로 가중하고 분기마다 상한을 적용한다.2021년 7월 18일까지는 Dow Jones Transportation Average가 기초지수였다. 성과 각주도 두 지수를 이어 붙인 스플라이스 지수로 비교한다.상한은 단일 발행자 22.5%, 4.5% 초과 발행자 합계 45%다. 분기 리밸런싱 사이에는 초과할 수 있다고 명시한..",
+  "modified_time": "2026-12-18T01:45:00+09:00",
+  "notes": [
+    "본문 regex 패턴 선택: <div\\b[^>]*class=[\\\"'][^\\\"']*contents_style[^\\\"']*[\\\"'][^>]*>(.*?)</div>"
+  ],
+  "og_description": "IYT는 2021년 7월 19일 기초지수를 Dow Jones Transportation Average에서 S&P 운송 선택산업 지수로 바꿨다. 가격 가중 지수에서 유동시총 가중에 22.5/45 상한이 붙는 구조로 바뀐 것이다. 상품명도 함께 바뀌었다.핵심 요약IYT의 현재 기초지수는 S&P Transportation Select Industry FMC Capped Index다. 유동시가총액으로 가중하고 분기마다 상한을 적용한다.2021년 7월 18일까지는 Dow Jones Transportation Average가 기초지수였다. 성과 각주도 두 지수를 이어 붙인 스플라이스 지수로 비교한다.상한은 단일 발행자 22.5%, 4.5% 초과 발행자 합계 45%다. 분기 리밸런싱 사이에는 초과할 수 있다고 명시한..",
+  "og_title": "IYT ETF란? 2021년 다우 운송 평균에서 바뀐 지수, 가격 가중과 시총 가중의 차이",
+  "post_id": "943",
+  "published_time": "2026-12-18T01:44:14+09:00",
+  "source": "tistory_public_html",
+  "status": "published",
+  "title": "IYT ETF란? 2021년 다우 운송 평균에서 바뀐 지수, 가격 가중과 시총 가중의 차이",
+  "url": "https://mystock-note.tistory.com/943"
+}

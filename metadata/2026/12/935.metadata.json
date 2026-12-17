@@ -1,0 +1,20 @@
+{
+  "backup_date": "2026-12-17",
+  "body_html_length": 9181,
+  "canonical_url": "https://mystock-note.tistory.com/935",
+  "content_hash": "adc2a59b2e0a113e0d1be4fc4be057d5846132b872d5c521ce039d25de1155e3",
+  "json_ld_count": 2,
+  "meta_description": "EWN은 2017년 8월 말 상한 없는 지수에서 MSCI Netherlands IMI 25/50으로 바뀌었다. 상한은 MSCI가 판정한 그룹 단위로 걸리고 분기마다 모지수에 맞춰 최적화된다. 같은 유로존 EWG와의 차이까지 정리했다.핵심 요약EWN은 네덜란드 대형·중형·소형주를 담는 MSCI Netherlands IMI 25/50 지수를 추종하는 iShares 단일국가 ETF다.기초지수는 2017년 8월 31일까지 상한 없는 MSCI Netherlands IMI였다. 이전 성과는 상한 규칙이 없는 지수 기준이다.25/50 상한은 개별 회사가 아니라 MSCI가 지배 관계로 묶은 「그룹 엔티티」 단위로 걸린다. 단일 그룹 25%, 5% 초과 그룹 합계 50%다.분기마다 상한 없는 모지수(MSCI Nether..",
+  "modified_time": "2026-12-16T01:33:04+09:00",
+  "notes": [
+    "본문 regex 패턴 선택: <div\\b[^>]*class=[\\\"'][^\\\"']*contents_style[^\\\"']*[\\\"'][^>]*>(.*?)</div>"
+  ],
+  "og_description": "EWN은 2017년 8월 말 상한 없는 지수에서 MSCI Netherlands IMI 25/50으로 바뀌었다. 상한은 MSCI가 판정한 그룹 단위로 걸리고 분기마다 모지수에 맞춰 최적화된다. 같은 유로존 EWG와의 차이까지 정리했다.핵심 요약EWN은 네덜란드 대형·중형·소형주를 담는 MSCI Netherlands IMI 25/50 지수를 추종하는 iShares 단일국가 ETF다.기초지수는 2017년 8월 31일까지 상한 없는 MSCI Netherlands IMI였다. 이전 성과는 상한 규칙이 없는 지수 기준이다.25/50 상한은 개별 회사가 아니라 MSCI가 지배 관계로 묶은 「그룹 엔티티」 단위로 걸린다. 단일 그룹 25%, 5% 초과 그룹 합계 50%다.분기마다 상한 없는 모지수(MSCI Nether..",
+  "og_title": "EWN ETF란? EWG와 차이, 2017년 25/50 상한 지수로 바뀐 네덜란드 ETF의 그룹 단위 상한과 확인 기준",
+  "post_id": "935",
+  "published_time": "2026-12-16T01:32:39+09:00",
+  "source": "tistory_public_html",
+  "status": "published",
+  "title": "EWN ETF란? EWG와 차이, 2017년 25/50 상한 지수로 바뀐 네덜란드 ETF의 그룹 단위 상한과 확인 기준",
+  "url": "https://mystock-note.tistory.com/935"
+}

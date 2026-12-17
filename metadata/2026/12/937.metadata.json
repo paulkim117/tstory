@@ -1,0 +1,20 @@
+{
+  "backup_date": "2026-12-17",
+  "body_html_length": 9311,
+  "canonical_url": "https://mystock-note.tistory.com/937",
+  "content_hash": "fb16c6d72b9e11247d31257daab9c60ba143dd2e2a2497452a2fcbd61c6cd2b8",
+  "json_ld_count": 2,
+  "meta_description": "IYH는 러셀 1000 헬스케어를, IXJ는 S&P Global 1200 헬스케어를 담는다. 둘 다 iShares 상품이지만 상한 규칙이 다르고, IXJ는 2026년 3월 상한 지수로 기초지수를 바꿨다. 분류 주체, 상한, 국가 구성, XLV와의 차이를 정리했다.핵심 요약IYH는 FTSE Russell이 정의한 러셀 1000 헬스케어 지수를 추종하며, 분기마다 단일 발행자 22.5%·4.5% 초과 합계 45% 상한을 적용한다.IXJ는 S&P DJI가 판정한 S&P Global 1200 헬스케어 지수를 추종하며, 5% 초과 발행자 합계 25%를 넘으면 분기와 무관하게 그날 재조정한다.IXJ는 2026년 3월 22일까지 상한 없는 S&P Global 1200 Health Care였다. 같은 날 산업재·금융·..",
+  "modified_time": "2026-12-16T03:29:00+09:00",
+  "notes": [
+    "본문 regex 패턴 선택: <div\\b[^>]*class=[\\\"'][^\\\"']*contents_style[^\\\"']*[\\\"'][^>]*>(.*?)</div>"
+  ],
+  "og_description": "IYH는 러셀 1000 헬스케어를, IXJ는 S&P Global 1200 헬스케어를 담는다. 둘 다 iShares 상품이지만 상한 규칙이 다르고, IXJ는 2026년 3월 상한 지수로 기초지수를 바꿨다. 분류 주체, 상한, 국가 구성, XLV와의 차이를 정리했다.핵심 요약IYH는 FTSE Russell이 정의한 러셀 1000 헬스케어 지수를 추종하며, 분기마다 단일 발행자 22.5%·4.5% 초과 합계 45% 상한을 적용한다.IXJ는 S&P DJI가 판정한 S&P Global 1200 헬스케어 지수를 추종하며, 5% 초과 발행자 합계 25%를 넘으면 분기와 무관하게 그날 재조정한다.IXJ는 2026년 3월 22일까지 상한 없는 S&P Global 1200 Health Care였다. 같은 날 산업재·금융·..",
+  "og_title": "헬스케어 ETF 비교: IYH·IXJ, 미국 vs 글로벌 헬스케어의 상한 규칙과 2026년 지수 교체",
+  "post_id": "937",
+  "published_time": "2026-12-16T03:28:37+09:00",
+  "source": "tistory_public_html",
+  "status": "published",
+  "title": "헬스케어 ETF 비교: IYH·IXJ, 미국 vs 글로벌 헬스케어의 상한 규칙과 2026년 지수 교체",
+  "url": "https://mystock-note.tistory.com/937"
+}

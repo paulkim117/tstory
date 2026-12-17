@@ -1,0 +1,20 @@
+{
+  "backup_date": "2026-12-17",
+  "body_html_length": 8090,
+  "canonical_url": "https://mystock-note.tistory.com/944",
+  "content_hash": "f502ef652134fec312f1f6bb4ba0fc37e04b4f855f7106abcf52a4595104a6c4",
+  "json_ld_count": 2,
+  "meta_description": "CLO ETF는 어느 트랜치를 담느냐로 갈린다. FAAA는 AAA 등급만, FCLO는 CLO 전반에 투자하되 중간 등급을 다수로, BCLO는 BBB+~B- 구간을 80% 기준으로 담는다. 등급 구간이 손실 흡수 순서와 직결된다.핵심 요약CLO는 여러 대출을 묶어 신용 순위별 트랜치로 쪼갠 자산유동화 증권이다. 상위 트랜치는 손실에서 먼저 보호되고 이자가 낮다.FAAA는 자산의 80% 이상을 AAA 등급 CLO에 투자한다.FCLO는 자산의 80% 이상을 CLO에 투자하되, 자산의 과반을 BBB+~B- 등급 CLO에 둔다.BCLO는 순자산의 80% 이상을 매입 시점 BBB+~B- 등급 CLO에 투자하고, 순자산의 25%까지 외화 표시 CLO를 담을 수 있다.세 상품 모두 액티브이고 비분산형이며 Nasdaq에..",
+  "modified_time": "2026-12-18T02:45:00+09:00",
+  "notes": [
+    "본문 regex 패턴 선택: <div\\b[^>]*class=[\\\"'][^\\\"']*contents_style[^\\\"']*[\\\"'][^>]*>(.*?)</div>"
+  ],
+  "og_description": "CLO ETF는 어느 트랜치를 담느냐로 갈린다. FAAA는 AAA 등급만, FCLO는 CLO 전반에 투자하되 중간 등급을 다수로, BCLO는 BBB+~B- 구간을 80% 기준으로 담는다. 등급 구간이 손실 흡수 순서와 직결된다.핵심 요약CLO는 여러 대출을 묶어 신용 순위별 트랜치로 쪼갠 자산유동화 증권이다. 상위 트랜치는 손실에서 먼저 보호되고 이자가 낮다.FAAA는 자산의 80% 이상을 AAA 등급 CLO에 투자한다.FCLO는 자산의 80% 이상을 CLO에 투자하되, 자산의 과반을 BBB+~B- 등급 CLO에 둔다.BCLO는 순자산의 80% 이상을 매입 시점 BBB+~B- 등급 CLO에 투자하고, 순자산의 25%까지 외화 표시 CLO를 담을 수 있다.세 상품 모두 액티브이고 비분산형이며 Nasdaq에..",
+  "og_title": "CLO ETF 비교: FAAA·FCLO·BCLO, 어느 트랜치를 담느냐로 갈리는 위험 구조",
+  "post_id": "944",
+  "published_time": "2026-12-18T02:44:37+09:00",
+  "source": "tistory_public_html",
+  "status": "published",
+  "title": "CLO ETF 비교: FAAA·FCLO·BCLO, 어느 트랜치를 담느냐로 갈리는 위험 구조",
+  "url": "https://mystock-note.tistory.com/944"
+}

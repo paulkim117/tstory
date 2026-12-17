@@ -1,0 +1,20 @@
+{
+  "backup_date": "2026-12-17",
+  "body_html_length": 8298,
+  "canonical_url": "https://mystock-note.tistory.com/942",
+  "content_hash": "f6ccd632d02771b0082a10bc51a94eef30480341820570823cd649acaadab046",
+  "json_ld_count": 2,
+  "meta_description": "IAK는 미국 보험 섹터 전체를, KBWP는 손해보험(재산·상해) 회사만 담는다. 보험은 생명·손해·중개로 사업 구조가 갈리고 손익을 움직이는 변수도 다르다. 두 지수의 범위와 가중 방식, 손해율 구조를 정리했다.핵심 요약IAK는 Dow Jones U.S. Select Insurance 지수를 추종한다. S&P DJI가 정의한 미국 보험 섹터 전체가 대상이며 대·중·소형주를 포함한다.KBWP는 KBW Nasdaq Property & Casualty 지수를 추종한다. 미국 손해보험 사업을 주로 하는 기업만 담고, 2025년 10월 31일 기준 24개 종목이다.IAK는 표본추출·순자산 80%, KBWP는 완전복제·총자산 90% 기준이다. 두 상품 모두 비분산형이다.보험은 생명보험·손해보험·중개업의 손익 동인..",
+  "modified_time": "2026-12-18T00:44:00+09:00",
+  "notes": [
+    "본문 regex 패턴 선택: <div\\b[^>]*class=[\\\"'][^\\\"']*contents_style[^\\\"']*[\\\"'][^>]*>(.*?)</div>"
+  ],
+  "og_description": "IAK는 미국 보험 섹터 전체를, KBWP는 손해보험(재산·상해) 회사만 담는다. 보험은 생명·손해·중개로 사업 구조가 갈리고 손익을 움직이는 변수도 다르다. 두 지수의 범위와 가중 방식, 손해율 구조를 정리했다.핵심 요약IAK는 Dow Jones U.S. Select Insurance 지수를 추종한다. S&P DJI가 정의한 미국 보험 섹터 전체가 대상이며 대·중·소형주를 포함한다.KBWP는 KBW Nasdaq Property & Casualty 지수를 추종한다. 미국 손해보험 사업을 주로 하는 기업만 담고, 2025년 10월 31일 기준 24개 종목이다.IAK는 표본추출·순자산 80%, KBWP는 완전복제·총자산 90% 기준이다. 두 상품 모두 비분산형이다.보험은 생명보험·손해보험·중개업의 손익 동인..",
+  "og_title": "미국 보험 ETF 비교: IAK·KBWP, 보험 섹터 전체와 손해보험 24종목의 차이",
+  "post_id": "942",
+  "published_time": "2026-12-18T00:43:52+09:00",
+  "source": "tistory_public_html",
+  "status": "published",
+  "title": "미국 보험 ETF 비교: IAK·KBWP, 보험 섹터 전체와 손해보험 24종목의 차이",
+  "url": "https://mystock-note.tistory.com/942"
+}

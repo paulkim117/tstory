@@ -1,0 +1,20 @@
+{
+  "backup_date": "2026-12-17",
+  "body_html_length": 9325,
+  "canonical_url": "https://mystock-note.tistory.com/936",
+  "content_hash": "af5387abc04a3379d57b281e1baa2594454ae9d79bea0c8aa135b0e10b8842b7",
+  "json_ld_count": 2,
+  "meta_description": "COPX·ICOP·EMET은 모두 구리 관련 광산주 ETF지만 「구리 회사」를 정하는 기준이 다르다. ICOP는 구리 매출 비중으로 3단계를 나누고, EMET은 구리를 포함한 전기화 금속 50% 기준을 쓴다. EMET의 두 차례 명칭 변경까지 정리했다.핵심 요약COPX는 Solactive Global Copper Miners 지수를 추종하며 구리 광업 정의를 지수 제공사에 맡긴다. 2025년 12월 31일 기준 41개 종목 중 37개가 미국 밖 기업이다.ICOP는 STOXX Global Copper and Metals Mining 지수를 추종하며, 구리 광석 채굴 매출 비중으로 Tier 1~3을 나눠 50개를 목표로 채운다.ICOP는 개별 종목 8%, 4.5% 초과 종목 합계 45%, Tier 3 합계 ..",
+  "modified_time": "2026-12-16T02:29:00+09:00",
+  "notes": [
+    "본문 regex 패턴 선택: <div\\b[^>]*class=[\\\"'][^\\\"']*contents_style[^\\\"']*[\\\"'][^>]*>(.*?)</div>"
+  ],
+  "og_description": "COPX·ICOP·EMET은 모두 구리 관련 광산주 ETF지만 「구리 회사」를 정하는 기준이 다르다. ICOP는 구리 매출 비중으로 3단계를 나누고, EMET은 구리를 포함한 전기화 금속 50% 기준을 쓴다. EMET의 두 차례 명칭 변경까지 정리했다.핵심 요약COPX는 Solactive Global Copper Miners 지수를 추종하며 구리 광업 정의를 지수 제공사에 맡긴다. 2025년 12월 31일 기준 41개 종목 중 37개가 미국 밖 기업이다.ICOP는 STOXX Global Copper and Metals Mining 지수를 추종하며, 구리 광석 채굴 매출 비중으로 Tier 1~3을 나눠 50개를 목표로 채운다.ICOP는 개별 종목 8%, 4.5% 초과 종목 합계 45%, Tier 3 합계 ..",
+  "og_title": "구리 광산주 ETF 비교: COPX·ICOP·EMET, 편입 요건으로 본 구리 순도와 선택 기준",
+  "post_id": "936",
+  "published_time": "2026-12-16T02:28:20+09:00",
+  "source": "tistory_public_html",
+  "status": "published",
+  "title": "구리 광산주 ETF 비교: COPX·ICOP·EMET, 편입 요건으로 본 구리 순도와 선택 기준",
+  "url": "https://mystock-note.tistory.com/936"
+}

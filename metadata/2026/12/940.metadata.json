@@ -1,0 +1,20 @@
+{
+  "backup_date": "2026-12-17",
+  "body_html_length": 9299,
+  "canonical_url": "https://mystock-note.tistory.com/940",
+  "content_hash": "f260a5bf1229b92d21a9c5a5d4066d596104d177ea4ae4bd10b1104aaa4d7667",
+  "json_ld_count": 2,
+  "meta_description": "BNDW는 채권을 직접 사지 않고 Vanguard의 미국 채권 ETF와 해외 채권 ETF 두 개를 담는 재간접 ETF다. 목표 지수는 달러 헤지된 전 세계 투자등급 채권 시장이다. 달러 헤지의 의미와 BND·BNDX 직접 조합과의 차이를 정리했다.핵심 요약BNDW는 Bloomberg Global Aggregate Float Adjusted Composite 지수를 추종하는 재간접(fund of funds) ETF다. 2018년 9월 4일 설정됐다.목표 지수는 미국 종합채권 지수와 미국 외 종합채권 지수(달러 헤지)를 시장 비중대로 합친 맞춤 지수다. 두 하위 지수는 BND·BNDX가 추종하는 지수와 같다.해외 채권의 환헤지는 하위 펀드 단계에서 달러 기준으로 한다. 원화 투자자에게는 달러·원 환율 위험이..",
+  "modified_time": "2026-12-17T02:30:00+09:00",
+  "notes": [
+    "본문 regex 패턴 선택: <div\\b[^>]*class=[\\\"'][^\\\"']*contents_style[^\\\"']*[\\\"'][^>]*>(.*?)</div>"
+  ],
+  "og_description": "BNDW는 채권을 직접 사지 않고 Vanguard의 미국 채권 ETF와 해외 채권 ETF 두 개를 담는 재간접 ETF다. 목표 지수는 달러 헤지된 전 세계 투자등급 채권 시장이다. 달러 헤지의 의미와 BND·BNDX 직접 조합과의 차이를 정리했다.핵심 요약BNDW는 Bloomberg Global Aggregate Float Adjusted Composite 지수를 추종하는 재간접(fund of funds) ETF다. 2018년 9월 4일 설정됐다.목표 지수는 미국 종합채권 지수와 미국 외 종합채권 지수(달러 헤지)를 시장 비중대로 합친 맞춤 지수다. 두 하위 지수는 BND·BNDX가 추종하는 지수와 같다.해외 채권의 환헤지는 하위 펀드 단계에서 달러 기준으로 한다. 원화 투자자에게는 달러·원 환율 위험이..",
+  "og_title": "BNDW ETF란? BND·BNDX와 차이, 전 세계 채권을 담는 재간접 ETF의 달러 헤지와 확인 기준",
+  "post_id": "940",
+  "published_time": "2026-12-17T02:29:28+09:00",
+  "source": "tistory_public_html",
+  "status": "published",
+  "title": "BNDW ETF란? BND·BNDX와 차이, 전 세계 채권을 담는 재간접 ETF의 달러 헤지와 확인 기준",
+  "url": "https://mystock-note.tistory.com/940"
+}

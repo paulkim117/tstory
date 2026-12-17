@@ -1,0 +1,20 @@
+{
+  "backup_date": "2026-12-17",
+  "body_html_length": 8465,
+  "canonical_url": "https://mystock-note.tistory.com/945",
+  "content_hash": "002e0f2950f674555de2d5ee6079cad111894a8b6879a6ebec285fe41c4bd68b",
+  "json_ld_count": 2,
+  "meta_description": "FEUZ·FKU·FSZ는 같은 AlphaDEX 방식으로 유로존·영국·스위스 주식을 고른다. 성장·가치 점수로 상위 150·75·40종목을 뽑아 5분위로 가중하고, 산업 비중은 기초지수보다 15%p까지만 높인다. 국가 정의도 지수 제공사 기준이다.핵심 요약세 상품 모두 Nasdaq이 소유·산출하는 AlphaDEX 지수를 추종하며, 순자산의 90% 이상을 지수 구성 종목에 투자한다.기초 유니버스에서 중복 주식·유동성 미달·중형 문턱(50퍼센타일) 이하 종목을 걸러낸 뒤, 성장·가치 점수 중 더 나은 값으로 순위를 매긴다.편입 종목 수는 지수마다 고정이다. FEUZ 150, FKU 75, FSZ 40종목이며 2026년 3월 31일 기준 실제 구성도 같다.점수 5분위로 나눠 높은 분위에 큰 비중을 주고, 산업 ..",
+  "modified_time": "2026-12-18T03:45:00+09:00",
+  "notes": [
+    "본문 regex 패턴 선택: <div\\b[^>]*class=[\\\"'][^\\\"']*contents_style[^\\\"']*[\\\"'][^>]*>(.*?)</div>"
+  ],
+  "og_description": "FEUZ·FKU·FSZ는 같은 AlphaDEX 방식으로 유로존·영국·스위스 주식을 고른다. 성장·가치 점수로 상위 150·75·40종목을 뽑아 5분위로 가중하고, 산업 비중은 기초지수보다 15%p까지만 높인다. 국가 정의도 지수 제공사 기준이다.핵심 요약세 상품 모두 Nasdaq이 소유·산출하는 AlphaDEX 지수를 추종하며, 순자산의 90% 이상을 지수 구성 종목에 투자한다.기초 유니버스에서 중복 주식·유동성 미달·중형 문턱(50퍼센타일) 이하 종목을 걸러낸 뒤, 성장·가치 점수 중 더 나은 값으로 순위를 매긴다.편입 종목 수는 지수마다 고정이다. FEUZ 150, FKU 75, FSZ 40종목이며 2026년 3월 31일 기준 실제 구성도 같다.점수 5분위로 나눠 높은 분위에 큰 비중을 주고, 산업 ..",
+  "og_title": "AlphaDEX 유럽 ETF 비교: FEUZ·FKU·FSZ, 점수로 뽑는 유로존·영국·스위스 주식",
+  "post_id": "945",
+  "published_time": "2026-12-18T03:44:55+09:00",
+  "source": "tistory_public_html",
+  "status": "published",
+  "title": "AlphaDEX 유럽 ETF 비교: FEUZ·FKU·FSZ, 점수로 뽑는 유로존·영국·스위스 주식",
+  "url": "https://mystock-note.tistory.com/945"
+}

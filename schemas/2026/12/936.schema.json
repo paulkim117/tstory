@@ -1,0 +1,91 @@
+[
+  {
+    "@context": "http://schema.org",
+    "@type": "BlogPosting",
+    "author": {
+      "@type": "Person",
+      "logo": null,
+      "name": "Blackshoot"
+    },
+    "dateModified": "2026-12-16T02:29:00+09:00",
+    "datePublished": "2026-12-16T02:28:20+09:00",
+    "description": "COPX·ICOP·EMET은 모두 구리 관련 광산주 ETF지만 「구리 회사」를 정하는 기준이 다르다. ICOP는 구리 매출 비중으로 3단계를 나누고, EMET은 구리를 포함한 전기화 금속 50% 기준을 쓴다. EMET의 두 차례 명칭 변경까지 정리했다.핵심 요약COPX는 Solactive Global Copper Miners 지수를 추종하며 구리 광업 정의를 지수 제공사에 맡긴다. 2025년 12월 31일 기준 41개 종목 중 37개가 미국 밖 기업이다.ICOP는 STOXX Global Copper and Metals Mining 지수를 추종하며, 구리 광석 채굴 매출 비중으로 Tier 1~3을 나눠 50개를 목표로 채운다.ICOP는 개별 종목 8%, 4.5% 초과 종목 합계 45%, Tier 3 합계 ..",
+    "headline": "구리 광산주 ETF 비교: COPX·ICOP·EMET, 편입 요건으로 본 구리 순도와 선택 기준",
+    "image": {
+      "@type": "ImageObject",
+      "height": "800px",
+      "url": "https://img1.daumcdn.net/thumb/R800x0/?scode=mtistory2&fname=https%3A%2F%2Ft1.daumcdn.net%2Ftistory_admin%2Fstatic%2Fimages%2FopenGraph%2Fopengraph.png",
+      "width": "800px"
+    },
+    "mainEntityOfPage": {
+      "@id": "https://mystock-note.tistory.com/936",
+      "name": null
+    },
+    "publisher": {
+      "@type": "Organization",
+      "logo": {
+        "@type": "ImageObject",
+        "height": "800px",
+        "url": "https://t1.daumcdn.net/tistory_admin/static/images/openGraph/opengraph.png",
+        "width": "800px"
+      },
+      "name": "TISTORY"
+    },
+    "url": "https://mystock-note.tistory.com/936"
+  },
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "BlogPosting",
+        "about": [
+          {
+            "@type": "Thing",
+            "alternateName": "Global X Copper Miners ETF",
+            "name": "COPX"
+          },
+          {
+            "@type": "Thing",
+            "alternateName": "iShares Copper and Metals Mining ETF",
+            "name": "ICOP"
+          },
+          {
+            "@type": "Thing",
+            "alternateName": "VanEck Copper and Electrification Metals ETF",
+            "name": "EMET"
+          }
+        ],
+        "articleSection": "미국 ETF",
+        "author": {
+          "@id": "https://mystock-note.tistory.com/#org"
+        },
+        "description": "COPX·ICOP·EMET은 모두 구리 관련 광산주 ETF지만 「구리 회사」를 정하는 기준이 다르다. ICOP는 구리 매출 비중으로 3단계를 나누고, EMET은 구리를 포함한 전기화 금속 50% 기준을 쓴다. EMET의 두 차례 명칭 변경까지 정리했다.",
+        "headline": "구리 광산주 ETF 비교: COPX·ICOP·EMET, 편입 요건으로 본 구리 순도와 선택 기준",
+        "inLanguage": "ko",
+        "isPartOf": {
+          "@id": "https://mystock-note.tistory.com/#website"
+        },
+        "keywords": "COPX, ICOP, EMET, 구리 ETF, 구리 광산주, 전기화 금속, 원자재 ETF, 광산주 ETF",
+        "publisher": {
+          "@id": "https://mystock-note.tistory.com/#org"
+        }
+      },
+      {
+        "@id": "https://mystock-note.tistory.com/#website",
+        "@type": "WebSite",
+        "inLanguage": "ko",
+        "name": "Stock Memo",
+        "publisher": {
+          "@id": "https://mystock-note.tistory.com/#org"
+        },
+        "url": "https://mystock-note.tistory.com/"
+      },
+      {
+        "@id": "https://mystock-note.tistory.com/#org",
+        "@type": "Organization",
+        "name": "Stock Memo",
+        "url": "https://mystock-note.tistory.com/"
+      }
+    ]
+  }
+]

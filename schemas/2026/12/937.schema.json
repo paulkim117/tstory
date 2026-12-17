@@ -1,0 +1,86 @@
+[
+  {
+    "@context": "http://schema.org",
+    "@type": "BlogPosting",
+    "author": {
+      "@type": "Person",
+      "logo": null,
+      "name": "Blackshoot"
+    },
+    "dateModified": "2026-12-16T03:29:00+09:00",
+    "datePublished": "2026-12-16T03:28:37+09:00",
+    "description": "IYH는 러셀 1000 헬스케어를, IXJ는 S&P Global 1200 헬스케어를 담는다. 둘 다 iShares 상품이지만 상한 규칙이 다르고, IXJ는 2026년 3월 상한 지수로 기초지수를 바꿨다. 분류 주체, 상한, 국가 구성, XLV와의 차이를 정리했다.핵심 요약IYH는 FTSE Russell이 정의한 러셀 1000 헬스케어 지수를 추종하며, 분기마다 단일 발행자 22.5%·4.5% 초과 합계 45% 상한을 적용한다.IXJ는 S&P DJI가 판정한 S&P Global 1200 헬스케어 지수를 추종하며, 5% 초과 발행자 합계 25%를 넘으면 분기와 무관하게 그날 재조정한다.IXJ는 2026년 3월 22일까지 상한 없는 S&P Global 1200 Health Care였다. 같은 날 산업재·금융·..",
+    "headline": "헬스케어 ETF 비교: IYH·IXJ, 미국 vs 글로벌 헬스케어의 상한 규칙과 2026년 지수 교체",
+    "image": {
+      "@type": "ImageObject",
+      "height": "800px",
+      "url": "https://img1.daumcdn.net/thumb/R800x0/?scode=mtistory2&fname=https%3A%2F%2Ft1.daumcdn.net%2Ftistory_admin%2Fstatic%2Fimages%2FopenGraph%2Fopengraph.png",
+      "width": "800px"
+    },
+    "mainEntityOfPage": {
+      "@id": "https://mystock-note.tistory.com/937",
+      "name": null
+    },
+    "publisher": {
+      "@type": "Organization",
+      "logo": {
+        "@type": "ImageObject",
+        "height": "800px",
+        "url": "https://t1.daumcdn.net/tistory_admin/static/images/openGraph/opengraph.png",
+        "width": "800px"
+      },
+      "name": "TISTORY"
+    },
+    "url": "https://mystock-note.tistory.com/937"
+  },
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "BlogPosting",
+        "about": [
+          {
+            "@type": "Thing",
+            "alternateName": "iShares U.S. Healthcare ETF",
+            "name": "IYH"
+          },
+          {
+            "@type": "Thing",
+            "alternateName": "iShares Global Healthcare ETF",
+            "name": "IXJ"
+          }
+        ],
+        "articleSection": "미국 ETF",
+        "author": {
+          "@id": "https://mystock-note.tistory.com/#org"
+        },
+        "description": "IYH는 러셀 1000 헬스케어를, IXJ는 S&P Global 1200 헬스케어를 담는다. 둘 다 iShares 상품이지만 상한 규칙이 다르고, IXJ는 2026년 3월 상한 지수로 기초지수를 바꿨다. 분류 주체, 상한, 국가 구성, XLV와의 차이를 정리했다.",
+        "headline": "헬스케어 ETF 비교: IYH·IXJ, 미국 vs 글로벌 헬스케어의 상한 규칙과 2026년 지수 교체",
+        "inLanguage": "ko",
+        "isPartOf": {
+          "@id": "https://mystock-note.tistory.com/#website"
+        },
+        "keywords": "IYH, IXJ, 헬스케어 ETF, 글로벌 헬스케어, XLV 비교, 섹터 ETF, 상한 규칙, 지수 교체",
+        "publisher": {
+          "@id": "https://mystock-note.tistory.com/#org"
+        }
+      },
+      {
+        "@id": "https://mystock-note.tistory.com/#website",
+        "@type": "WebSite",
+        "inLanguage": "ko",
+        "name": "Stock Memo",
+        "publisher": {
+          "@id": "https://mystock-note.tistory.com/#org"
+        },
+        "url": "https://mystock-note.tistory.com/"
+      },
+      {
+        "@id": "https://mystock-note.tistory.com/#org",
+        "@type": "Organization",
+        "name": "Stock Memo",
+        "url": "https://mystock-note.tistory.com/"
+      }
+    ]
+  }
+]

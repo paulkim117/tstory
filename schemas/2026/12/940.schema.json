@@ -1,0 +1,92 @@
+[
+  {
+    "@context": "http://schema.org",
+    "@type": "BlogPosting",
+    "author": {
+      "@type": "Person",
+      "logo": null,
+      "name": "Blackshoot"
+    },
+    "dateModified": "2026-12-17T02:30:00+09:00",
+    "datePublished": "2026-12-17T02:29:28+09:00",
+    "description": "BNDW는 채권을 직접 사지 않고 Vanguard의 미국 채권 ETF와 해외 채권 ETF 두 개를 담는 재간접 ETF다. 목표 지수는 달러 헤지된 전 세계 투자등급 채권 시장이다. 달러 헤지의 의미와 BND·BNDX 직접 조합과의 차이를 정리했다.핵심 요약BNDW는 Bloomberg Global Aggregate Float Adjusted Composite 지수를 추종하는 재간접(fund of funds) ETF다. 2018년 9월 4일 설정됐다.목표 지수는 미국 종합채권 지수와 미국 외 종합채권 지수(달러 헤지)를 시장 비중대로 합친 맞춤 지수다. 두 하위 지수는 BND·BNDX가 추종하는 지수와 같다.해외 채권의 환헤지는 하위 펀드 단계에서 달러 기준으로 한다. 원화 투자자에게는 달러·원 환율 위험이..",
+    "headline": "BNDW ETF란? BND·BNDX와 차이, 전 세계 채권을 담는 재간접 ETF의 달러 헤지와 확인 기준",
+    "image": {
+      "@type": "ImageObject",
+      "height": "800px",
+      "url": "https://img1.daumcdn.net/thumb/R800x0/?scode=mtistory2&fname=https%3A%2F%2Ft1.daumcdn.net%2Ftistory_admin%2Fstatic%2Fimages%2FopenGraph%2Fopengraph.png",
+      "width": "800px"
+    },
+    "mainEntityOfPage": {
+      "@id": "https://mystock-note.tistory.com/940",
+      "name": null
+    },
+    "publisher": {
+      "@type": "Organization",
+      "logo": {
+        "@type": "ImageObject",
+        "height": "800px",
+        "url": "https://t1.daumcdn.net/tistory_admin/static/images/openGraph/opengraph.png",
+        "width": "800px"
+      },
+      "name": "TISTORY"
+    },
+    "url": "https://mystock-note.tistory.com/940"
+  },
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "BlogPosting",
+        "about": {
+          "@type": "Thing",
+          "alternateName": "Vanguard Total World Bond ETF",
+          "description": "Vanguard 미국·해외 채권 인덱스 ETF 두 개로 달러 헤지된 전 세계 투자등급 채권 지수를 추종하는 재간접 ETF",
+          "name": "BNDW"
+        },
+        "articleSection": "미국 ETF",
+        "author": {
+          "@id": "https://mystock-note.tistory.com/#org"
+        },
+        "description": "BNDW는 채권을 직접 사지 않고 Vanguard의 미국 채권 ETF와 해외 채권 ETF 두 개를 담는 재간접 ETF다. 목표 지수는 달러 헤지된 전 세계 투자등급 채권 시장이다. 달러 헤지의 의미와 BND·BNDX 직접 조합과의 차이를 정리했다.",
+        "headline": "BNDW ETF란? BND·BNDX와 차이, 전 세계 채권을 담는 재간접 ETF의 달러 헤지와 확인 기준",
+        "inLanguage": "ko",
+        "isPartOf": {
+          "@id": "https://mystock-note.tistory.com/#website"
+        },
+        "keywords": "BNDW, 글로벌 채권 ETF, 재간접 ETF, BND, BNDX, 환헤지, 종합채권, Vanguard",
+        "mentions": [
+          {
+            "@type": "Thing",
+            "alternateName": "Vanguard Total Bond Market ETF",
+            "name": "BND"
+          },
+          {
+            "@type": "Thing",
+            "alternateName": "Vanguard Total International Bond ETF",
+            "name": "BNDX"
+          }
+        ],
+        "publisher": {
+          "@id": "https://mystock-note.tistory.com/#org"
+        }
+      },
+      {
+        "@id": "https://mystock-note.tistory.com/#website",
+        "@type": "WebSite",
+        "inLanguage": "ko",
+        "name": "Stock Memo",
+        "publisher": {
+          "@id": "https://mystock-note.tistory.com/#org"
+        },
+        "url": "https://mystock-note.tistory.com/"
+      },
+      {
+        "@id": "https://mystock-note.tistory.com/#org",
+        "@type": "Organization",
+        "name": "Stock Memo",
+        "url": "https://mystock-note.tistory.com/"
+      }
+    ]
+  }
+]
