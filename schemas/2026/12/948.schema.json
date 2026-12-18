@@ -1,0 +1,91 @@
+[
+  {
+    "@context": "http://schema.org",
+    "@type": "BlogPosting",
+    "author": {
+      "@type": "Person",
+      "logo": null,
+      "name": "Blackshoot"
+    },
+    "dateModified": "2026-12-19T02:28:00+09:00",
+    "datePublished": "2026-12-19T02:27:25+09:00",
+    "description": "REMX·ISTM·WDIG는 모두 희토류·전략금속 테마지만 담는 자산이 다르다. REMX는 광산 기업 주식, ISTM은 금속 선물, WDIG는 광산주와 선물을 함께 담아 총노출이 순자산의 약 180%다. 「전략금속」의 범위도 셋이 다르다.핵심 요약REMX는 희토류·전략금속 매출 또는 자원 비중 50% 이상인 광산 기업 주식 지수를 추종한다. 2025년 12월 31일 기준 24종목이다.ISTM은 주식이 아니라 금속 선물을 담는다. 구리·알루미늄·은·니켈·아연·백금 선물로 구성된 ICE 지수를 케이맨 자회사를 통해 추종한다.WDIG는 액티브 모델로 광산주에 순자산의 약 90%, 금속 선물에 명목 약 90%를 배분한다. 총노출은 순자산의 약 180%다.ISTM의 지수에는 희토류가 없다. REMX는 약 44개 ..",
+    "headline": "희토류·전략금속 ETF 비교: REMX·ISTM·WDIG, 광산주·금속 선물·결합형의 차이",
+    "image": {
+      "@type": "ImageObject",
+      "height": "800px",
+      "url": "https://img1.daumcdn.net/thumb/R800x0/?scode=mtistory2&fname=https%3A%2F%2Ft1.daumcdn.net%2Ftistory_admin%2Fstatic%2Fimages%2FopenGraph%2Fopengraph.png",
+      "width": "800px"
+    },
+    "mainEntityOfPage": {
+      "@id": "https://mystock-note.tistory.com/948",
+      "name": null
+    },
+    "publisher": {
+      "@type": "Organization",
+      "logo": {
+        "@type": "ImageObject",
+        "height": "800px",
+        "url": "https://t1.daumcdn.net/tistory_admin/static/images/openGraph/opengraph.png",
+        "width": "800px"
+      },
+      "name": "TISTORY"
+    },
+    "url": "https://mystock-note.tistory.com/948"
+  },
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "BlogPosting",
+        "about": [
+          {
+            "@type": "Thing",
+            "alternateName": "VanEck Rare Earth and Strategic Metals ETF",
+            "name": "REMX"
+          },
+          {
+            "@type": "Thing",
+            "alternateName": "iShares Strategic Metals ETF",
+            "name": "ISTM"
+          },
+          {
+            "@type": "Thing",
+            "alternateName": "WisdomTree Efficient Rare Earth Plus Strategic Metals Fund",
+            "name": "WDIG"
+          }
+        ],
+        "articleSection": "미국 ETF",
+        "author": {
+          "@id": "https://mystock-note.tistory.com/#org"
+        },
+        "description": "REMX·ISTM·WDIG는 모두 희토류·전략금속 테마지만 담는 자산이 다르다. REMX는 광산 기업 주식, ISTM은 금속 선물, WDIG는 광산주와 선물을 함께 담아 총노출이 순자산의 약 180%다. 「전략금속」의 범위도 셋이 다르다.",
+        "headline": "희토류·전략금속 ETF 비교: REMX·ISTM·WDIG, 광산주·금속 선물·결합형의 차이",
+        "inLanguage": "ko",
+        "isPartOf": {
+          "@id": "https://mystock-note.tistory.com/#website"
+        },
+        "keywords": "REMX, ISTM, WDIG, 희토류 ETF, 전략금속, 금속 선물, 광산주 ETF, 원자재 ETF",
+        "publisher": {
+          "@id": "https://mystock-note.tistory.com/#org"
+        }
+      },
+      {
+        "@id": "https://mystock-note.tistory.com/#website",
+        "@type": "WebSite",
+        "inLanguage": "ko",
+        "name": "Stock Memo",
+        "publisher": {
+          "@id": "https://mystock-note.tistory.com/#org"
+        },
+        "url": "https://mystock-note.tistory.com/"
+      },
+      {
+        "@id": "https://mystock-note.tistory.com/#org",
+        "@type": "Organization",
+        "name": "Stock Memo",
+        "url": "https://mystock-note.tistory.com/"
+      }
+    ]
+  }
+]

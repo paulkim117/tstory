@@ -1,0 +1,87 @@
+[
+  {
+    "@context": "http://schema.org",
+    "@type": "BlogPosting",
+    "author": {
+      "@type": "Person",
+      "logo": null,
+      "name": "Blackshoot"
+    },
+    "dateModified": "2026-12-19T00:27:00+09:00",
+    "datePublished": "2026-12-19T00:26:52+09:00",
+    "description": "SHRY는 배당만 보지 않는다. 배당에 순자사주매입과 부채상환을 더한 「총주주환원」으로 종목을 고르고, 그 금액이 잉여현금흐름의 150%를 넘는 기업은 제외한다. 2024년 3월 상품 자체가 바뀐 이력도 있다.핵심 요약SHRY는 Bloomberg Shareholder Yield 지수를 추종하며 순자산의 80% 이상을 지수 구성 종목에 투자하는 완전복제 상품이다.총주주환원 = 배당 + (순자사주매입 − 주식보상) + 부채상환으로 정의한다. 주식보상을 빼는 점이 특징이다.최근 5년 내내 잉여현금흐름이 양수, 총주주환원이 양수, 총주주환원÷잉여현금흐름(캐패시티)이 150% 이하여야 한다.주주환원수익률이 0.5% 초과 15% 이하인 종목 중 총주주환원 금액 상위 50개를 담는다.비중은 주주환원수익률이 높을수록 ..",
+    "headline": "SHRY ETF란? SCHD·VIG와 차이, 배당·자사주·부채상환을 합친 주주환원 기준",
+    "image": {
+      "@type": "ImageObject",
+      "height": "800px",
+      "url": "https://img1.daumcdn.net/thumb/R800x0/?scode=mtistory2&fname=https%3A%2F%2Ft1.daumcdn.net%2Ftistory_admin%2Fstatic%2Fimages%2FopenGraph%2Fopengraph.png",
+      "width": "800px"
+    },
+    "mainEntityOfPage": {
+      "@id": "https://mystock-note.tistory.com/946",
+      "name": null
+    },
+    "publisher": {
+      "@type": "Organization",
+      "logo": {
+        "@type": "ImageObject",
+        "height": "800px",
+        "url": "https://t1.daumcdn.net/tistory_admin/static/images/openGraph/opengraph.png",
+        "width": "800px"
+      },
+      "name": "TISTORY"
+    },
+    "url": "https://mystock-note.tistory.com/946"
+  },
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "BlogPosting",
+        "about": {
+          "@type": "Thing",
+          "alternateName": "First Trust Bloomberg Shareholder Yield ETF",
+          "description": "배당·순자사주매입·부채상환을 합한 총주주환원 기준으로 미국 대형·중형주 50개를 담는 ETF",
+          "name": "SHRY"
+        },
+        "articleSection": "미국 ETF",
+        "author": {
+          "@id": "https://mystock-note.tistory.com/#org"
+        },
+        "description": "SHRY는 배당만 보지 않는다. 배당에 순자사주매입과 부채상환을 더한 「총주주환원」으로 종목을 고르고, 그 금액이 잉여현금흐름의 150%를 넘는 기업은 제외한다. 2024년 3월 상품 자체가 바뀐 이력도 있다.",
+        "headline": "SHRY ETF란? SCHD·VIG와 차이, 배당·자사주·부채상환을 합친 주주환원 기준",
+        "inLanguage": "ko",
+        "isPartOf": {
+          "@id": "https://mystock-note.tistory.com/#website"
+        },
+        "keywords": "SHRY, 주주환원 ETF, 자사주매입, 배당 ETF, SCHD 비교, VIG, 잉여현금흐름, First Trust",
+        "mentions": [
+          {
+            "@type": "Thing",
+            "alternateName": "Schwab U.S. Dividend Equity ETF",
+            "name": "SCHD"
+          }
+        ],
+        "publisher": {
+          "@id": "https://mystock-note.tistory.com/#org"
+        }
+      },
+      {
+        "@id": "https://mystock-note.tistory.com/#website",
+        "@type": "WebSite",
+        "inLanguage": "ko",
+        "name": "Stock Memo",
+        "publisher": {
+          "@id": "https://mystock-note.tistory.com/#org"
+        },
+        "url": "https://mystock-note.tistory.com/"
+      },
+      {
+        "@id": "https://mystock-note.tistory.com/#org",
+        "@type": "Organization",
+        "name": "Stock Memo",
+        "url": "https://mystock-note.tistory.com/"
+      }
+    ]
+  }
+]

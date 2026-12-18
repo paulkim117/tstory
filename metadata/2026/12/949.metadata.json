@@ -1,0 +1,20 @@
+{
+  "backup_date": "2026-12-18",
+  "body_html_length": 9021,
+  "canonical_url": "https://mystock-note.tistory.com/949",
+  "content_hash": "18fd621f8bd031956ddbee1cf21113bc87eec70def2da162eb0f066acb4d3733",
+  "json_ld_count": 2,
+  "meta_description": "IEO·FCG·CRAK는 모두 석유·가스 업종 ETF지만 가치사슬의 다른 지점을 담는다. IEO는 미국 탐사·생산 중심, FCG는 가스 매장 30% 이상 기업과 가스 MLP, CRAK는 전 세계 정유사다. 유가가 오를 때 반응 방향도 다를 수 있다.핵심 요약IEO는 Dow Jones U.S. Select Oil Exploration & Production 지수를 추종한다. 설명서는 탐사·시추·생산뿐 아니라 정제·공급 기업도 포함한다고 적는다.FCG는 Nasdaq FactSet Natural Gas 지수를 추종한다. 탐사·생산 기업은 확인매장량 중 천연가스가 30% 이상이어야 하고, 중류(파이프라인·저장·처리) 기업은 MLP여야 한다.FCG 지수는 MLP에 15%, 운영회사에 85%를 배분하고 종목당 최대..",
+  "modified_time": "2026-12-19T03:28:00+09:00",
+  "notes": [
+    "본문 regex 패턴 선택: <div\\b[^>]*class=[\\\"'][^\\\"']*contents_style[^\\\"']*[\\\"'][^>]*>(.*?)</div>"
+  ],
+  "og_description": "IEO·FCG·CRAK는 모두 석유·가스 업종 ETF지만 가치사슬의 다른 지점을 담는다. IEO는 미국 탐사·생산 중심, FCG는 가스 매장 30% 이상 기업과 가스 MLP, CRAK는 전 세계 정유사다. 유가가 오를 때 반응 방향도 다를 수 있다.핵심 요약IEO는 Dow Jones U.S. Select Oil Exploration & Production 지수를 추종한다. 설명서는 탐사·시추·생산뿐 아니라 정제·공급 기업도 포함한다고 적는다.FCG는 Nasdaq FactSet Natural Gas 지수를 추종한다. 탐사·생산 기업은 확인매장량 중 천연가스가 30% 이상이어야 하고, 중류(파이프라인·저장·처리) 기업은 MLP여야 한다.FCG 지수는 MLP에 15%, 운영회사에 85%를 배분하고 종목당 최대..",
+  "og_title": "석유·가스 업종 ETF 비교: IEO·FCG·CRAK, 탐사·생산과 천연가스, 정제의 차이",
+  "post_id": "949",
+  "published_time": "2026-12-19T03:27:41+09:00",
+  "source": "tistory_public_html",
+  "status": "published",
+  "title": "석유·가스 업종 ETF 비교: IEO·FCG·CRAK, 탐사·생산과 천연가스, 정제의 차이",
+  "url": "https://mystock-note.tistory.com/949"
+}

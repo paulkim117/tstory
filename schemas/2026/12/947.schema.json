@@ -1,0 +1,91 @@
+[
+  {
+    "@context": "http://schema.org",
+    "@type": "BlogPosting",
+    "author": {
+      "@type": "Person",
+      "logo": null,
+      "name": "Blackshoot"
+    },
+    "dateModified": "2026-12-19T01:28:00+09:00",
+    "datePublished": "2026-12-19T01:27:09+09:00",
+    "description": "LRGF·FLRG·VFMF는 모두 미국 멀티팩터 ETF지만 팩터 개수와 섞는 방식이 다르다. LRGF는 5개 팩터를 최적화로, FLRG는 4개 팩터를 종합 점수로, VFMF는 3개 팩터를 액티브 모델로 담는다. 퀄리티 정의에 탄소 신호가 들어간 경우도 있다.핵심 요약LRGF는 STOXX U.S. Equity Factor 지수를 추종한다. 모멘텀·퀄리티·밸류·저변동·규모 5개 팩터 노출을 최적화로 극대화하며, 2025년 7월 31일 기준 약 285종목이다.LRGF 지수의 퀄리티 점수에는 탄소 배출 집약도와 온실가스 감축 목표 신호가 포함된다.FLRG는 Fidelity 자체 지수를 추종한다. 밸류·퀄리티·모멘텀·변동성 4개 팩터의 종합 점수 상위 종목을 담고, 섹터 안에서 시가총액에 동일 가산분을 더해 가중..",
+    "headline": "미국 멀티팩터 ETF 비교: LRGF·FLRG·VFMF, 팩터를 몇 개, 어떻게 섞는가",
+    "image": {
+      "@type": "ImageObject",
+      "height": "800px",
+      "url": "https://img1.daumcdn.net/thumb/R800x0/?scode=mtistory2&fname=https%3A%2F%2Ft1.daumcdn.net%2Ftistory_admin%2Fstatic%2Fimages%2FopenGraph%2Fopengraph.png",
+      "width": "800px"
+    },
+    "mainEntityOfPage": {
+      "@id": "https://mystock-note.tistory.com/947",
+      "name": null
+    },
+    "publisher": {
+      "@type": "Organization",
+      "logo": {
+        "@type": "ImageObject",
+        "height": "800px",
+        "url": "https://t1.daumcdn.net/tistory_admin/static/images/openGraph/opengraph.png",
+        "width": "800px"
+      },
+      "name": "TISTORY"
+    },
+    "url": "https://mystock-note.tistory.com/947"
+  },
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "BlogPosting",
+        "about": [
+          {
+            "@type": "Thing",
+            "alternateName": "iShares U.S. Equity Factor ETF",
+            "name": "LRGF"
+          },
+          {
+            "@type": "Thing",
+            "alternateName": "Fidelity U.S. Multifactor ETF",
+            "name": "FLRG"
+          },
+          {
+            "@type": "Thing",
+            "alternateName": "Vanguard U.S. Multifactor ETF",
+            "name": "VFMF"
+          }
+        ],
+        "articleSection": "미국 ETF",
+        "author": {
+          "@id": "https://mystock-note.tistory.com/#org"
+        },
+        "description": "LRGF·FLRG·VFMF는 모두 미국 멀티팩터 ETF지만 팩터 개수와 섞는 방식이 다르다. LRGF는 5개 팩터를 최적화로, FLRG는 4개 팩터를 종합 점수로, VFMF는 3개 팩터를 액티브 모델로 담는다. 퀄리티 정의에 탄소 신호가 들어간 경우도 있다.",
+        "headline": "미국 멀티팩터 ETF 비교: LRGF·FLRG·VFMF, 팩터를 몇 개, 어떻게 섞는가",
+        "inLanguage": "ko",
+        "isPartOf": {
+          "@id": "https://mystock-note.tistory.com/#website"
+        },
+        "keywords": "LRGF, FLRG, VFMF, 멀티팩터 ETF, 팩터 투자, 스마트베타, 모멘텀, 퀄리티, 밸류",
+        "publisher": {
+          "@id": "https://mystock-note.tistory.com/#org"
+        }
+      },
+      {
+        "@id": "https://mystock-note.tistory.com/#website",
+        "@type": "WebSite",
+        "inLanguage": "ko",
+        "name": "Stock Memo",
+        "publisher": {
+          "@id": "https://mystock-note.tistory.com/#org"
+        },
+        "url": "https://mystock-note.tistory.com/"
+      },
+      {
+        "@id": "https://mystock-note.tistory.com/#org",
+        "@type": "Organization",
+        "name": "Stock Memo",
+        "url": "https://mystock-note.tistory.com/"
+      }
+    ]
+  }
+]
