@@ -1,11 +1,11 @@
 # Tistory Backup Report
 
-- Run date: 2026-12-18
+- Run date: 2026-12-19
 - Source: sitemap.xml
-- Total URLs found: 929
-- Numeric post URLs: 912
-- Successfully backed up: 912
-- Skipped unchanged: 907
+- Total URLs found: 933
+- Numeric post URLs: 916
+- Successfully backed up: 916
+- Skipped unchanged: 911
 - Updated: 5
 - Failed: 0
 

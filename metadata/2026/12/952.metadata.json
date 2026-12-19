@@ -1,0 +1,20 @@
+{
+  "backup_date": "2026-12-19",
+  "body_html_length": 10272,
+  "canonical_url": "https://mystock-note.tistory.com/952",
+  "content_hash": "d0b265f877acca65b89687f219cb4068e487af557e81a536587edd90756bc658",
+  "json_ld_count": 2,
+  "meta_description": "IYZ와 IXP는 둘 다 iShares의 통신 ETF지만 하나는 ICB 통신 업종, 다른 하나는 GICS 커뮤니케이션 서비스를 담는다. 2018·2019·2021년 지수 전환 이력과 통신장비·미디어 편입 차이, 상한 규칙을 SEC 서류로 대조했다.두 상품은 출발점이 같았다. IYZ는 지금도 이름에 「Telecommunications」를 쓰고, IXP는 2018년까지 「iShares Global Telecom ETF」였다. 그 뒤 두 상품은 서로 다른 산업 분류 체계를 따라가며 「통신」의 뜻이 갈라졌다. 이 글은 총보수·수익률·구성 종목 비중처럼 수시로 바뀌는 수치는 다루지 않는다. SEC 제출 서류와 분류 체계 문서에 적힌 규칙만 대조한다.IYZ와 IXP는 무엇이 같고 무엇이 다른가?같은 운용사, 같은 ..",
+  "modified_time": "2026-12-20T02:06:00+09:00",
+  "notes": [
+    "본문 regex 패턴 선택: <div\\b[^>]*class=[\\\"'][^\\\"']*contents_style[^\\\"']*[\\\"'][^>]*>(.*?)</div>"
+  ],
+  "og_description": "IYZ와 IXP는 둘 다 iShares의 통신 ETF지만 하나는 ICB 통신 업종, 다른 하나는 GICS 커뮤니케이션 서비스를 담는다. 2018·2019·2021년 지수 전환 이력과 통신장비·미디어 편입 차이, 상한 규칙을 SEC 서류로 대조했다.두 상품은 출발점이 같았다. IYZ는 지금도 이름에 「Telecommunications」를 쓰고, IXP는 2018년까지 「iShares Global Telecom ETF」였다. 그 뒤 두 상품은 서로 다른 산업 분류 체계를 따라가며 「통신」의 뜻이 갈라졌다. 이 글은 총보수·수익률·구성 종목 비중처럼 수시로 바뀌는 수치는 다루지 않는다. SEC 제출 서류와 분류 체계 문서에 적힌 규칙만 대조한다.IYZ와 IXP는 무엇이 같고 무엇이 다른가?같은 운용사, 같은 ..",
+  "og_title": "통신 ETF 비교: IYZ·IXP, 같은 iShares 통신인데 담는 산업이 다른 이유 — ICB와 GICS, 지수 전환 이력",
+  "post_id": "952",
+  "published_time": "2026-12-20T02:05:40+09:00",
+  "source": "tistory_public_html",
+  "status": "published",
+  "title": "통신 ETF 비교: IYZ·IXP, 같은 iShares 통신인데 담는 산업이 다른 이유 — ICB와 GICS, 지수 전환 이력",
+  "url": "https://mystock-note.tistory.com/952"
+}

@@ -1,0 +1,80 @@
+[
+  {
+    "@context": "http://schema.org",
+    "@type": "BlogPosting",
+    "author": {
+      "@type": "Person",
+      "logo": null,
+      "name": "Blackshoot"
+    },
+    "dateModified": "2026-12-20T03:06:00+09:00",
+    "datePublished": "2026-12-20T03:05:56+09:00",
+    "description": "WQTM은 양자컴퓨팅 기업을 동일가중에서 출발해 관련성 점수와 순수성 분류로 1.3배·0.7배씩 조정하는 ETF다. 편입 판정 방식, 15% 상한, 거래대금 기반 비중 축소 규칙을 SEC 제출 방법론 문서로 정리했다.테마 ETF는 「무엇이 그 테마 기업인가」를 누가, 무엇으로 정하느냐에 따라 전혀 다른 상품이 된다. WQTM은 시가총액이 아니라 위원회가 매기는 점수로 비중을 정한다. 이 글은 총보수·보유 종목 비중처럼 수시로 바뀌는 수치는 다루지 않는다. SEC에 제출된 요약투자설명서, 지수 방법론 문서, 연차 보고서에 적힌 규칙과 기준일이 있는 값만 쓴다.WQTM은 무엇을 담는 ETF인가?위즈덤트리(WisdomTree)가 2025-10-09에 운용을 시작한 글로벌 양자컴퓨팅 테마 ETF로, Wisdom..",
+    "headline": "WQTM ETF란? 양자컴퓨팅 기업을 관련성·순수성 점수로 가중한다 — 1.3배·0.7배 배수와 유동성 조정 확인",
+    "image": {
+      "@type": "ImageObject",
+      "height": "800px",
+      "url": "https://img1.daumcdn.net/thumb/R800x0/?scode=mtistory2&fname=https%3A%2F%2Ft1.daumcdn.net%2Ftistory_admin%2Fstatic%2Fimages%2FopenGraph%2Fopengraph.png",
+      "width": "800px"
+    },
+    "mainEntityOfPage": {
+      "@id": "https://mystock-note.tistory.com/953",
+      "name": null
+    },
+    "publisher": {
+      "@type": "Organization",
+      "logo": {
+        "@type": "ImageObject",
+        "height": "800px",
+        "url": "https://t1.daumcdn.net/tistory_admin/static/images/openGraph/opengraph.png",
+        "width": "800px"
+      },
+      "name": "TISTORY"
+    },
+    "url": "https://mystock-note.tistory.com/953"
+  },
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "BlogPosting",
+        "about": {
+          "@type": "Thing",
+          "alternateName": "WisdomTree Quantum Computing Fund",
+          "description": "양자컴퓨팅 관련 글로벌 기업을 관련성 점수와 순수성 분류로 가중한 지수를 추종하는 비분산형 테마 ETF",
+          "name": "WQTM"
+        },
+        "articleSection": "미국 ETF",
+        "author": {
+          "@id": "https://mystock-note.tistory.com/#org"
+        },
+        "description": "WQTM은 양자컴퓨팅 기업을 동일가중에서 출발해 관련성 점수와 순수성 분류로 1.3배·0.7배씩 조정하는 ETF다. 편입 판정 방식, 15% 상한, 거래대금 기반 비중 축소 규칙을 SEC 제출 방법론 문서로 정리했다.",
+        "headline": "WQTM ETF란? 양자컴퓨팅 기업을 관련성·순수성 점수로 가중한다 — 1.3배·0.7배 배수와 유동성 조정 확인",
+        "inLanguage": "ko",
+        "isPartOf": {
+          "@id": "https://mystock-note.tistory.com/#website"
+        },
+        "keywords": "WQTM, 양자컴퓨팅 ETF, WisdomTree, Classiq, 관련성 점수, 순수성 분류, 테마 ETF, 유동성 조정, 미국 ETF 세금",
+        "publisher": {
+          "@id": "https://mystock-note.tistory.com/#org"
+        }
+      },
+      {
+        "@id": "https://mystock-note.tistory.com/#website",
+        "@type": "WebSite",
+        "inLanguage": "ko",
+        "name": "Stock Memo",
+        "publisher": {
+          "@id": "https://mystock-note.tistory.com/#org"
+        },
+        "url": "https://mystock-note.tistory.com/"
+      },
+      {
+        "@id": "https://mystock-note.tistory.com/#org",
+        "@type": "Organization",
+        "name": "Stock Memo",
+        "url": "https://mystock-note.tistory.com/"
+      }
+    ]
+  }
+]

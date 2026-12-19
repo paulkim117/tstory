@@ -1,0 +1,91 @@
+[
+  {
+    "@context": "http://schema.org",
+    "@type": "BlogPosting",
+    "author": {
+      "@type": "Person",
+      "logo": null,
+      "name": "Blackshoot"
+    },
+    "dateModified": "2026-12-20T00:28:00+09:00",
+    "datePublished": "2026-12-20T00:27:58+09:00",
+    "description": "GNMA·SPMB·SMBS는 모두 미국 정부기관 MBS ETF지만 보증 주체의 범위, 연준 보유분 차감 여부, 회전율 산정 방식이 다르다. 투자설명서와 지수 방법론을 대조해 고르는 순서를 정리했다.세 상품은 모두 블룸버그가 만든 모기지 패스스루 지수를 추종한다. 그런데 지수 이름의 두 단어, 즉 GNMA와 Float Adjusted가 담는 채권의 범위와 비중을 바꾼다. 이 글은 총보수·수익률·순자산처럼 수시로 바뀌는 수치는 다루지 않는다. SEC 제출 서류와 지수 방법론 문서에 적힌 규칙만 대조한다.GNMA·SPMB·SMBS는 무엇이 같고 무엇이 다른가?세 상품은 모두 미국 정부기관이 보증한 고정금리 모기지 패스스루 증권을 담고, 블룸버그 지수를 표본 추출 방식으로 추종한다. 차이는 지수의 경계선에서 생..",
+    "headline": "미국 MBS ETF 비교: GNMA·SPMB·SMBS, 지니메이 단독 보증과 연준 보유분 차감이 가르는 차이",
+    "image": {
+      "@type": "ImageObject",
+      "height": "800px",
+      "url": "https://img1.daumcdn.net/thumb/R800x0/?scode=mtistory2&fname=https%3A%2F%2Ft1.daumcdn.net%2Ftistory_admin%2Fstatic%2Fimages%2FopenGraph%2Fopengraph.png",
+      "width": "800px"
+    },
+    "mainEntityOfPage": {
+      "@id": "https://mystock-note.tistory.com/950",
+      "name": null
+    },
+    "publisher": {
+      "@type": "Organization",
+      "logo": {
+        "@type": "ImageObject",
+        "height": "800px",
+        "url": "https://t1.daumcdn.net/tistory_admin/static/images/openGraph/opengraph.png",
+        "width": "800px"
+      },
+      "name": "TISTORY"
+    },
+    "url": "https://mystock-note.tistory.com/950"
+  },
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "BlogPosting",
+        "about": {
+          "@type": "Thing",
+          "alternateName": "iShares GNMA Bond ETF",
+          "name": "GNMA"
+        },
+        "articleSection": "미국 ETF",
+        "author": {
+          "@id": "https://mystock-note.tistory.com/#org"
+        },
+        "description": "GNMA·SPMB·SMBS는 모두 미국 정부기관 MBS ETF지만 보증 주체의 범위, 연준 보유분 차감 여부, 회전율 산정 방식이 다르다. 투자설명서와 지수 방법론을 대조해 고르는 순서를 정리했다.",
+        "headline": "미국 MBS ETF 비교: GNMA·SPMB·SMBS, 지니메이 단독 보증과 연준 보유분 차감이 가르는 차이",
+        "inLanguage": "ko",
+        "isPartOf": {
+          "@id": "https://mystock-note.tistory.com/#website"
+        },
+        "keywords": "GNMA, SPMB, SMBS, MBS ETF, 모기지담보증권, 지니메이, Float Adjusted, TBA, 회전율, 미국 채권 ETF 세금",
+        "mentions": [
+          {
+            "@type": "Thing",
+            "alternateName": "State Street SPDR Portfolio Mortgage Backed Bond ETF",
+            "name": "SPMB"
+          },
+          {
+            "@type": "Thing",
+            "alternateName": "Schwab Mortgage-Backed Securities ETF",
+            "name": "SMBS"
+          }
+        ],
+        "publisher": {
+          "@id": "https://mystock-note.tistory.com/#org"
+        }
+      },
+      {
+        "@id": "https://mystock-note.tistory.com/#website",
+        "@type": "WebSite",
+        "inLanguage": "ko",
+        "name": "Stock Memo",
+        "publisher": {
+          "@id": "https://mystock-note.tistory.com/#org"
+        },
+        "url": "https://mystock-note.tistory.com/"
+      },
+      {
+        "@id": "https://mystock-note.tistory.com/#org",
+        "@type": "Organization",
+        "name": "Stock Memo",
+        "url": "https://mystock-note.tistory.com/"
+      }
+    ]
+  }
+]

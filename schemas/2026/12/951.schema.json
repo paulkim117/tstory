@@ -1,0 +1,80 @@
+[
+  {
+    "@context": "http://schema.org",
+    "@type": "BlogPosting",
+    "author": {
+      "@type": "Person",
+      "logo": null,
+      "name": "Blackshoot"
+    },
+    "dateModified": "2026-12-20T01:06:00+09:00",
+    "datePublished": "2026-12-20T01:05:23+09:00",
+    "description": "TEXN은 본사가 텍사스인 미국 기업만 담는 ETF다. 러셀 3000에서 본사 소재지로 종목을 고르는 규칙, 10/45 비중 상한, 분기 리밸런싱 일정과 2026년 IPO 규칙 변경을 투자설명서와 지수 규칙서로 대조했다.「텍사스 ETF」라는 이름만 보면 텍사스 경제에 투자하는 상품처럼 읽힌다. 실제 편입 기준은 매출이나 사업장이 아니라 본사 소재지 하나다. 이 글은 총보수·수익률·구성 종목 비중처럼 수시로 바뀌는 수치는 다루지 않는다. SEC 제출 서류와 FTSE Russell 규칙서에 적힌 규칙만 대조한다.TEXN은 무엇을 담는 ETF인가?블랙록(iShares)이 2025-06-23에 설정한 미국 주식 ETF로, Russell Texas Equity Index를 추종한다. 이 지수는 러셀 3000의 부..",
+    "headline": "TEXN ETF란? 러셀 3000에서 텍사스 본사 기업만 남기는 지수 — 편입 문턱·10/45 상한·리밸런싱 일정 확인",
+    "image": {
+      "@type": "ImageObject",
+      "height": "800px",
+      "url": "https://img1.daumcdn.net/thumb/R800x0/?scode=mtistory2&fname=https%3A%2F%2Ft1.daumcdn.net%2Ftistory_admin%2Fstatic%2Fimages%2FopenGraph%2Fopengraph.png",
+      "width": "800px"
+    },
+    "mainEntityOfPage": {
+      "@id": "https://mystock-note.tistory.com/951",
+      "name": null
+    },
+    "publisher": {
+      "@type": "Organization",
+      "logo": {
+        "@type": "ImageObject",
+        "height": "800px",
+        "url": "https://t1.daumcdn.net/tistory_admin/static/images/openGraph/opengraph.png",
+        "width": "800px"
+      },
+      "name": "TISTORY"
+    },
+    "url": "https://mystock-note.tistory.com/951"
+  },
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "BlogPosting",
+        "about": {
+          "@type": "Thing",
+          "alternateName": "iShares Texas Equity ETF",
+          "description": "러셀 3000 구성 종목 중 텍사스 본사 기업을 유동시가총액으로 가중하고 10/45 상한을 적용한 지수를 추종하는 ETF",
+          "name": "TEXN"
+        },
+        "articleSection": "미국 ETF",
+        "author": {
+          "@id": "https://mystock-note.tistory.com/#org"
+        },
+        "description": "TEXN은 본사가 텍사스인 미국 기업만 담는 ETF다. 러셀 3000에서 본사 소재지로 종목을 고르는 규칙, 10/45 비중 상한, 분기 리밸런싱 일정과 2026년 IPO 규칙 변경을 투자설명서와 지수 규칙서로 대조했다.",
+        "headline": "TEXN ETF란? 러셀 3000에서 텍사스 본사 기업만 남기는 지수 — 편입 문턱·10/45 상한·리밸런싱 일정 확인",
+        "inLanguage": "ko",
+        "isPartOf": {
+          "@id": "https://mystock-note.tistory.com/#website"
+        },
+        "keywords": "TEXN, 텍사스 ETF, Russell Texas Equity Index, 러셀 3000, 본사 소재지, 10/45 캡, 리밸런싱, 패스트 엔트리 IPO, 미국 ETF 세금",
+        "publisher": {
+          "@id": "https://mystock-note.tistory.com/#org"
+        }
+      },
+      {
+        "@id": "https://mystock-note.tistory.com/#website",
+        "@type": "WebSite",
+        "inLanguage": "ko",
+        "name": "Stock Memo",
+        "publisher": {
+          "@id": "https://mystock-note.tistory.com/#org"
+        },
+        "url": "https://mystock-note.tistory.com/"
+      },
+      {
+        "@id": "https://mystock-note.tistory.com/#org",
+        "@type": "Organization",
+        "name": "Stock Memo",
+        "url": "https://mystock-note.tistory.com/"
+      }
+    ]
+  }
+]
