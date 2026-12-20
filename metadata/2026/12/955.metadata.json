@@ -1,0 +1,20 @@
+{
+  "backup_date": "2026-12-20",
+  "body_html_length": 10009,
+  "canonical_url": "https://mystock-note.tistory.com/955",
+  "content_hash": "2d77facaa9603a07d861fadea35c85055315682935b5f2690d2d1d07a6139a69",
+  "json_ld_count": 2,
+  "meta_description": "USDU는 원화를 포함한 12개 통화 대비 달러 강세에 투자하는 액티브 ETF다. 블룸버그 달러 지수의 통화 선정 규칙, 현물 지수와 총수익 지수의 차이, UUP·달러인덱스와의 구분을 1차 자료로 정리했다.「달러 ETF」라는 말에는 늘 빠진 정보가 있다. 어느 통화에 대한 달러인가, 그리고 환율 변화만 따라가는가 금리까지 받는가다. USDU는 두 질문에 모두 다른 답을 가진 상품이다. 이 글은 총보수·분배율처럼 수시로 바뀌는 수치는 다루지 않는다. SEC 제출 서류와 블룸버그 지수 자료에 적힌 규칙, 기준일이 있는 값만 쓴다.USDU는 무엇을 담는 ETF인가?위즈덤트리가 운용하는 액티브 ETF로, 블룸버그 달러 총수익 지수(Bloomberg Dollar Total Return Index)보다 높은 총수익..",
+  "modified_time": "2026-12-21T01:07:00+09:00",
+  "notes": [
+    "본문 regex 패턴 선택: <div\\b[^>]*class=[\\\"'][^\\\"']*contents_style[^\\\"']*[\\\"'][^>]*>(.*?)</div>"
+  ],
+  "og_description": "USDU는 원화를 포함한 12개 통화 대비 달러 강세에 투자하는 액티브 ETF다. 블룸버그 달러 지수의 통화 선정 규칙, 현물 지수와 총수익 지수의 차이, UUP·달러인덱스와의 구분을 1차 자료로 정리했다.「달러 ETF」라는 말에는 늘 빠진 정보가 있다. 어느 통화에 대한 달러인가, 그리고 환율 변화만 따라가는가 금리까지 받는가다. USDU는 두 질문에 모두 다른 답을 가진 상품이다. 이 글은 총보수·분배율처럼 수시로 바뀌는 수치는 다루지 않는다. SEC 제출 서류와 블룸버그 지수 자료에 적힌 규칙, 기준일이 있는 값만 쓴다.USDU는 무엇을 담는 ETF인가?위즈덤트리가 운용하는 액티브 ETF로, 블룸버그 달러 총수익 지수(Bloomberg Dollar Total Return Index)보다 높은 총수익..",
+  "og_title": "USDU ETF란? 원화가 3.22% 들어간 달러 지수 — UUP·달러인덱스와 차이, 총수익 지수의 금리 요소",
+  "post_id": "955",
+  "published_time": "2026-12-21T01:06:49+09:00",
+  "source": "tistory_public_html",
+  "status": "published",
+  "title": "USDU ETF란? 원화가 3.22% 들어간 달러 지수 — UUP·달러인덱스와 차이, 총수익 지수의 금리 요소",
+  "url": "https://mystock-note.tistory.com/955"
+}

@@ -1,0 +1,20 @@
+{
+  "backup_date": "2026-12-20",
+  "body_html_length": 10238,
+  "canonical_url": "https://mystock-note.tistory.com/954",
+  "content_hash": "691d5e20506aa40f103a6f355304a8fe5716ee80821824dde49624a8bded2ed7",
+  "json_ld_count": 2,
+  "meta_description": "CAAA와 CMBS는 모두 상업용 모기지증권 ETF지만 하나는 AAA 비중 정책을 둔 액티브, 다른 하나는 ERISA 적격 지수를 따르는 패시브다. 2025년 명칭 변경의 의미와 등급 판정 규칙, 편입 범위를 투자설명서로 대조했다.상업용 모기지증권(CMBS)은 사무실·상가·호텔·물류창고 같은 상업용 부동산 대출을 묶어 만든 채권이다. 두 상품은 같은 자산군을 담지만 「무엇을 AAA로 볼 것인가」와 「무엇을 담아도 되는가」에서 규칙이 다르다. 이 글은 총보수·분배율·수익률처럼 수시로 바뀌는 수치는 다루지 않는다. SEC 제출 서류에 적힌 규칙과 기준일이 있는 값만 쓴다.CAAA와 CMBS는 무엇이 같고 무엇이 다른가?둘 다 투자등급 CMBS를 담는다. 다른 것은 운용 방식이다. CMBS는 블룸버그 지수를 ..",
+  "modified_time": "2026-12-21T00:07:00+09:00",
+  "notes": [
+    "본문 regex 패턴 선택: <div\\b[^>]*class=[\\\"'][^\\\"']*contents_style[^\\\"']*[\\\"'][^>]*>(.*?)</div>"
+  ],
+  "og_description": "CAAA와 CMBS는 모두 상업용 모기지증권 ETF지만 하나는 AAA 비중 정책을 둔 액티브, 다른 하나는 ERISA 적격 지수를 따르는 패시브다. 2025년 명칭 변경의 의미와 등급 판정 규칙, 편입 범위를 투자설명서로 대조했다.상업용 모기지증권(CMBS)은 사무실·상가·호텔·물류창고 같은 상업용 부동산 대출을 묶어 만든 채권이다. 두 상품은 같은 자산군을 담지만 「무엇을 AAA로 볼 것인가」와 「무엇을 담아도 되는가」에서 규칙이 다르다. 이 글은 총보수·분배율·수익률처럼 수시로 바뀌는 수치는 다루지 않는다. SEC 제출 서류에 적힌 규칙과 기준일이 있는 값만 쓴다.CAAA와 CMBS는 무엇이 같고 무엇이 다른가?둘 다 투자등급 CMBS를 담는다. 다른 것은 운용 방식이다. CMBS는 블룸버그 지수를 ..",
+  "og_title": "CMBS ETF 비교: CAAA·CMBS, 'AAA' 판정 규칙과 ERISA 적격 지수가 가르는 차이 — 2025년 명칭 변경의 의미",
+  "post_id": "954",
+  "published_time": "2026-12-21T00:06:14+09:00",
+  "source": "tistory_public_html",
+  "status": "published",
+  "title": "CMBS ETF 비교: CAAA·CMBS, 'AAA' 판정 규칙과 ERISA 적격 지수가 가르는 차이 — 2025년 명칭 변경의 의미",
+  "url": "https://mystock-note.tistory.com/954"
+}

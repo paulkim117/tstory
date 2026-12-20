@@ -1,0 +1,80 @@
+[
+  {
+    "@context": "http://schema.org",
+    "@type": "BlogPosting",
+    "author": {
+      "@type": "Person",
+      "logo": null,
+      "name": "Blackshoot"
+    },
+    "dateModified": "2026-12-21T02:48:00+09:00",
+    "datePublished": "2026-12-21T02:47:31+09:00",
+    "description": "SLX는 2025-12-19에 기초지수를 NYSE Arca 철강 지수에서 계열사 MarketVector의 글로벌 철강 지수로 바꿨다. 철광석 채굴까지 넣는 매출 50% 기준, 8%~4.5% 단계형 비중 상한, 전환 전후 차이를 1차 자료로 정리했다.철강 ETF는 「철강사를 모은 상품」으로 읽히기 쉽다. SLX의 현재 지수는 제철소뿐 아니라 철광석을 캐는 기업까지 같은 기준으로 담는다. 이 글은 총보수·수익률·구성 종목 비중처럼 수시로 바뀌는 수치는 다루지 않는다. SEC 제출 서류와 지수 규칙서(Index Guide)에 적힌 규칙과 기준일이 있는 값만 쓴다.SLX는 무엇을 담는 ETF인가?반에크(VanEck)가 운용하는 철강 산업 ETF로, 현재 MarketVector Global Steel Index를..",
+    "headline": "SLX ETF란? 2025년 12월 지수 전환 후 철광석 광산까지 담는 철강 ETF — 매출 50% 기준과 8%~4.5% 단계형 상한",
+    "image": {
+      "@type": "ImageObject",
+      "height": "800px",
+      "url": "https://img1.daumcdn.net/thumb/R800x0/?scode=mtistory2&fname=https%3A%2F%2Ft1.daumcdn.net%2Ftistory_admin%2Fstatic%2Fimages%2FopenGraph%2Fopengraph.png",
+      "width": "800px"
+    },
+    "mainEntityOfPage": {
+      "@id": "https://mystock-note.tistory.com/956",
+      "name": null
+    },
+    "publisher": {
+      "@type": "Organization",
+      "logo": {
+        "@type": "ImageObject",
+        "height": "800px",
+        "url": "https://t1.daumcdn.net/tistory_admin/static/images/openGraph/opengraph.png",
+        "width": "800px"
+      },
+      "name": "TISTORY"
+    },
+    "url": "https://mystock-note.tistory.com/956"
+  },
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "BlogPosting",
+        "about": {
+          "@type": "Thing",
+          "alternateName": "VanEck Steel ETF",
+          "description": "철강 생산과 철광석 채굴 기업을 매출 기준으로 선정하고 단계형 상한을 적용한 글로벌 지수를 추종하는 ETF",
+          "name": "SLX"
+        },
+        "articleSection": "미국 ETF",
+        "author": {
+          "@id": "https://mystock-note.tistory.com/#org"
+        },
+        "description": "SLX는 2025-12-19에 기초지수를 NYSE Arca 철강 지수에서 계열사 MarketVector의 글로벌 철강 지수로 바꿨다. 철광석 채굴까지 넣는 매출 50% 기준, 8%~4.5% 단계형 비중 상한, 전환 전후 차이를 1차 자료로 정리했다.",
+        "headline": "SLX ETF란? 2025년 12월 지수 전환 후 철광석 광산까지 담는 철강 ETF — 매출 50% 기준과 8%~4.5% 단계형 상한",
+        "inLanguage": "ko",
+        "isPartOf": {
+          "@id": "https://mystock-note.tistory.com/#website"
+        },
+        "keywords": "SLX, 철강 ETF, VanEck, MarketVector Global Steel Index, 철광석, 지수 전환, 단계형 상한, 계열 지수 제공사, 미국 ETF 세금",
+        "publisher": {
+          "@id": "https://mystock-note.tistory.com/#org"
+        }
+      },
+      {
+        "@id": "https://mystock-note.tistory.com/#website",
+        "@type": "WebSite",
+        "inLanguage": "ko",
+        "name": "Stock Memo",
+        "publisher": {
+          "@id": "https://mystock-note.tistory.com/#org"
+        },
+        "url": "https://mystock-note.tistory.com/"
+      },
+      {
+        "@id": "https://mystock-note.tistory.com/#org",
+        "@type": "Organization",
+        "name": "Stock Memo",
+        "url": "https://mystock-note.tistory.com/"
+      }
+    ]
+  }
+]
