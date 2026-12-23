@@ -1,0 +1,20 @@
+{
+  "backup_date": "2026-12-23",
+  "body_html_length": 9805,
+  "canonical_url": "https://mystock-note.tistory.com/959",
+  "content_hash": "b4102aa4c9a56e5b2f76f5f5dd8e59ebac55e00a2aaa68cbf9d59246f5ffb79b",
+  "json_ld_count": 2,
+  "meta_description": "VXF는 S&P 500에 들어가지 않은 미국 상장 기업 전부를 담는 ETF다. S&P Completion 지수가 S&P 500을 빼는 방식, 편입·편출이 동시에 일어나는 구조, 「중소형주」라는 설명과 규칙의 차이를 1차 자료로 정리했다.VXF는 흔히 「미국 중소형주 ETF」로 소개된다. 투자설명서도 그렇게 적는다. 그런데 기초지수의 정의는 크기가 아니라 뺄셈이다. 미국 전체 시장에서 S&P 500 구성 기업을 뺀 나머지다. 이 글은 총보수·수익률·구성 종목 비중처럼 수시로 바뀌는 수치는 다루지 않는다. SEC 제출 서류와 S&P 다우존스 지수 방법론에 적힌 규칙과 기준일이 있는 값만 쓴다.VXF는 무엇을 담는 ETF인가?뱅가드(Vanguard)가 운용하는 미국 주식 ETF로, S&P Completion ..",
+  "modified_time": "2026-12-22T01:49:00+09:00",
+  "notes": [
+    "본문 regex 패턴 선택: <div\\b[^>]*class=[\\\"'][^\\\"']*contents_style[^\\\"']*[\\\"'][^>]*>(.*?)</div>"
+  ],
+  "og_description": "VXF는 S&P 500에 들어가지 않은 미국 상장 기업 전부를 담는 ETF다. S&P Completion 지수가 S&P 500을 빼는 방식, 편입·편출이 동시에 일어나는 구조, 「중소형주」라는 설명과 규칙의 차이를 1차 자료로 정리했다.VXF는 흔히 「미국 중소형주 ETF」로 소개된다. 투자설명서도 그렇게 적는다. 그런데 기초지수의 정의는 크기가 아니라 뺄셈이다. 미국 전체 시장에서 S&P 500 구성 기업을 뺀 나머지다. 이 글은 총보수·수익률·구성 종목 비중처럼 수시로 바뀌는 수치는 다루지 않는다. SEC 제출 서류와 S&P 다우존스 지수 방법론에 적힌 규칙과 기준일이 있는 값만 쓴다.VXF는 무엇을 담는 ETF인가?뱅가드(Vanguard)가 운용하는 미국 주식 ETF로, S&P Completion ..",
+  "og_title": "VXF ETF란? S&P 500을 뺀 미국 주식 전부 — Completion 지수의 뺄셈 규칙과 「중소형주」 설명의 차이",
+  "post_id": "959",
+  "published_time": "2026-12-22T01:48:46+09:00",
+  "source": "tistory_public_html",
+  "status": "published",
+  "title": "VXF ETF란? S&P 500을 뺀 미국 주식 전부 — Completion 지수의 뺄셈 규칙과 「중소형주」 설명의 차이",
+  "url": "https://mystock-note.tistory.com/959"
+}

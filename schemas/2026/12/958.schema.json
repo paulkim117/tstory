@@ -1,0 +1,80 @@
+[
+  {
+    "@context": "http://schema.org",
+    "@type": "BlogPosting",
+    "author": {
+      "@type": "Person",
+      "logo": null,
+      "name": "Blackshoot"
+    },
+    "dateModified": "2026-12-22T00:49:00+09:00",
+    "datePublished": "2026-12-22T00:48:09+09:00",
+    "description": "AGZ는 미국 국채도 MBS도 아닌 정부기관·정부후원기관 채권을 담는 ETF다. 정부 보증·정부 소유·정부 후원 세 유형의 차이, 50% 소유 기준, 콜 조항 채권 편입, AGG와의 관계를 투자설명서와 지수 방법론으로 정리했다.미국 채권시장에는 국채와 회사채 사이에 「에이전시채」라는 층이 있다. 정부와 가깝지만 정부 자체는 아닌 발행자들의 채권이다. 이 층은 흔히 한 덩어리로 불리지만, 지수 제공사는 이를 보증·소유·후원 여부에 따라 세 갈래로 나눈다. 이 글은 총보수·분배율·수익률처럼 수시로 바뀌는 수치는 다루지 않는다. SEC 제출 서류와 블룸버그 지수 방법론에 적힌 규칙과 기준일이 있는 값만 쓴다.AGZ는 무엇을 담는 ETF인가?블랙록(iShares)이 2008-11-05에 설정한 채권 ETF로, ..",
+    "headline": "AGZ ETF란? 국채도 MBS도 아닌 에이전시채 — 정부 보증·소유·후원 세 갈래와 50% 기준, 콜 채권 편입",
+    "image": {
+      "@type": "ImageObject",
+      "height": "800px",
+      "url": "https://img1.daumcdn.net/thumb/R800x0/?scode=mtistory2&fname=https%3A%2F%2Ft1.daumcdn.net%2Ftistory_admin%2Fstatic%2Fimages%2FopenGraph%2Fopengraph.png",
+      "width": "800px"
+    },
+    "mainEntityOfPage": {
+      "@id": "https://mystock-note.tistory.com/958",
+      "name": null
+    },
+    "publisher": {
+      "@type": "Organization",
+      "logo": {
+        "@type": "ImageObject",
+        "height": "800px",
+        "url": "https://t1.daumcdn.net/tistory_admin/static/images/openGraph/opengraph.png",
+        "width": "800px"
+      },
+      "name": "TISTORY"
+    },
+    "url": "https://mystock-note.tistory.com/958"
+  },
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "BlogPosting",
+        "about": {
+          "@type": "Thing",
+          "alternateName": "iShares Agency Bond ETF",
+          "description": "미국 정부기관·준연방기관·정부후원기관 채권과 정부 보증 채권을 담는 지수를 추종하는 채권 ETF",
+          "name": "AGZ"
+        },
+        "articleSection": "미국 ETF",
+        "author": {
+          "@id": "https://mystock-note.tistory.com/#org"
+        },
+        "description": "AGZ는 미국 국채도 MBS도 아닌 정부기관·정부후원기관 채권을 담는 ETF다. 정부 보증·정부 소유·정부 후원 세 유형의 차이, 50% 소유 기준, 콜 조항 채권 편입, AGG와의 관계를 투자설명서와 지수 방법론으로 정리했다.",
+        "headline": "AGZ ETF란? 국채도 MBS도 아닌 에이전시채 — 정부 보증·소유·후원 세 갈래와 50% 기준, 콜 채권 편입",
+        "inLanguage": "ko",
+        "isPartOf": {
+          "@id": "https://mystock-note.tistory.com/#website"
+        },
+        "keywords": "AGZ, 에이전시채, 미국 정부기관채, 패니메이, 프레디맥, 연방주택대출은행, 콜 채권, Bloomberg U.S. Agency Bond Index, 미국 채권 ETF 세금",
+        "publisher": {
+          "@id": "https://mystock-note.tistory.com/#org"
+        }
+      },
+      {
+        "@id": "https://mystock-note.tistory.com/#website",
+        "@type": "WebSite",
+        "inLanguage": "ko",
+        "name": "Stock Memo",
+        "publisher": {
+          "@id": "https://mystock-note.tistory.com/#org"
+        },
+        "url": "https://mystock-note.tistory.com/"
+      },
+      {
+        "@id": "https://mystock-note.tistory.com/#org",
+        "@type": "Organization",
+        "name": "Stock Memo",
+        "url": "https://mystock-note.tistory.com/"
+      }
+    ]
+  }
+]

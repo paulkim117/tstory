@@ -1,0 +1,80 @@
+[
+  {
+    "@context": "http://schema.org",
+    "@type": "BlogPosting",
+    "author": {
+      "@type": "Person",
+      "logo": null,
+      "name": "Blackshoot"
+    },
+    "dateModified": "2026-12-24T01:28:00+09:00",
+    "datePublished": "2026-12-24T01:27:08+09:00",
+    "description": "LNGX는 미국 천연가스·액화석유가스(NGL)의 탐사·생산·운송 기업을 담는 ETF다. 매장량 50%·매출 50% 판정, 원유 환산 6,000세제곱피트 기준, MLP 제외, 8%·4% 이원 상한과 운용사 자체 지수 구조를 정리했다.에너지 ETF는 대부분 원유와 천연가스를 한 덩어리로 담는다. LNGX는 천연가스 쪽만 골라내려고 매장량과 매출이라는 두 가지 잣대를 쓴다. 그런데 잣대 하나에는 원유와 가스를 같은 단위로 바꾸는 환산 규칙이 들어 있다. 이 글은 총보수·보유 종목 비중처럼 수시로 바뀌는 수치는 다루지 않는다. SEC 제출 서류에 적힌 규칙과 기준일이 있는 값만 쓴다.LNGX는 무엇을 담는 ETF인가?글로벌X가 2025-10-28에 운용을 시작한 미국 에너지 주식 ETF로, Global X U...",
+    "headline": "LNGX ETF란? 천연가스 기업을 매장량으로 고른다 — 6,000세제곱피트 환산, MLP 제외, 8%·4% 상한과 자체 지수",
+    "image": {
+      "@type": "ImageObject",
+      "height": "800px",
+      "url": "https://img1.daumcdn.net/thumb/R800x0/?scode=mtistory2&fname=https%3A%2F%2Ft1.daumcdn.net%2Ftistory_admin%2Fstatic%2Fimages%2FopenGraph%2Fopengraph.png",
+      "width": "800px"
+    },
+    "mainEntityOfPage": {
+      "@id": "https://mystock-note.tistory.com/967",
+      "name": null
+    },
+    "publisher": {
+      "@type": "Organization",
+      "logo": {
+        "@type": "ImageObject",
+        "height": "800px",
+        "url": "https://t1.daumcdn.net/tistory_admin/static/images/openGraph/opengraph.png",
+        "width": "800px"
+      },
+      "name": "TISTORY"
+    },
+    "url": "https://mystock-note.tistory.com/967"
+  },
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "BlogPosting",
+        "about": {
+          "@type": "Thing",
+          "alternateName": "Global X U.S. Natural Gas ETF",
+          "description": "미국 천연가스·NGL 업스트림과 미드스트림 기업을 매장량·매출 기준으로 선정한 자체 지수를 추종하는 ETF",
+          "name": "LNGX"
+        },
+        "articleSection": "미국 ETF",
+        "author": {
+          "@id": "https://mystock-note.tistory.com/#org"
+        },
+        "description": "LNGX는 미국 천연가스·액화석유가스(NGL)의 탐사·생산·운송 기업을 담는 ETF다. 매장량 50%·매출 50% 판정, 원유 환산 6,000세제곱피트 기준, MLP 제외, 8%·4% 이원 상한과 운용사 자체 지수 구조를 정리했다.",
+        "headline": "LNGX ETF란? 천연가스 기업을 매장량으로 고른다 — 6,000세제곱피트 환산, MLP 제외, 8%·4% 상한과 자체 지수",
+        "inLanguage": "ko",
+        "isPartOf": {
+          "@id": "https://mystock-note.tistory.com/#website"
+        },
+        "keywords": "LNGX, 천연가스 ETF, 글로벌X, NGL, 업스트림, 미드스트림, BOE, MLP, 자체 지수, 미국 ETF 세금",
+        "publisher": {
+          "@id": "https://mystock-note.tistory.com/#org"
+        }
+      },
+      {
+        "@id": "https://mystock-note.tistory.com/#website",
+        "@type": "WebSite",
+        "inLanguage": "ko",
+        "name": "Stock Memo",
+        "publisher": {
+          "@id": "https://mystock-note.tistory.com/#org"
+        },
+        "url": "https://mystock-note.tistory.com/"
+      },
+      {
+        "@id": "https://mystock-note.tistory.com/#org",
+        "@type": "Organization",
+        "name": "Stock Memo",
+        "url": "https://mystock-note.tistory.com/"
+      }
+    ]
+  }
+]

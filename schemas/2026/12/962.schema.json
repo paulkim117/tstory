@@ -1,0 +1,80 @@
+[
+  {
+    "@context": "http://schema.org",
+    "@type": "BlogPosting",
+    "author": {
+      "@type": "Person",
+      "logo": null,
+      "name": "Blackshoot"
+    },
+    "dateModified": "2026-12-23T00:04:11+09:00",
+    "datePublished": "2026-12-23T00:04:00+09:00",
+    "description": "GGOV는 미국을 포함한 전 세계 국채를 달러로 환헤지해 담는 액티브 ETF다. 「국채」로 인정하는 범위, 해외 비중 40% 규칙, 나머지 20%에 허용된 자산, 선도환·NDF 헤지 구조와 2026년 분배 주기 변경을 정리했다.해외 국채 ETF는 대개 두 갈래로 나뉜다. 환을 열어 둔 상품과 달러로 헤지한 상품이다. 둘 다 지수를 따르는 경우가 많다. GGOV는 여기에 두 가지가 더 붙는다. 미국 국채를 함께 담고, 지수를 따르지 않는 액티브 운용이다. 이 글은 총보수·분배율·수익률처럼 수시로 바뀌는 수치는 다루지 않는다. SEC 제출 서류와 블룸버그 지수 방법론에 적힌 규칙과 기준일이 있는 값만 쓴다.GGOV는 무엇을 담는 ETF인가?블랙록이 2025-06-25에 운용을 시작한 액티브 채권 ETF다. ..",
+    "headline": "GGOV ETF란? 미국 국채까지 담는 달러 헤지 글로벌 국채 액티브 — 해외 40% 규칙과 20% 허용 자산, NDF 헤지",
+    "image": {
+      "@type": "ImageObject",
+      "height": "800px",
+      "url": "https://img1.daumcdn.net/thumb/R800x0/?scode=mtistory2&fname=https%3A%2F%2Ft1.daumcdn.net%2Ftistory_admin%2Fstatic%2Fimages%2FopenGraph%2Fopengraph.png",
+      "width": "800px"
+    },
+    "mainEntityOfPage": {
+      "@id": "https://mystock-note.tistory.com/962",
+      "name": null
+    },
+    "publisher": {
+      "@type": "Organization",
+      "logo": {
+        "@type": "ImageObject",
+        "height": "800px",
+        "url": "https://t1.daumcdn.net/tistory_admin/static/images/openGraph/opengraph.png",
+        "width": "800px"
+      },
+      "name": "TISTORY"
+    },
+    "url": "https://mystock-note.tistory.com/962"
+  },
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "BlogPosting",
+        "about": {
+          "@type": "Thing",
+          "alternateName": "iShares Global Government Bond USD Hedged Active ETF",
+          "description": "미국을 포함한 전 세계 국채를 달러로 헤지해 담는 액티브 채권 ETF",
+          "name": "GGOV"
+        },
+        "articleSection": "미국 ETF",
+        "author": {
+          "@id": "https://mystock-note.tistory.com/#org"
+        },
+        "description": "GGOV는 미국을 포함한 전 세계 국채를 달러로 환헤지해 담는 액티브 ETF다. 「국채」로 인정하는 범위, 해외 비중 40% 규칙, 나머지 20%에 허용된 자산, 선도환·NDF 헤지 구조와 2026년 분배 주기 변경을 정리했다.",
+        "headline": "GGOV ETF란? 미국 국채까지 담는 달러 헤지 글로벌 국채 액티브 — 해외 40% 규칙과 20% 허용 자산, NDF 헤지",
+        "inLanguage": "ko",
+        "isPartOf": {
+          "@id": "https://mystock-note.tistory.com/#website"
+        },
+        "keywords": "GGOV, 글로벌 국채 ETF, 환헤지 채권, 달러 헤지, NDF, 액티브 채권 ETF, 블랙록, Bloomberg Global Treasury, 미국 채권 ETF 세금",
+        "publisher": {
+          "@id": "https://mystock-note.tistory.com/#org"
+        }
+      },
+      {
+        "@id": "https://mystock-note.tistory.com/#website",
+        "@type": "WebSite",
+        "inLanguage": "ko",
+        "name": "Stock Memo",
+        "publisher": {
+          "@id": "https://mystock-note.tistory.com/#org"
+        },
+        "url": "https://mystock-note.tistory.com/"
+      },
+      {
+        "@id": "https://mystock-note.tistory.com/#org",
+        "@type": "Organization",
+        "name": "Stock Memo",
+        "url": "https://mystock-note.tistory.com/"
+      }
+    ]
+  }
+]

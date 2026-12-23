@@ -1,0 +1,20 @@
+{
+  "backup_date": "2026-12-23",
+  "body_html_length": 10064,
+  "canonical_url": "https://mystock-note.tistory.com/966",
+  "content_hash": "0c52bf45103dd741b10a1809724854d1fea9587f6fbc6b7031bee084dcacac7f",
+  "json_ld_count": 2,
+  "meta_description": "PRIV와 PRAB는 공모 채권에 Apollo가 조달한 사모 크레딧을 섞는 액티브 ETF다. 사모 비중 10~35%, Apollo의 매수 호가·재매입 약정, 시장가격 없는 자산의 평가 방식, 두 상품의 편입 범위 차이를 투자설명서로 정리했다.ETF는 매일 사고팔 수 있어야 하고, 사모 크레딧은 원래 사고팔기 어려운 자산이다. 두 상품은 이 충돌을 대형 사모 운용사와의 계약으로 풀려고 한다. 이 글은 총보수·분배율·수익률처럼 수시로 바뀌는 수치는 다루지 않는다. SEC 제출 서류에 적힌 규칙과 기준일이 있는 값만 쓴다.PRIV와 PRAB는 무엇이 같고 무엇이 다른가?두 상품 모두 스테이트스트리트 계열 SSGA FM이 운용하는 액티브 채권 ETF이며, 투자 목적은 위험 조정 수익 극대화와 현재 소득이다. 둘..",
+  "modified_time": "2026-12-24T00:27:00+09:00",
+  "notes": [
+    "본문 regex 패턴 선택: <div\\b[^>]*class=[\\\"'][^\\\"']*contents_style[^\\\"']*[\\\"'][^>]*>(.*?)</div>"
+  ],
+  "og_description": "PRIV와 PRAB는 공모 채권에 Apollo가 조달한 사모 크레딧을 섞는 액티브 ETF다. 사모 비중 10~35%, Apollo의 매수 호가·재매입 약정, 시장가격 없는 자산의 평가 방식, 두 상품의 편입 범위 차이를 투자설명서로 정리했다.ETF는 매일 사고팔 수 있어야 하고, 사모 크레딧은 원래 사고팔기 어려운 자산이다. 두 상품은 이 충돌을 대형 사모 운용사와의 계약으로 풀려고 한다. 이 글은 총보수·분배율·수익률처럼 수시로 바뀌는 수치는 다루지 않는다. SEC 제출 서류에 적힌 규칙과 기준일이 있는 값만 쓴다.PRIV와 PRAB는 무엇이 같고 무엇이 다른가?두 상품 모두 스테이트스트리트 계열 SSGA FM이 운용하는 액티브 채권 ETF이며, 투자 목적은 위험 조정 수익 극대화와 현재 소득이다. 둘..",
+  "og_title": "사모 크레딧 ETF 비교: PRIV·PRAB, Apollo 매수 호가 약정과 평가 방식이 정하는 것 — 공모·사모를 섞는 구조",
+  "post_id": "966",
+  "published_time": "2026-12-24T00:26:50+09:00",
+  "source": "tistory_public_html",
+  "status": "published",
+  "title": "사모 크레딧 ETF 비교: PRIV·PRAB, Apollo 매수 호가 약정과 평가 방식이 정하는 것 — 공모·사모를 섞는 구조",
+  "url": "https://mystock-note.tistory.com/966"
+}

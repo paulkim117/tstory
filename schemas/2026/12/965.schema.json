@@ -1,0 +1,80 @@
+[
+  {
+    "@context": "http://schema.org",
+    "@type": "BlogPosting",
+    "author": {
+      "@type": "Person",
+      "logo": null,
+      "name": "Blackshoot"
+    },
+    "dateModified": "2026-12-23T03:05:01+09:00",
+    "datePublished": "2026-12-23T03:04:56+09:00",
+    "description": "MADE는 미국 제조업 기업을 FactSet 산업 분류로 골라 담는 ETF다. 산업기계·자동차·전자부품 세 갈래의 편입 범위, 미국 매출 50%·25% 기준, 종목 4%와 하위 업종 15% 상한, 최적화 가중을 투자설명서로 정리했다.「미국 제조업 ETF」는 산업재 섹터 ETF와 비슷해 보인다. MADE의 지수는 섹터가 아니라 더 잘게 나뉜 산업 분류 코드로 대상을 정하고, 미국 안에서 매출을 얼마나 올리는지를 따로 본다. 이 글은 총보수·보유 종목 비중처럼 수시로 바뀌는 수치는 다루지 않는다. SEC 제출 서류에 적힌 규칙과 기준일이 있는 값만 쓴다.MADE는 무엇을 담는 ETF인가?블랙록(iShares)이 2024-07-17에 설정한 미국 주식 ETF로, S&P 다우존스 지수가 만든 S&P U.S. M..",
+    "headline": "MADE ETF란? 미국 제조업을 산업 분류 코드로 고른다 — 미국 매출 50%·25% 기준, 하위 업종 15% 상한, AIRR·XLI와 차이",
+    "image": {
+      "@type": "ImageObject",
+      "height": "800px",
+      "url": "https://img1.daumcdn.net/thumb/R800x0/?scode=mtistory2&fname=https%3A%2F%2Ft1.daumcdn.net%2Ftistory_admin%2Fstatic%2Fimages%2FopenGraph%2Fopengraph.png",
+      "width": "800px"
+    },
+    "mainEntityOfPage": {
+      "@id": "https://mystock-note.tistory.com/965",
+      "name": null
+    },
+    "publisher": {
+      "@type": "Organization",
+      "logo": {
+        "@type": "ImageObject",
+        "height": "800px",
+        "url": "https://t1.daumcdn.net/tistory_admin/static/images/openGraph/opengraph.png",
+        "width": "800px"
+      },
+      "name": "TISTORY"
+    },
+    "url": "https://mystock-note.tistory.com/965"
+  },
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "BlogPosting",
+        "about": {
+          "@type": "Thing",
+          "alternateName": "iShares U.S. Manufacturing ETF",
+          "description": "FactSet RBICS 제조 관련 코드와 미국 매출 기준으로 선정한 미국 제조업 기업 지수를 추종하는 ETF",
+          "name": "MADE"
+        },
+        "articleSection": "미국 ETF",
+        "author": {
+          "@id": "https://mystock-note.tistory.com/#org"
+        },
+        "description": "MADE는 미국 제조업 기업을 FactSet 산업 분류로 골라 담는 ETF다. 산업기계·자동차·전자부품 세 갈래의 편입 범위, 미국 매출 50%·25% 기준, 종목 4%와 하위 업종 15% 상한, 최적화 가중을 투자설명서로 정리했다.",
+        "headline": "MADE ETF란? 미국 제조업을 산업 분류 코드로 고른다 — 미국 매출 50%·25% 기준, 하위 업종 15% 상한, AIRR·XLI와 차이",
+        "inLanguage": "ko",
+        "isPartOf": {
+          "@id": "https://mystock-note.tistory.com/#website"
+        },
+        "keywords": "MADE, 미국 제조업 ETF, iShares, S&P U.S. Manufacturing Select, FactSet RBICS, 리쇼어링, 산업재 ETF, AIRR, XLI, 미국 ETF 세금",
+        "publisher": {
+          "@id": "https://mystock-note.tistory.com/#org"
+        }
+      },
+      {
+        "@id": "https://mystock-note.tistory.com/#website",
+        "@type": "WebSite",
+        "inLanguage": "ko",
+        "name": "Stock Memo",
+        "publisher": {
+          "@id": "https://mystock-note.tistory.com/#org"
+        },
+        "url": "https://mystock-note.tistory.com/"
+      },
+      {
+        "@id": "https://mystock-note.tistory.com/#org",
+        "@type": "Organization",
+        "name": "Stock Memo",
+        "url": "https://mystock-note.tistory.com/"
+      }
+    ]
+  }
+]

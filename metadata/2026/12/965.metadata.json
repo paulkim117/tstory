@@ -1,0 +1,20 @@
+{
+  "backup_date": "2026-12-23",
+  "body_html_length": 9032,
+  "canonical_url": "https://mystock-note.tistory.com/965",
+  "content_hash": "59a241d08405ab41f67c2687fceff24788ccca7d2d4e7abe9e36d5a9da7d2b5d",
+  "json_ld_count": 2,
+  "meta_description": "MADE는 미국 제조업 기업을 FactSet 산업 분류로 골라 담는 ETF다. 산업기계·자동차·전자부품 세 갈래의 편입 범위, 미국 매출 50%·25% 기준, 종목 4%와 하위 업종 15% 상한, 최적화 가중을 투자설명서로 정리했다.「미국 제조업 ETF」는 산업재 섹터 ETF와 비슷해 보인다. MADE의 지수는 섹터가 아니라 더 잘게 나뉜 산업 분류 코드로 대상을 정하고, 미국 안에서 매출을 얼마나 올리는지를 따로 본다. 이 글은 총보수·보유 종목 비중처럼 수시로 바뀌는 수치는 다루지 않는다. SEC 제출 서류에 적힌 규칙과 기준일이 있는 값만 쓴다.MADE는 무엇을 담는 ETF인가?블랙록(iShares)이 2024-07-17에 설정한 미국 주식 ETF로, S&P 다우존스 지수가 만든 S&P U.S. M..",
+  "modified_time": "2026-12-23T03:05:01+09:00",
+  "notes": [
+    "본문 regex 패턴 선택: <div\\b[^>]*class=[\\\"'][^\\\"']*contents_style[^\\\"']*[\\\"'][^>]*>(.*?)</div>"
+  ],
+  "og_description": "MADE는 미국 제조업 기업을 FactSet 산업 분류로 골라 담는 ETF다. 산업기계·자동차·전자부품 세 갈래의 편입 범위, 미국 매출 50%·25% 기준, 종목 4%와 하위 업종 15% 상한, 최적화 가중을 투자설명서로 정리했다.「미국 제조업 ETF」는 산업재 섹터 ETF와 비슷해 보인다. MADE의 지수는 섹터가 아니라 더 잘게 나뉜 산업 분류 코드로 대상을 정하고, 미국 안에서 매출을 얼마나 올리는지를 따로 본다. 이 글은 총보수·보유 종목 비중처럼 수시로 바뀌는 수치는 다루지 않는다. SEC 제출 서류에 적힌 규칙과 기준일이 있는 값만 쓴다.MADE는 무엇을 담는 ETF인가?블랙록(iShares)이 2024-07-17에 설정한 미국 주식 ETF로, S&P 다우존스 지수가 만든 S&P U.S. M..",
+  "og_title": "MADE ETF란? 미국 제조업을 산업 분류 코드로 고른다 — 미국 매출 50%·25% 기준, 하위 업종 15% 상한, AIRR·XLI와 차이",
+  "post_id": "965",
+  "published_time": "2026-12-23T03:04:56+09:00",
+  "source": "tistory_public_html",
+  "status": "published",
+  "title": "MADE ETF란? 미국 제조업을 산업 분류 코드로 고른다 — 미국 매출 50%·25% 기준, 하위 업종 15% 상한, AIRR·XLI와 차이",
+  "url": "https://mystock-note.tistory.com/965"
+}

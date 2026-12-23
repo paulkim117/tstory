@@ -1,0 +1,80 @@
+[
+  {
+    "@context": "http://schema.org",
+    "@type": "BlogPosting",
+    "author": {
+      "@type": "Person",
+      "logo": null,
+      "name": "Blackshoot"
+    },
+    "dateModified": "2026-12-24T02:29:00+09:00",
+    "datePublished": "2026-12-24T02:27:29+09:00",
+    "description": "ZAP은 발전·송배전·전력망 기술 기업을 담는 미국 전력화 ETF다. 화석연료·원자력 발전 유틸리티까지 넣는 세 갈래 분류, 매출 75%·50%·25% 판정 기준, 미국 매출 50% 요건과 4% 상한을 투자설명서로 정리했다.「전력화」라는 단어는 재생에너지나 전기차를 떠올리게 한다. ZAP의 지수 정의는 더 넓다. 투자설명서는 전력화를 「전력 생산과 공급의 증가·확대」로 정의하고, 석탄·가스·원자력 발전 유틸리티도 같은 테마 안에 넣는다. 이 글은 총보수·보유 종목 비중처럼 수시로 바뀌는 수치는 다루지 않는다. SEC 제출 서류에 적힌 규칙과 기준일이 있는 값만 쓴다.ZAP은 무엇을 담는 ETF인가?글로벌X가 2024-12-17에 운용을 시작한 테마 ETF로, Global X U.S. Electrifica..",
+    "headline": "ZAP ETF란? 전력화 ETF에 화석연료·원자력 유틸리티가 들어가는 이유 — 세 갈래 분류와 매출 75%·50%·25% 기준",
+    "image": {
+      "@type": "ImageObject",
+      "height": "800px",
+      "url": "https://img1.daumcdn.net/thumb/R800x0/?scode=mtistory2&fname=https%3A%2F%2Ft1.daumcdn.net%2Ftistory_admin%2Fstatic%2Fimages%2FopenGraph%2Fopengraph.png",
+      "width": "800px"
+    },
+    "mainEntityOfPage": {
+      "@id": "https://mystock-note.tistory.com/968",
+      "name": null
+    },
+    "publisher": {
+      "@type": "Organization",
+      "logo": {
+        "@type": "ImageObject",
+        "height": "800px",
+        "url": "https://t1.daumcdn.net/tistory_admin/static/images/openGraph/opengraph.png",
+        "width": "800px"
+      },
+      "name": "TISTORY"
+    },
+    "url": "https://mystock-note.tistory.com/968"
+  },
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "BlogPosting",
+        "about": {
+          "@type": "Thing",
+          "alternateName": "Global X U.S. Electrification ETF",
+          "description": "전통 전력·대체 전력·전력망 인프라 기업을 매출 기준으로 선정한 자체 지수를 추종하는 미국 전력화 테마 ETF",
+          "name": "ZAP"
+        },
+        "articleSection": "미국 ETF",
+        "author": {
+          "@id": "https://mystock-note.tistory.com/#org"
+        },
+        "description": "ZAP은 발전·송배전·전력망 기술 기업을 담는 미국 전력화 ETF다. 화석연료·원자력 발전 유틸리티까지 넣는 세 갈래 분류, 매출 75%·50%·25% 판정 기준, 미국 매출 50% 요건과 4% 상한을 투자설명서로 정리했다.",
+        "headline": "ZAP ETF란? 전력화 ETF에 화석연료·원자력 유틸리티가 들어가는 이유 — 세 갈래 분류와 매출 75%·50%·25% 기준",
+        "inLanguage": "ko",
+        "isPartOf": {
+          "@id": "https://mystock-note.tistory.com/#website"
+        },
+        "keywords": "ZAP, 전력화 ETF, 글로벌X, 전력망, 스마트그리드, 유틸리티, 에너지 저장, 원자력, 자체 지수, 미국 ETF 세금",
+        "publisher": {
+          "@id": "https://mystock-note.tistory.com/#org"
+        }
+      },
+      {
+        "@id": "https://mystock-note.tistory.com/#website",
+        "@type": "WebSite",
+        "inLanguage": "ko",
+        "name": "Stock Memo",
+        "publisher": {
+          "@id": "https://mystock-note.tistory.com/#org"
+        },
+        "url": "https://mystock-note.tistory.com/"
+      },
+      {
+        "@id": "https://mystock-note.tistory.com/#org",
+        "@type": "Organization",
+        "name": "Stock Memo",
+        "url": "https://mystock-note.tistory.com/"
+      }
+    ]
+  }
+]

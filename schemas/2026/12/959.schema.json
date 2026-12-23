@@ -1,0 +1,80 @@
+[
+  {
+    "@context": "http://schema.org",
+    "@type": "BlogPosting",
+    "author": {
+      "@type": "Person",
+      "logo": null,
+      "name": "Blackshoot"
+    },
+    "dateModified": "2026-12-22T01:49:00+09:00",
+    "datePublished": "2026-12-22T01:48:46+09:00",
+    "description": "VXF는 S&P 500에 들어가지 않은 미국 상장 기업 전부를 담는 ETF다. S&P Completion 지수가 S&P 500을 빼는 방식, 편입·편출이 동시에 일어나는 구조, 「중소형주」라는 설명과 규칙의 차이를 1차 자료로 정리했다.VXF는 흔히 「미국 중소형주 ETF」로 소개된다. 투자설명서도 그렇게 적는다. 그런데 기초지수의 정의는 크기가 아니라 뺄셈이다. 미국 전체 시장에서 S&P 500 구성 기업을 뺀 나머지다. 이 글은 총보수·수익률·구성 종목 비중처럼 수시로 바뀌는 수치는 다루지 않는다. SEC 제출 서류와 S&P 다우존스 지수 방법론에 적힌 규칙과 기준일이 있는 값만 쓴다.VXF는 무엇을 담는 ETF인가?뱅가드(Vanguard)가 운용하는 미국 주식 ETF로, S&P Completion ..",
+    "headline": "VXF ETF란? S&P 500을 뺀 미국 주식 전부 — Completion 지수의 뺄셈 규칙과 「중소형주」 설명의 차이",
+    "image": {
+      "@type": "ImageObject",
+      "height": "800px",
+      "url": "https://img1.daumcdn.net/thumb/R800x0/?scode=mtistory2&fname=https%3A%2F%2Ft1.daumcdn.net%2Ftistory_admin%2Fstatic%2Fimages%2FopenGraph%2Fopengraph.png",
+      "width": "800px"
+    },
+    "mainEntityOfPage": {
+      "@id": "https://mystock-note.tistory.com/959",
+      "name": null
+    },
+    "publisher": {
+      "@type": "Organization",
+      "logo": {
+        "@type": "ImageObject",
+        "height": "800px",
+        "url": "https://t1.daumcdn.net/tistory_admin/static/images/openGraph/opengraph.png",
+        "width": "800px"
+      },
+      "name": "TISTORY"
+    },
+    "url": "https://mystock-note.tistory.com/959"
+  },
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "BlogPosting",
+        "about": {
+          "@type": "Thing",
+          "alternateName": "Vanguard Extended Market ETF",
+          "description": "S&P Total Market Index에서 S&P 500 구성 기업을 뺀 S&P Completion Index를 추종하는 미국 주식 ETF",
+          "name": "VXF"
+        },
+        "articleSection": "미국 ETF",
+        "author": {
+          "@id": "https://mystock-note.tistory.com/#org"
+        },
+        "description": "VXF는 S&P 500에 들어가지 않은 미국 상장 기업 전부를 담는 ETF다. S&P Completion 지수가 S&P 500을 빼는 방식, 편입·편출이 동시에 일어나는 구조, 「중소형주」라는 설명과 규칙의 차이를 1차 자료로 정리했다.",
+        "headline": "VXF ETF란? S&P 500을 뺀 미국 주식 전부 — Completion 지수의 뺄셈 규칙과 「중소형주」 설명의 차이",
+        "inLanguage": "ko",
+        "isPartOf": {
+          "@id": "https://mystock-note.tistory.com/#website"
+        },
+        "keywords": "VXF, 뱅가드, S&P Completion Index, S&P Total Market Index, 미국 중소형주 ETF, VOO, VTI, S&P 500 편입, 미국 ETF 세금",
+        "publisher": {
+          "@id": "https://mystock-note.tistory.com/#org"
+        }
+      },
+      {
+        "@id": "https://mystock-note.tistory.com/#website",
+        "@type": "WebSite",
+        "inLanguage": "ko",
+        "name": "Stock Memo",
+        "publisher": {
+          "@id": "https://mystock-note.tistory.com/#org"
+        },
+        "url": "https://mystock-note.tistory.com/"
+      },
+      {
+        "@id": "https://mystock-note.tistory.com/#org",
+        "@type": "Organization",
+        "name": "Stock Memo",
+        "url": "https://mystock-note.tistory.com/"
+      }
+    ]
+  }
+]
