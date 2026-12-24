@@ -1,0 +1,80 @@
+[
+  {
+    "@context": "http://schema.org",
+    "@type": "BlogPosting",
+    "author": {
+      "@type": "Person",
+      "logo": null,
+      "name": "Blackshoot"
+    },
+    "dateModified": "2026-12-25T00:29:00+09:00",
+    "datePublished": "2026-12-25T00:28:00+09:00",
+    "description": "JCPI는 TIPS를 직접 사는 대신 일반 채권에 소비자물가(CPI-U) 스와프를 붙여 물가연동채와 같은 효과를 만드는 액티브 ETF다. 합성 구조의 원리, 인플레이션 시나리오별 수익, TIPS ETF와의 차이, 2022년 펀드 전환 이력을 정리했다.인플레이션을 방어하는 채권 ETF라고 하면 보통 물가연동국채(TIPS)를 담은 상품을 떠올린다. JCPI는 이름에 「Inflation」이 들어가지만 주력 자산은 TIPS가 아니다. 투자설명서는 「Inflation Managed」가 증권의 종류가 아니라 전략을 가리킨다고 직접 적는다. 이 글은 총보수·분배율처럼 수시로 바뀌는 수치는 다루지 않는다. SEC 제출 서류에 적힌 규칙과 기준일이 있는 값만 쓴다.JCPI는 무엇을 담는 ETF인가?J.P. 모건 자산운용..",
+    "headline": "JCPI ETF란? TIPS 없이 물가연동채를 만든다 — 일반 채권 + CPI 스와프 합성 구조와 TIPS ETF와의 차이",
+    "image": {
+      "@type": "ImageObject",
+      "height": "800px",
+      "url": "https://img1.daumcdn.net/thumb/R800x0/?scode=mtistory2&fname=https%3A%2F%2Ft1.daumcdn.net%2Ftistory_admin%2Fstatic%2Fimages%2FopenGraph%2Fopengraph.png",
+      "width": "800px"
+    },
+    "mainEntityOfPage": {
+      "@id": "https://mystock-note.tistory.com/970",
+      "name": null
+    },
+    "publisher": {
+      "@type": "Organization",
+      "logo": {
+        "@type": "ImageObject",
+        "height": "800px",
+        "url": "https://t1.daumcdn.net/tistory_admin/static/images/openGraph/opengraph.png",
+        "width": "800px"
+      },
+      "name": "TISTORY"
+    },
+    "url": "https://mystock-note.tistory.com/970"
+  },
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "BlogPosting",
+        "about": {
+          "@type": "Thing",
+          "alternateName": "JPMorgan Inflation Managed Bond ETF",
+          "description": "일반 채권과 CPI-U 스와프를 결합해 물가연동 채권과 같은 효과를 추구하는 액티브 채권 ETF",
+          "name": "JCPI"
+        },
+        "articleSection": "미국 ETF",
+        "author": {
+          "@id": "https://mystock-note.tistory.com/#org"
+        },
+        "description": "JCPI는 TIPS를 직접 사는 대신 일반 채권에 소비자물가(CPI-U) 스와프를 붙여 물가연동채와 같은 효과를 만드는 액티브 ETF다. 합성 구조의 원리, 인플레이션 시나리오별 수익, TIPS ETF와의 차이, 2022년 펀드 전환 이력을 정리했다.",
+        "headline": "JCPI ETF란? TIPS 없이 물가연동채를 만든다 — 일반 채권 + CPI 스와프 합성 구조와 TIPS ETF와의 차이",
+        "inLanguage": "ko",
+        "isPartOf": {
+          "@id": "https://mystock-note.tistory.com/#website"
+        },
+        "keywords": "JCPI, 인플레이션 ETF, 물가연동채, TIPS, CPI 스와프, 인플레이션 스와프, J.P. Morgan, 액티브 채권 ETF, 미국 채권 ETF 세금",
+        "publisher": {
+          "@id": "https://mystock-note.tistory.com/#org"
+        }
+      },
+      {
+        "@id": "https://mystock-note.tistory.com/#website",
+        "@type": "WebSite",
+        "inLanguage": "ko",
+        "name": "Stock Memo",
+        "publisher": {
+          "@id": "https://mystock-note.tistory.com/#org"
+        },
+        "url": "https://mystock-note.tistory.com/"
+      },
+      {
+        "@id": "https://mystock-note.tistory.com/#org",
+        "@type": "Organization",
+        "name": "Stock Memo",
+        "url": "https://mystock-note.tistory.com/"
+      }
+    ]
+  }
+]

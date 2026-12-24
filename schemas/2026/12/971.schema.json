@@ -1,0 +1,80 @@
+[
+  {
+    "@context": "http://schema.org",
+    "@type": "BlogPosting",
+    "author": {
+      "@type": "Person",
+      "logo": null,
+      "name": "Blackshoot"
+    },
+    "dateModified": "2026-12-25T01:32:00+09:00",
+    "datePublished": "2026-12-25T01:31:27+09:00",
+    "description": "GPZ는 사모펀드·사모대출·인프라 같은 대체자산을 운용하는 상장 운용사 20여 개를 담는 ETF다. 수익·운용자산 75% 판정, BDC·합자회사 제외, 북미 80%·비북미 20% 계층 상한과 계열 지수 구조를 정리했다.사모 시장에 투자하는 상장 ETF는 두 갈래로 나뉜다. 사모 기업에 직접 돈을 대는 투자 회사를 담는 쪽과, 그 돈을 모아 굴리며 수수료를 받는 운용사를 담는 쪽이다. GPZ는 뒤쪽이다. 이 글은 총보수·보유 종목 비중처럼 수시로 바뀌는 수치는 다루지 않는다. SEC 제출 서류와 지수 규칙서(Index Guide)에 적힌 규칙과 기준일이 있는 값만 쓴다.GPZ는 무엇을 담는 ETF인가?반에크가 2025-06-05에 운용을 시작한 금융 업종 ETF로, MarketVector Alternati..",
+    "headline": "GPZ ETF란? 대체자산운용사 20개를 담는다 — 수익 75% 기준, BDC·합자회사 제외, 북미 80%·비북미 20% 계층 상한",
+    "image": {
+      "@type": "ImageObject",
+      "height": "800px",
+      "url": "https://img1.daumcdn.net/thumb/R800x0/?scode=mtistory2&fname=https%3A%2F%2Ft1.daumcdn.net%2Ftistory_admin%2Fstatic%2Fimages%2FopenGraph%2Fopengraph.png",
+      "width": "800px"
+    },
+    "mainEntityOfPage": {
+      "@id": "https://mystock-note.tistory.com/971",
+      "name": null
+    },
+    "publisher": {
+      "@type": "Organization",
+      "logo": {
+        "@type": "ImageObject",
+        "height": "800px",
+        "url": "https://t1.daumcdn.net/tistory_admin/static/images/openGraph/opengraph.png",
+        "width": "800px"
+      },
+      "name": "TISTORY"
+    },
+    "url": "https://mystock-note.tistory.com/971"
+  },
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "BlogPosting",
+        "about": {
+          "@type": "Thing",
+          "alternateName": "VanEck Alternative Asset Manager ETF",
+          "description": "사모주식·사모대출·사모 인프라 등 대체자산 운용사를 수익 기준으로 선정하고 계층 상한을 적용한 지수를 추종하는 ETF",
+          "name": "GPZ"
+        },
+        "articleSection": "미국 ETF",
+        "author": {
+          "@id": "https://mystock-note.tistory.com/#org"
+        },
+        "description": "GPZ는 사모펀드·사모대출·인프라 같은 대체자산을 운용하는 상장 운용사 20여 개를 담는 ETF다. 수익·운용자산 75% 판정, BDC·합자회사 제외, 북미 80%·비북미 20% 계층 상한과 계열 지수 구조를 정리했다.",
+        "headline": "GPZ ETF란? 대체자산운용사 20개를 담는다 — 수익 75% 기준, BDC·합자회사 제외, 북미 80%·비북미 20% 계층 상한",
+        "inLanguage": "ko",
+        "isPartOf": {
+          "@id": "https://mystock-note.tistory.com/#website"
+        },
+        "keywords": "GPZ, 대체자산운용사 ETF, 사모펀드 운용사, 프라이빗 크레딧, VanEck, MarketVector, BDC 제외, 금융 ETF, 미국 ETF 세금",
+        "publisher": {
+          "@id": "https://mystock-note.tistory.com/#org"
+        }
+      },
+      {
+        "@id": "https://mystock-note.tistory.com/#website",
+        "@type": "WebSite",
+        "inLanguage": "ko",
+        "name": "Stock Memo",
+        "publisher": {
+          "@id": "https://mystock-note.tistory.com/#org"
+        },
+        "url": "https://mystock-note.tistory.com/"
+      },
+      {
+        "@id": "https://mystock-note.tistory.com/#org",
+        "@type": "Organization",
+        "name": "Stock Memo",
+        "url": "https://mystock-note.tistory.com/"
+      }
+    ]
+  }
+]

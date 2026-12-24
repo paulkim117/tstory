@@ -1,0 +1,80 @@
+[
+  {
+    "@context": "http://schema.org",
+    "@type": "BlogPosting",
+    "author": {
+      "@type": "Person",
+      "logo": null,
+      "name": "Blackshoot"
+    },
+    "dateModified": "2026-12-25T02:32:00+09:00",
+    "datePublished": "2026-12-25T02:31:49+09:00",
+    "description": "RACK은 팹리스 반도체·원자력·데이터센터 설비·전력망 기업을 네 층으로 나눠 고정 비중을 주는 데이터센터 공급망 ETF다. 층별 20·20·35·25% 배분, 매출 50% 기준, 4.5% 상한과 투자설명서·규칙서의 표현 차이를 정리했다.「데이터센터 ETF」라고 하면 데이터센터 리츠를 떠올리기 쉽다. RACK의 지수는 데이터센터를 짓고, 채우고, 전기를 대는 기업까지 넓게 담는다. 그 범위에는 우라늄 채굴과 양자컴퓨팅도 들어 있다. 이 글은 총보수·보유 종목 비중처럼 수시로 바뀌는 수치는 다루지 않는다. SEC 제출 서류와 지수 규칙서(Index Guide)에 적힌 규칙과 기준일이 있는 값만 쓴다.RACK은 무엇을 담는 ETF인가?반에크가 내놓은 미국 상장 주식 ETF로, MarketVector Data..",
+    "headline": "RACK ETF란? 데이터센터 공급망을 네 층으로 나눈다 — 팹리스·원자력·데이터센터·전력망 20·20·35·25% 고정 비중",
+    "image": {
+      "@type": "ImageObject",
+      "height": "800px",
+      "url": "https://img1.daumcdn.net/thumb/R800x0/?scode=mtistory2&fname=https%3A%2F%2Ft1.daumcdn.net%2Ftistory_admin%2Fstatic%2Fimages%2FopenGraph%2Fopengraph.png",
+      "width": "800px"
+    },
+    "mainEntityOfPage": {
+      "@id": "https://mystock-note.tistory.com/972",
+      "name": null
+    },
+    "publisher": {
+      "@type": "Organization",
+      "logo": {
+        "@type": "ImageObject",
+        "height": "800px",
+        "url": "https://t1.daumcdn.net/tistory_admin/static/images/openGraph/opengraph.png",
+        "width": "800px"
+      },
+      "name": "TISTORY"
+    },
+    "url": "https://mystock-note.tistory.com/972"
+  },
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "BlogPosting",
+        "about": {
+          "@type": "Thing",
+          "alternateName": "VanEck Data Center Supply Chain ETF",
+          "description": "팹리스·원자력·데이터센터 솔루션·전력 연결 네 층에 고정 비중을 주는 데이터센터 공급망 지수를 복제하는 ETF",
+          "name": "RACK"
+        },
+        "articleSection": "미국 ETF",
+        "author": {
+          "@id": "https://mystock-note.tistory.com/#org"
+        },
+        "description": "RACK은 팹리스 반도체·원자력·데이터센터 설비·전력망 기업을 네 층으로 나눠 고정 비중을 주는 데이터센터 공급망 ETF다. 층별 20·20·35·25% 배분, 매출 50% 기준, 4.5% 상한과 투자설명서·규칙서의 표현 차이를 정리했다.",
+        "headline": "RACK ETF란? 데이터센터 공급망을 네 층으로 나눈다 — 팹리스·원자력·데이터센터·전력망 20·20·35·25% 고정 비중",
+        "inLanguage": "ko",
+        "isPartOf": {
+          "@id": "https://mystock-note.tistory.com/#website"
+        },
+        "keywords": "RACK, 데이터센터 ETF, 데이터센터 공급망, VanEck, MarketVector, 팹리스, 원자력, 전력망, 양자컴퓨팅, 미국 ETF 세금",
+        "publisher": {
+          "@id": "https://mystock-note.tistory.com/#org"
+        }
+      },
+      {
+        "@id": "https://mystock-note.tistory.com/#website",
+        "@type": "WebSite",
+        "inLanguage": "ko",
+        "name": "Stock Memo",
+        "publisher": {
+          "@id": "https://mystock-note.tistory.com/#org"
+        },
+        "url": "https://mystock-note.tistory.com/"
+      },
+      {
+        "@id": "https://mystock-note.tistory.com/#org",
+        "@type": "Organization",
+        "name": "Stock Memo",
+        "url": "https://mystock-note.tistory.com/"
+      }
+    ]
+  }
+]
