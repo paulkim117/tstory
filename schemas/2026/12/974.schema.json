@@ -1,0 +1,80 @@
+[
+  {
+    "@context": "http://schema.org",
+    "@type": "BlogPosting",
+    "author": {
+      "@type": "Person",
+      "logo": null,
+      "name": "Blackshoot"
+    },
+    "dateModified": "2026-12-26T00:33:00+09:00",
+    "datePublished": "2026-12-26T00:32:20+09:00",
+    "description": "TOTL은 DoubleLine이 하위 운용사로 섹터를 옮겨 다니는 액티브 종합채권 ETF다. 모기지증권 20% 이상, 투자등급 미만 합계 40% 이하, 신흥국 25% 이하, 듀레이션 1~8년 규칙과 회계연도별 회전율 급변을 정리했다.종합채권 ETF라고 하면 투자등급 채권만 시가총액대로 담는 AGG 같은 상품이 기준이 된다. TOTL은 같은 「종합」이라는 느낌을 주지만 규칙은 전혀 다르다. 담을 수 있는 채권의 신용등급에 제한이 없고, 한도 안에서 섹터 비중을 운용역이 정한다. 이 글은 총보수·분배율·순자산처럼 수시로 바뀌는 수치는 다루지 않는다. SEC 제출 서류에 적힌 규칙과 기준일이 있는 값만 쓴다.TOTL은 무엇을 담는 ETF인가?SSGA FM이 운용사, DoubleLine Capital이 하위 운..",
+    "headline": "TOTL ETF란? DoubleLine이 운용하는 액티브 종합채권 — 모기지 20%·투자등급 미만 40%·듀레이션 1~8년 규칙",
+    "image": {
+      "@type": "ImageObject",
+      "height": "800px",
+      "url": "https://img1.daumcdn.net/thumb/R800x0/?scode=mtistory2&fname=https%3A%2F%2Ft1.daumcdn.net%2Ftistory_admin%2Fstatic%2Fimages%2FopenGraph%2Fopengraph.png",
+      "width": "800px"
+    },
+    "mainEntityOfPage": {
+      "@id": "https://mystock-note.tistory.com/974",
+      "name": null
+    },
+    "publisher": {
+      "@type": "Organization",
+      "logo": {
+        "@type": "ImageObject",
+        "height": "800px",
+        "url": "https://t1.daumcdn.net/tistory_admin/static/images/openGraph/opengraph.png",
+        "width": "800px"
+      },
+      "name": "TISTORY"
+    },
+    "url": "https://mystock-note.tistory.com/974"
+  },
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "BlogPosting",
+        "about": {
+          "@type": "Thing",
+          "alternateName": "State Street DoubleLine Total Return Tactical ETF",
+          "description": "DoubleLine이 하위 운용사로 섹터 배분을 결정하는 신용등급 무관 액티브 종합채권 ETF",
+          "name": "TOTL"
+        },
+        "articleSection": "미국 ETF",
+        "author": {
+          "@id": "https://mystock-note.tistory.com/#org"
+        },
+        "description": "TOTL은 DoubleLine이 하위 운용사로 섹터를 옮겨 다니는 액티브 종합채권 ETF다. 모기지증권 20% 이상, 투자등급 미만 합계 40% 이하, 신흥국 25% 이하, 듀레이션 1~8년 규칙과 회계연도별 회전율 급변을 정리했다.",
+        "headline": "TOTL ETF란? DoubleLine이 운용하는 액티브 종합채권 — 모기지 20%·투자등급 미만 40%·듀레이션 1~8년 규칙",
+        "inLanguage": "ko",
+        "isPartOf": {
+          "@id": "https://mystock-note.tistory.com/#website"
+        },
+        "keywords": "TOTL, DoubleLine, 액티브 채권 ETF, 토털리턴, 모기지증권, 하이일드, 듀레이션, State Street, 종합채권, 미국 채권 ETF 세금",
+        "publisher": {
+          "@id": "https://mystock-note.tistory.com/#org"
+        }
+      },
+      {
+        "@id": "https://mystock-note.tistory.com/#website",
+        "@type": "WebSite",
+        "inLanguage": "ko",
+        "name": "Stock Memo",
+        "publisher": {
+          "@id": "https://mystock-note.tistory.com/#org"
+        },
+        "url": "https://mystock-note.tistory.com/"
+      },
+      {
+        "@id": "https://mystock-note.tistory.com/#org",
+        "@type": "Organization",
+        "name": "Stock Memo",
+        "url": "https://mystock-note.tistory.com/"
+      }
+    ]
+  }
+]

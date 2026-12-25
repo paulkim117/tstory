@@ -1,0 +1,80 @@
+[
+  {
+    "@context": "http://schema.org",
+    "@type": "BlogPosting",
+    "author": {
+      "@type": "Person",
+      "logo": null,
+      "name": "Blackshoot"
+    },
+    "dateModified": "2026-12-26T03:44:00+09:00",
+    "datePublished": "2026-12-26T03:43:52+09:00",
+    "description": "CPTL은 모닝스타 애널리스트가 자본배분 등급 Exemplary를 준 미국 대·중형주를 시총가중으로 담는 ETF다. 2026-07-21 KRMA에서 전환된 경위, 3개 평가 축, 4.75%·23% 상한, 접합 성과표를 투자설명서로 정리했다.기업을 평가할 때 보통은 매출과 이익 같은 결과를 본다. CPTL의 지수는 결과보다 그 결과를 만든 경영진의 현금 사용 방식을 본다. 부채를 어떻게 관리하는지, 번 돈을 어디에 재투자하는지, 주주에게 얼마나 돌려주는지를 애널리스트가 판단해 등급을 매긴다. 이 글은 총보수·보유 종목 비중처럼 수시로 바뀌는 수치는 다루지 않는다. SEC 제출 서류에 적힌 규칙과 기준일이 있는 값만 쓴다.CPTL은 무엇을 담는 ETF인가?글로벌X가 운용하는 Global X Morningst..",
+    "headline": "CPTL ETF란? 경영진의 현금 사용을 평가해 고르는 ETF — KRMA 전환, 자본배분 등급, 4.75% 상한",
+    "image": {
+      "@type": "ImageObject",
+      "height": "800px",
+      "url": "https://img1.daumcdn.net/thumb/R800x0/?scode=mtistory2&fname=https%3A%2F%2Ft1.daumcdn.net%2Ftistory_admin%2Fstatic%2Fimages%2FopenGraph%2Fopengraph.png",
+      "width": "800px"
+    },
+    "mainEntityOfPage": {
+      "@id": "https://mystock-note.tistory.com/977",
+      "name": null
+    },
+    "publisher": {
+      "@type": "Organization",
+      "logo": {
+        "@type": "ImageObject",
+        "height": "800px",
+        "url": "https://t1.daumcdn.net/tistory_admin/static/images/openGraph/opengraph.png",
+        "width": "800px"
+      },
+      "name": "TISTORY"
+    },
+    "url": "https://mystock-note.tistory.com/977"
+  },
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "BlogPosting",
+        "about": {
+          "@type": "Thing",
+          "alternateName": "Global X Morningstar Capital Allocation Leaders ETF",
+          "description": "모닝스타 자본배분 등급 Exemplary 미국 대·중형주를 상한 적용 시총가중으로 담는 ETF(옛 KRMA)",
+          "name": "CPTL"
+        },
+        "articleSection": "미국 ETF",
+        "author": {
+          "@id": "https://mystock-note.tistory.com/#org"
+        },
+        "description": "CPTL은 모닝스타 애널리스트가 자본배분 등급 Exemplary를 준 미국 대·중형주를 시총가중으로 담는 ETF다. 2026-07-21 KRMA에서 전환된 경위, 3개 평가 축, 4.75%·23% 상한, 접합 성과표를 투자설명서로 정리했다.",
+        "headline": "CPTL ETF란? 경영진의 현금 사용을 평가해 고르는 ETF — KRMA 전환, 자본배분 등급, 4.75% 상한",
+        "inLanguage": "ko",
+        "isPartOf": {
+          "@id": "https://mystock-note.tistory.com/#website"
+        },
+        "keywords": "CPTL, KRMA, 모닝스타, 자본배분 등급, Capital Allocation Rating, 퀄리티 ETF, 지수 전환, 접합 성과, 미국 ETF 세금",
+        "publisher": {
+          "@id": "https://mystock-note.tistory.com/#org"
+        }
+      },
+      {
+        "@id": "https://mystock-note.tistory.com/#website",
+        "@type": "WebSite",
+        "inLanguage": "ko",
+        "name": "Stock Memo",
+        "publisher": {
+          "@id": "https://mystock-note.tistory.com/#org"
+        },
+        "url": "https://mystock-note.tistory.com/"
+      },
+      {
+        "@id": "https://mystock-note.tistory.com/#org",
+        "@type": "Organization",
+        "name": "Stock Memo",
+        "url": "https://mystock-note.tistory.com/"
+      }
+    ]
+  }
+]
