@@ -1,0 +1,80 @@
+[
+  {
+    "@context": "http://schema.org",
+    "@type": "BlogPosting",
+    "author": {
+      "@type": "Person",
+      "logo": null,
+      "name": "Blackshoot"
+    },
+    "dateModified": "2026-12-27T02:45:00+09:00",
+    "datePublished": "2026-12-27T02:44:50+09:00",
+    "description": "BUZZ는 온라인 게시물의 긍정 감성과 언급 폭으로 미국 대형주 75개를 매달 고르는 ETF다. 시가총액 50억 달러 문턱, 종목당 3% 상한, 76~80위 완충 규칙, 회전율 200%대와 2022년 −47.67% 이후 경로를 정리했다.팩터 ETF는 보통 재무제표나 주가에서 신호를 뽑는다. BUZZ의 지수는 소셜미디어·뉴스·블로그에 올라온 투자 관련 게시물에서 신호를 뽑는다. 사람들이 어떤 종목을 얼마나 많이, 얼마나 긍정적으로 말하는지가 편입과 비중을 정한다. 이 글은 총보수·보유 종목 비중처럼 수시로 바뀌는 수치는 다루지 않는다. SEC 제출 서류와 지수 규칙서에 적힌 규칙과 기준일이 있는 값만 쓴다.BUZZ는 무엇을 담는 ETF인가?반에크가 2021-03-02에 설정한 VanEck Social Se..",
+    "headline": "BUZZ ETF란? 온라인 여론으로 고르는 미국 주식 75개 — 3% 상한, 완충 규칙, 회전율 200%",
+    "image": {
+      "@type": "ImageObject",
+      "height": "800px",
+      "url": "https://img1.daumcdn.net/thumb/R800x0/?scode=mtistory2&fname=https%3A%2F%2Ft1.daumcdn.net%2Ftistory_admin%2Fstatic%2Fimages%2FopenGraph%2Fopengraph.png",
+      "width": "800px"
+    },
+    "mainEntityOfPage": {
+      "@id": "https://mystock-note.tistory.com/980",
+      "name": null
+    },
+    "publisher": {
+      "@type": "Organization",
+      "logo": {
+        "@type": "ImageObject",
+        "height": "800px",
+        "url": "https://t1.daumcdn.net/tistory_admin/static/images/openGraph/opengraph.png",
+        "width": "800px"
+      },
+      "name": "TISTORY"
+    },
+    "url": "https://mystock-note.tistory.com/980"
+  },
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "BlogPosting",
+        "about": {
+          "@type": "Thing",
+          "alternateName": "VanEck Social Sentiment ETF",
+          "description": "온라인 게시물 긍정 감성·언급 폭 점수 상위 미국 기업 75개를 매월 3% 상한으로 담는 ETF",
+          "name": "BUZZ"
+        },
+        "articleSection": "미국 ETF",
+        "author": {
+          "@id": "https://mystock-note.tistory.com/#org"
+        },
+        "description": "BUZZ는 온라인 게시물의 긍정 감성과 언급 폭으로 미국 대형주 75개를 매달 고르는 ETF다. 시가총액 50억 달러 문턱, 종목당 3% 상한, 76~80위 완충 규칙, 회전율 200%대와 2022년 −47.67% 이후 경로를 정리했다.",
+        "headline": "BUZZ ETF란? 온라인 여론으로 고르는 미국 주식 75개 — 3% 상한, 완충 규칙, 회전율 200%",
+        "inLanguage": "ko",
+        "isPartOf": {
+          "@id": "https://mystock-note.tistory.com/#website"
+        },
+        "keywords": "BUZZ, 소셜 감성 ETF, 반에크, 센티먼트, 대체 데이터, 3% 상한, 회전율, 미국 ETF 세금",
+        "publisher": {
+          "@id": "https://mystock-note.tistory.com/#org"
+        }
+      },
+      {
+        "@id": "https://mystock-note.tistory.com/#website",
+        "@type": "WebSite",
+        "inLanguage": "ko",
+        "name": "Stock Memo",
+        "publisher": {
+          "@id": "https://mystock-note.tistory.com/#org"
+        },
+        "url": "https://mystock-note.tistory.com/"
+      },
+      {
+        "@id": "https://mystock-note.tistory.com/#org",
+        "@type": "Organization",
+        "name": "Stock Memo",
+        "url": "https://mystock-note.tistory.com/"
+      }
+    ]
+  }
+]

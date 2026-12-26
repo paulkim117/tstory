@@ -1,0 +1,80 @@
+[
+  {
+    "@context": "http://schema.org",
+    "@type": "BlogPosting",
+    "author": {
+      "@type": "Person",
+      "logo": null,
+      "name": "Blackshoot"
+    },
+    "dateModified": "2026-12-27T01:45:01+09:00",
+    "datePublished": "2026-12-27T01:44:28+09:00",
+    "description": "SNSR은 사물인터넷 4개 테마 기업을 담는 선진국 테마 ETF다. 매출 50% 이상 퓨어플레이와 종목당 2%·합계 30%로 묶인 비퓨어 기업의 이중 구조, 6%·40%·50% 상한과 성과를 투자설명서로 정리했다.테마 ETF는 「그 테마로 돈을 버는 회사」를 담는다고 설명된다. 그런데 사물인터넷처럼 반도체·통신·가전·산업장비에 걸친 테마에서는 테마 매출 비중이 낮은 대기업이 오히려 산업의 중심에 있는 경우가 많다. SNSR의 지수는 이 문제를 두 층의 편입 기준과 서로 다른 상한으로 처리한다. 이 글은 총보수·보유 종목 비중처럼 수시로 바뀌는 수치는 다루지 않는다. SEC 제출 서류와 운용사 방법론 자료에 적힌 규칙과 기준일이 있는 값만 쓴다.SNSR은 무엇을 담는 ETF인가?글로벌X가 2016-09-1..",
+    "headline": "SNSR ETF란? 사물인터넷 테마 ETF — 퓨어플레이와 2% 상한 비퓨어 기업의 이중 구조",
+    "image": {
+      "@type": "ImageObject",
+      "height": "800px",
+      "url": "https://img1.daumcdn.net/thumb/R800x0/?scode=mtistory2&fname=https%3A%2F%2Ft1.daumcdn.net%2Ftistory_admin%2Fstatic%2Fimages%2FopenGraph%2Fopengraph.png",
+      "width": "800px"
+    },
+    "mainEntityOfPage": {
+      "@id": "https://mystock-note.tistory.com/979",
+      "name": null
+    },
+    "publisher": {
+      "@type": "Organization",
+      "logo": {
+        "@type": "ImageObject",
+        "height": "800px",
+        "url": "https://t1.daumcdn.net/tistory_admin/static/images/openGraph/opengraph.png",
+        "width": "800px"
+      },
+      "name": "TISTORY"
+    },
+    "url": "https://mystock-note.tistory.com/979"
+  },
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "BlogPosting",
+        "about": {
+          "@type": "Thing",
+          "alternateName": "Global X Internet of Things ETF",
+          "description": "사물인터넷 4개 테마의 퓨어플레이·비퓨어 기업을 다단계 상한으로 담는 선진국 테마 ETF",
+          "name": "SNSR"
+        },
+        "articleSection": "미국 ETF",
+        "author": {
+          "@id": "https://mystock-note.tistory.com/#org"
+        },
+        "description": "SNSR은 사물인터넷 4개 테마 기업을 담는 선진국 테마 ETF다. 매출 50% 이상 퓨어플레이와 종목당 2%·합계 30%로 묶인 비퓨어 기업의 이중 구조, 6%·40%·50% 상한과 성과를 투자설명서로 정리했다.",
+        "headline": "SNSR ETF란? 사물인터넷 테마 ETF — 퓨어플레이와 2% 상한 비퓨어 기업의 이중 구조",
+        "inLanguage": "ko",
+        "isPartOf": {
+          "@id": "https://mystock-note.tistory.com/#website"
+        },
+        "keywords": "SNSR, 사물인터넷 ETF, IoT ETF, 글로벌X, Indxx, 퓨어플레이, 테마 ETF, 반도체, 미국 ETF 세금",
+        "publisher": {
+          "@id": "https://mystock-note.tistory.com/#org"
+        }
+      },
+      {
+        "@id": "https://mystock-note.tistory.com/#website",
+        "@type": "WebSite",
+        "inLanguage": "ko",
+        "name": "Stock Memo",
+        "publisher": {
+          "@id": "https://mystock-note.tistory.com/#org"
+        },
+        "url": "https://mystock-note.tistory.com/"
+      },
+      {
+        "@id": "https://mystock-note.tistory.com/#org",
+        "@type": "Organization",
+        "name": "Stock Memo",
+        "url": "https://mystock-note.tistory.com/"
+      }
+    ]
+  }
+]

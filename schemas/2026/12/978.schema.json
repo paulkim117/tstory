@@ -1,0 +1,80 @@
+[
+  {
+    "@context": "http://schema.org",
+    "@type": "BlogPosting",
+    "author": {
+      "@type": "Person",
+      "logo": null,
+      "name": "Blackshoot"
+    },
+    "dateModified": "2026-12-27T00:45:00+09:00",
+    "datePublished": "2026-12-27T00:44:10+09:00",
+    "description": "WTBN은 채권 대신 채권 ETF 5~20개를 담는 지수를 추종한다. 듀레이션·신용·모기지 비중을 기준의 50~200%, 기준 밖 자산을 0~20% 안에서 지수위원회가 매달 조정하는 구조와 성과를 투자설명서로 정리했다.지수 추종 ETF는 보통 규칙이 종목을 정하고 사람은 그 규칙을 집행만 한다. WTBN이 추종하는 지수는 다르다. 규칙은 허용 범위를 정하고, 그 범위 안에서 어느 방향으로 얼마나 기울일지는 지수위원회가 판단한다. 형식은 패시브 ETF이지만 포지션 결정은 사람이 한다. 이 글은 총보수·분배율·보유 비중처럼 수시로 바뀌는 수치는 다루지 않는다. SEC 제출 서류와 운용사 방법론 자료에 적힌 규칙과 기준일이 있는 값만 쓴다.WTBN은 무엇을 담는 ETF인가?위즈덤트리가 2023년 12월 나스닥..",
+    "headline": "WTBN ETF란? 채권 ETF를 담는 채권 지수 — 지수위원회가 듀레이션·신용을 50~200% 안에서 조정하는 구조",
+    "image": {
+      "@type": "ImageObject",
+      "height": "800px",
+      "url": "https://img1.daumcdn.net/thumb/R800x0/?scode=mtistory2&fname=https%3A%2F%2Ft1.daumcdn.net%2Ftistory_admin%2Fstatic%2Fimages%2FopenGraph%2Fopengraph.png",
+      "width": "800px"
+    },
+    "mainEntityOfPage": {
+      "@id": "https://mystock-note.tistory.com/978",
+      "name": null
+    },
+    "publisher": {
+      "@type": "Organization",
+      "logo": {
+        "@type": "ImageObject",
+        "height": "800px",
+        "url": "https://t1.daumcdn.net/tistory_admin/static/images/openGraph/opengraph.png",
+        "width": "800px"
+      },
+      "name": "TISTORY"
+    },
+    "url": "https://mystock-note.tistory.com/978"
+  },
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "BlogPosting",
+        "about": {
+          "@type": "Thing",
+          "alternateName": "WisdomTree Bianco Total Return Fund",
+          "description": "지수위원회가 요인 노출을 조정하는 채권 ETF 5~20개 구성 지수를 추종하는 채권형 ETF",
+          "name": "WTBN"
+        },
+        "articleSection": "미국 ETF",
+        "author": {
+          "@id": "https://mystock-note.tistory.com/#org"
+        },
+        "description": "WTBN은 채권 대신 채권 ETF 5~20개를 담는 지수를 추종한다. 듀레이션·신용·모기지 비중을 기준의 50~200%, 기준 밖 자산을 0~20% 안에서 지수위원회가 매달 조정하는 구조와 성과를 투자설명서로 정리했다.",
+        "headline": "WTBN ETF란? 채권 ETF를 담는 채권 지수 — 지수위원회가 듀레이션·신용을 50~200% 안에서 조정하는 구조",
+        "inLanguage": "ko",
+        "isPartOf": {
+          "@id": "https://mystock-note.tistory.com/#website"
+        },
+        "keywords": "WTBN, 위즈덤트리, Bianco Research, 채권 ETF, 지수위원회, 듀레이션, 팩터 틸트, 종합채권, 미국 ETF 세금",
+        "publisher": {
+          "@id": "https://mystock-note.tistory.com/#org"
+        }
+      },
+      {
+        "@id": "https://mystock-note.tistory.com/#website",
+        "@type": "WebSite",
+        "inLanguage": "ko",
+        "name": "Stock Memo",
+        "publisher": {
+          "@id": "https://mystock-note.tistory.com/#org"
+        },
+        "url": "https://mystock-note.tistory.com/"
+      },
+      {
+        "@id": "https://mystock-note.tistory.com/#org",
+        "@type": "Organization",
+        "name": "Stock Memo",
+        "url": "https://mystock-note.tistory.com/"
+      }
+    ]
+  }
+]
