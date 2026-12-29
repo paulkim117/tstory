@@ -1,0 +1,80 @@
+[
+  {
+    "@context": "http://schema.org",
+    "@type": "BlogPosting",
+    "author": {
+      "@type": "Person",
+      "logo": null,
+      "name": "Blackshoot"
+    },
+    "dateModified": "2026-12-29T00:44:00+09:00",
+    "datePublished": "2026-12-29T00:43:46+09:00",
+    "description": "LGOV는 미 국채와 정부기관 모기지채를 담아 듀레이션 8년 이상을 유지하는 액티브 장기채 ETF다. 같은 운용사 3종 시리즈 안의 위치, 20% 기타 채권·30% 공매도 한도, TBA·달러롤, 2019년 이후 성과를 정리했다.장기채 ETF는 보통 만기가 긴 국채를 담아 듀레이션을 길게 만든다. LGOV는 목표를 만기가 아니라 듀레이션으로 정하고, 그 목표를 국채와 모기지채의 조합으로 맞춘다. 모기지채는 조기상환 때문에 금리에 따라 듀레이션이 바뀌므로, 같은 「8년 이상」이라도 구성 방식에 따라 금리 반응이 달라진다. 이 글은 총보수·분배율처럼 수시로 바뀌는 수치는 다루지 않는다. SEC 제출 서류에 적힌 규칙과 기준일이 있는 값만 쓴다.LGOV는 무엇을 담는 ETF인가?퍼스트트러스트가 2019-01-2..",
+    "headline": "LGOV ETF란? 국채와 모기지채로 듀레이션 8년 이상을 맞추는 액티브 장기채 ETF",
+    "image": {
+      "@type": "ImageObject",
+      "height": "800px",
+      "url": "https://img1.daumcdn.net/thumb/R800x0/?scode=mtistory2&fname=https%3A%2F%2Ft1.daumcdn.net%2Ftistory_admin%2Fstatic%2Fimages%2FopenGraph%2Fopengraph.png",
+      "width": "800px"
+    },
+    "mainEntityOfPage": {
+      "@id": "https://mystock-note.tistory.com/986",
+      "name": null
+    },
+    "publisher": {
+      "@type": "Organization",
+      "logo": {
+        "@type": "ImageObject",
+        "height": "800px",
+        "url": "https://t1.daumcdn.net/tistory_admin/static/images/openGraph/opengraph.png",
+        "width": "800px"
+      },
+      "name": "TISTORY"
+    },
+    "url": "https://mystock-note.tistory.com/986"
+  },
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "BlogPosting",
+        "about": {
+          "@type": "Thing",
+          "alternateName": "First Trust Long Duration Opportunities ETF",
+          "description": "국채·정부 계열 모기지채로 가중평균 유효듀레이션 8년 이상을 유지하는 액티브 장기채 ETF",
+          "name": "LGOV"
+        },
+        "articleSection": "미국 ETF",
+        "author": {
+          "@id": "https://mystock-note.tistory.com/#org"
+        },
+        "description": "LGOV는 미 국채와 정부기관 모기지채를 담아 듀레이션 8년 이상을 유지하는 액티브 장기채 ETF다. 같은 운용사 3종 시리즈 안의 위치, 20% 기타 채권·30% 공매도 한도, TBA·달러롤, 2019년 이후 성과를 정리했다.",
+        "headline": "LGOV ETF란? 국채와 모기지채로 듀레이션 8년 이상을 맞추는 액티브 장기채 ETF",
+        "inLanguage": "ko",
+        "isPartOf": {
+          "@id": "https://mystock-note.tistory.com/#website"
+        },
+        "keywords": "LGOV, 장기채 ETF, 퍼스트트러스트, 모기지채, 듀레이션, TBA, 달러롤, 액티브 채권, 미국 ETF 세금",
+        "publisher": {
+          "@id": "https://mystock-note.tistory.com/#org"
+        }
+      },
+      {
+        "@id": "https://mystock-note.tistory.com/#website",
+        "@type": "WebSite",
+        "inLanguage": "ko",
+        "name": "Stock Memo",
+        "publisher": {
+          "@id": "https://mystock-note.tistory.com/#org"
+        },
+        "url": "https://mystock-note.tistory.com/"
+      },
+      {
+        "@id": "https://mystock-note.tistory.com/#org",
+        "@type": "Organization",
+        "name": "Stock Memo",
+        "url": "https://mystock-note.tistory.com/"
+      }
+    ]
+  }
+]

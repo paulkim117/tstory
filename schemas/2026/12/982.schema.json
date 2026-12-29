@@ -1,0 +1,80 @@
+[
+  {
+    "@context": "http://schema.org",
+    "@type": "BlogPosting",
+    "author": {
+      "@type": "Person",
+      "logo": null,
+      "name": "Blackshoot"
+    },
+    "dateModified": "2026-12-28T00:21:00+09:00",
+    "datePublished": "2026-12-28T00:20:52+09:00",
+    "description": "HBRD는 선순위 채권보다 뒤에 서는 하이브리드 회사채를 담는 채권 ETF다. AAA~BB2 등급, 고정→변동 전환·이자 이연 조항 포함, 은행 제외 지수명, 발행자당 4.85% 상한을 투자설명서로 정리했다.회사채 ETF는 보통 선순위 채권을 담는다. 하이브리드 회사채는 같은 회사가 발행하지만 파산 시 변제 순서가 선순위 채권보다 뒤이고, 이자를 미룰 수 있는 조항이나 금리 방식이 도중에 바뀌는 조항을 갖는 경우가 많다. 채권처럼 쿠폰과 만기가 있지만 손실 흡수 순서는 주식에 가까워진다. 이 글은 총보수·분배율처럼 수시로 바뀌는 수치는 다루지 않는다. SEC 제출 서류에 적힌 규칙과 기준일이 있는 값만 쓴다.HBRD는 무엇을 담는 ETF인가?인베스코가 2026-02-25에 NYSE Arca에 상장한 In..",
+    "headline": "HBRD ETF란? 선순위보다 뒤에 서는 하이브리드 회사채 ETF — 이자 이연, BB2 하한, 4.85% 상한",
+    "image": {
+      "@type": "ImageObject",
+      "height": "800px",
+      "url": "https://img1.daumcdn.net/thumb/R800x0/?scode=mtistory2&fname=https%3A%2F%2Ft1.daumcdn.net%2Ftistory_admin%2Fstatic%2Fimages%2FopenGraph%2Fopengraph.png",
+      "width": "800px"
+    },
+    "mainEntityOfPage": {
+      "@id": "https://mystock-note.tistory.com/982",
+      "name": null
+    },
+    "publisher": {
+      "@type": "Organization",
+      "logo": {
+        "@type": "ImageObject",
+        "height": "800px",
+        "url": "https://t1.daumcdn.net/tistory_admin/static/images/openGraph/opengraph.png",
+        "width": "800px"
+      },
+      "name": "TISTORY"
+    },
+    "url": "https://mystock-note.tistory.com/982"
+  },
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "BlogPosting",
+        "about": {
+          "@type": "Thing",
+          "alternateName": "Invesco U.S. Hybrid Bond ETF",
+          "description": "선진국 위험 노출 비은행 기업의 달러 표시 하이브리드 회사채를 발행자당 4.85% 상한으로 담는 채권 ETF",
+          "name": "HBRD"
+        },
+        "articleSection": "미국 ETF",
+        "author": {
+          "@id": "https://mystock-note.tistory.com/#org"
+        },
+        "description": "HBRD는 선순위 채권보다 뒤에 서는 하이브리드 회사채를 담는 채권 ETF다. AAA~BB2 등급, 고정→변동 전환·이자 이연 조항 포함, 은행 제외 지수명, 발행자당 4.85% 상한을 투자설명서로 정리했다.",
+        "headline": "HBRD ETF란? 선순위보다 뒤에 서는 하이브리드 회사채 ETF — 이자 이연, BB2 하한, 4.85% 상한",
+        "inLanguage": "ko",
+        "isPartOf": {
+          "@id": "https://mystock-note.tistory.com/#website"
+        },
+        "keywords": "HBRD, 하이브리드 채권, 후순위채, 인베스코, 이자 이연, 콜 조항, 채권 ETF, 미국 ETF 세금",
+        "publisher": {
+          "@id": "https://mystock-note.tistory.com/#org"
+        }
+      },
+      {
+        "@id": "https://mystock-note.tistory.com/#website",
+        "@type": "WebSite",
+        "inLanguage": "ko",
+        "name": "Stock Memo",
+        "publisher": {
+          "@id": "https://mystock-note.tistory.com/#org"
+        },
+        "url": "https://mystock-note.tistory.com/"
+      },
+      {
+        "@id": "https://mystock-note.tistory.com/#org",
+        "@type": "Organization",
+        "name": "Stock Memo",
+        "url": "https://mystock-note.tistory.com/"
+      }
+    ]
+  }
+]

@@ -1,0 +1,80 @@
+[
+  {
+    "@context": "http://schema.org",
+    "@type": "BlogPosting",
+    "author": {
+      "@type": "Person",
+      "logo": null,
+      "name": "Blackshoot"
+    },
+    "dateModified": "2026-12-28T01:22:00+09:00",
+    "datePublished": "2026-12-28T01:21:10+09:00",
+    "description": "EVX는 폐기물·폐수·환경 복원 등 환경 서비스 기업을 담는 테마 ETF다. 매출 50%(기존 25%) 기준과 25~50% 기업 합계 20% 상한, 95% 커버리지·최소 25개 선정 규칙, 2025년 지수 전환 뒤 성과표를 정리했다.환경 관련 ETF라고 하면 보통 태양광이나 풍력 같은 에너지 전환을 떠올린다. EVX가 담는 것은 쓰레기 수거·매립, 폐수 처리, 오염 복원, 대기오염 방지처럼 이미 돈을 받고 제공되는 서비스를 파는 기업이다. 테마의 경계를 어디에 긋느냐가 편입 종목을 정한다. 이 글은 총보수·보유 종목 비중처럼 수시로 바뀌는 수치는 다루지 않는다. SEC 제출 서류와 지수 규칙서에 적힌 규칙과 기준일이 있는 값만 쓴다.EVX는 무엇을 담는 ETF인가?반에크가 운용하는 VanEck Envir..",
+    "headline": "EVX ETF란? 폐기물·폐수·환경 복원 기업을 담는 환경 서비스 ETF — 매출 50% 기준과 최소 25개 규칙",
+    "image": {
+      "@type": "ImageObject",
+      "height": "800px",
+      "url": "https://img1.daumcdn.net/thumb/R800x0/?scode=mtistory2&fname=https%3A%2F%2Ft1.daumcdn.net%2Ftistory_admin%2Fstatic%2Fimages%2FopenGraph%2Fopengraph.png",
+      "width": "800px"
+    },
+    "mainEntityOfPage": {
+      "@id": "https://mystock-note.tistory.com/983",
+      "name": null
+    },
+    "publisher": {
+      "@type": "Organization",
+      "logo": {
+        "@type": "ImageObject",
+        "height": "800px",
+        "url": "https://t1.daumcdn.net/tistory_admin/static/images/openGraph/opengraph.png",
+        "width": "800px"
+      },
+      "name": "TISTORY"
+    },
+    "url": "https://mystock-note.tistory.com/983"
+  },
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "BlogPosting",
+        "about": {
+          "@type": "Thing",
+          "alternateName": "VanEck Environmental Services ETF",
+          "description": "환경 서비스 매출 기업을 커버리지·최소 종목 수 규칙으로 선정하는 글로벌 테마 ETF",
+          "name": "EVX"
+        },
+        "articleSection": "미국 ETF",
+        "author": {
+          "@id": "https://mystock-note.tistory.com/#org"
+        },
+        "description": "EVX는 폐기물·폐수·환경 복원 등 환경 서비스 기업을 담는 테마 ETF다. 매출 50%(기존 25%) 기준과 25~50% 기업 합계 20% 상한, 95% 커버리지·최소 25개 선정 규칙, 2025년 지수 전환 뒤 성과표를 정리했다.",
+        "headline": "EVX ETF란? 폐기물·폐수·환경 복원 기업을 담는 환경 서비스 ETF — 매출 50% 기준과 최소 25개 규칙",
+        "inLanguage": "ko",
+        "isPartOf": {
+          "@id": "https://mystock-note.tistory.com/#website"
+        },
+        "keywords": "EVX, 환경 서비스 ETF, 폐기물 ETF, 반에크, MarketVector, 테마 ETF, 수처리, 지수 전환, 미국 ETF 세금",
+        "publisher": {
+          "@id": "https://mystock-note.tistory.com/#org"
+        }
+      },
+      {
+        "@id": "https://mystock-note.tistory.com/#website",
+        "@type": "WebSite",
+        "inLanguage": "ko",
+        "name": "Stock Memo",
+        "publisher": {
+          "@id": "https://mystock-note.tistory.com/#org"
+        },
+        "url": "https://mystock-note.tistory.com/"
+      },
+      {
+        "@id": "https://mystock-note.tistory.com/#org",
+        "@type": "Organization",
+        "name": "Stock Memo",
+        "url": "https://mystock-note.tistory.com/"
+      }
+    ]
+  }
+]

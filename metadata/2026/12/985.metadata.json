@@ -1,0 +1,20 @@
+{
+  "backup_date": "2026-12-29",
+  "body_html_length": 9362,
+  "canonical_url": "https://mystock-note.tistory.com/985",
+  "content_hash": "924e9ecfb7a4ebf5934123f3e1c8337245c81ce4c16d31978b12871ff8b5a4b9",
+  "json_ld_count": 2,
+  "meta_description": "JGLO는 MSCI World와 비슷한 지역·섹터 비중을 유지하면서 65~95종목을 직접 고르는 액티브 글로벌 주식 ETF다. 종목 선정 기준, 담을 수 있는 증권 범위, 회전율 126%, 설정 이후 성과를 투자설명서로 정리했다.액티브 펀드가 시장을 이기려는 방법은 크게 둘이다. 어느 나라·어느 업종을 더 담을지 고르는 방법과, 같은 나라·같은 업종 안에서 어느 종목을 담을지 고르는 방법이다. JGLO의 투자설명서는 앞의 선택을 대체로 지수에 맞추고, 뒤의 선택에 운용 역량을 쓰겠다고 적는다. 이 글은 총보수·보유 종목 비중처럼 수시로 바뀌는 수치는 다루지 않는다. SEC 제출 서류에 적힌 규칙과 기준일이 있는 값만 쓴다.JGLO는 무엇을 담는 ETF인가?J.P. Morgan Investment Mana..",
+  "modified_time": "2026-12-28T03:22:00+09:00",
+  "notes": [
+    "본문 regex 패턴 선택: <div\\b[^>]*class=[\\\"'][^\\\"']*contents_style[^\\\"']*[\\\"'][^>]*>(.*?)</div>"
+  ],
+  "og_description": "JGLO는 MSCI World와 비슷한 지역·섹터 비중을 유지하면서 65~95종목을 직접 고르는 액티브 글로벌 주식 ETF다. 종목 선정 기준, 담을 수 있는 증권 범위, 회전율 126%, 설정 이후 성과를 투자설명서로 정리했다.액티브 펀드가 시장을 이기려는 방법은 크게 둘이다. 어느 나라·어느 업종을 더 담을지 고르는 방법과, 같은 나라·같은 업종 안에서 어느 종목을 담을지 고르는 방법이다. JGLO의 투자설명서는 앞의 선택을 대체로 지수에 맞추고, 뒤의 선택에 운용 역량을 쓰겠다고 적는다. 이 글은 총보수·보유 종목 비중처럼 수시로 바뀌는 수치는 다루지 않는다. SEC 제출 서류에 적힌 규칙과 기준일이 있는 값만 쓴다.JGLO는 무엇을 담는 ETF인가?J.P. Morgan Investment Mana..",
+  "og_title": "JGLO ETF란? MSCI World 비중은 따르고 종목은 고르는 액티브 글로벌 ETF — 65~95종목, 회전율 126%",
+  "post_id": "985",
+  "published_time": "2026-12-28T03:21:41+09:00",
+  "source": "tistory_public_html",
+  "status": "published",
+  "title": "JGLO ETF란? MSCI World 비중은 따르고 종목은 고르는 액티브 글로벌 ETF — 65~95종목, 회전율 126%",
+  "url": "https://mystock-note.tistory.com/985"
+}

@@ -1,0 +1,80 @@
+[
+  {
+    "@context": "http://schema.org",
+    "@type": "BlogPosting",
+    "author": {
+      "@type": "Person",
+      "logo": null,
+      "name": "Blackshoot"
+    },
+    "dateModified": "2026-12-28T03:22:00+09:00",
+    "datePublished": "2026-12-28T03:21:41+09:00",
+    "description": "JGLO는 MSCI World와 비슷한 지역·섹터 비중을 유지하면서 65~95종목을 직접 고르는 액티브 글로벌 주식 ETF다. 종목 선정 기준, 담을 수 있는 증권 범위, 회전율 126%, 설정 이후 성과를 투자설명서로 정리했다.액티브 펀드가 시장을 이기려는 방법은 크게 둘이다. 어느 나라·어느 업종을 더 담을지 고르는 방법과, 같은 나라·같은 업종 안에서 어느 종목을 담을지 고르는 방법이다. JGLO의 투자설명서는 앞의 선택을 대체로 지수에 맞추고, 뒤의 선택에 운용 역량을 쓰겠다고 적는다. 이 글은 총보수·보유 종목 비중처럼 수시로 바뀌는 수치는 다루지 않는다. SEC 제출 서류에 적힌 규칙과 기준일이 있는 값만 쓴다.JGLO는 무엇을 담는 ETF인가?J.P. Morgan Investment Mana..",
+    "headline": "JGLO ETF란? MSCI World 비중은 따르고 종목은 고르는 액티브 글로벌 ETF — 65~95종목, 회전율 126%",
+    "image": {
+      "@type": "ImageObject",
+      "height": "800px",
+      "url": "https://img1.daumcdn.net/thumb/R800x0/?scode=mtistory2&fname=https%3A%2F%2Ft1.daumcdn.net%2Ftistory_admin%2Fstatic%2Fimages%2FopenGraph%2Fopengraph.png",
+      "width": "800px"
+    },
+    "mainEntityOfPage": {
+      "@id": "https://mystock-note.tistory.com/985",
+      "name": null
+    },
+    "publisher": {
+      "@type": "Organization",
+      "logo": {
+        "@type": "ImageObject",
+        "height": "800px",
+        "url": "https://t1.daumcdn.net/tistory_admin/static/images/openGraph/opengraph.png",
+        "width": "800px"
+      },
+      "name": "TISTORY"
+    },
+    "url": "https://mystock-note.tistory.com/985"
+  },
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "BlogPosting",
+        "about": {
+          "@type": "Thing",
+          "alternateName": "JPMorgan Global Select Equity ETF",
+          "description": "MSCI World 수준의 지역·섹터 노출 안에서 65~95종목을 선별하는 액티브 글로벌 주식 ETF",
+          "name": "JGLO"
+        },
+        "articleSection": "미국 ETF",
+        "author": {
+          "@id": "https://mystock-note.tistory.com/#org"
+        },
+        "description": "JGLO는 MSCI World와 비슷한 지역·섹터 비중을 유지하면서 65~95종목을 직접 고르는 액티브 글로벌 주식 ETF다. 종목 선정 기준, 담을 수 있는 증권 범위, 회전율 126%, 설정 이후 성과를 투자설명서로 정리했다.",
+        "headline": "JGLO ETF란? MSCI World 비중은 따르고 종목은 고르는 액티브 글로벌 ETF — 65~95종목, 회전율 126%",
+        "inLanguage": "ko",
+        "isPartOf": {
+          "@id": "https://mystock-note.tistory.com/#website"
+        },
+        "keywords": "JGLO, JP모건, 글로벌 주식 ETF, 액티브 ETF, MSCI World, 종목 선택, 회전율, 환헤지, 미국 ETF 세금",
+        "publisher": {
+          "@id": "https://mystock-note.tistory.com/#org"
+        }
+      },
+      {
+        "@id": "https://mystock-note.tistory.com/#website",
+        "@type": "WebSite",
+        "inLanguage": "ko",
+        "name": "Stock Memo",
+        "publisher": {
+          "@id": "https://mystock-note.tistory.com/#org"
+        },
+        "url": "https://mystock-note.tistory.com/"
+      },
+      {
+        "@id": "https://mystock-note.tistory.com/#org",
+        "@type": "Organization",
+        "name": "Stock Memo",
+        "url": "https://mystock-note.tistory.com/"
+      }
+    ]
+  }
+]
