@@ -2,11 +2,11 @@
 
 - Run date: 2026-12-29
 - Source: sitemap.xml
-- Total URLs found: 966
-- Numeric post URLs: 949
-- Successfully backed up: 949
-- Skipped unchanged: 943
-- Updated: 6
+- Total URLs found: 967
+- Numeric post URLs: 950
+- Successfully backed up: 950
+- Skipped unchanged: 937
+- Updated: 13
 - Failed: 0
 
 ## Failed URLs
