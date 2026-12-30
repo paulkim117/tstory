@@ -1,15 +1,16 @@
 # Tistory Backup Report
 
-- Run date: 2026-12-29
-- Source: sitemap.xml
-- Total URLs found: 967
-- Numeric post URLs: 950
-- Successfully backed up: 950
-- Skipped unchanged: 937
-- Updated: 13
-- Failed: 0
+- Run date: 2026-12-30
+- Source: unavailable
+- Total URLs found: 0
+- Numeric post URLs: 0
+- Successfully backed up: 0
+- Skipped unchanged: 0
+- Updated: 0
+- Failed: 1
 
 ## Failed URLs
 
 | URL | Status | Reason |
 |---|---:|---|
+| https://mystock-note.tistory.com/sitemap.xml | N/A | URL discovery failed (sitemap: <urlopen error timed out>; rss: <urlopen error timed out>) |
