@@ -1,0 +1,162 @@
+<!--
+source: https://mystock-note.tistory.com/988
+backup_date: 2026-12-31
+post_id: 988
+-->
+<p data-ke-size="size16">LFEQ는 S&amp;P 500 업종들의 추세·변동성·평균회귀 신호를 0~100 점수로 모아 주식 100%·50%·0%를 오가는 ETF다. 점수 35를 거쳤는지에 따라 배분이 달라지는 규칙, 두 차례 규칙 개정, 회전율과 성과를 정리했다.</p>
+<p data-ke-size="size16">주식 ETF는 보통 시장이 어떻게 움직이든 주식을 들고 있다. LFEQ가 추종하는 지수는 매일 신호를 계산해 주식 비중을 100%, 50%, 0% 가운데 하나로 정한다. 0%일 때는 미 국채 단기물만 보유한다. 하락장을 피하려는 설계지만, 신호가 늦거나 틀리면 오르는 시장을 놓친다. 이 글은 총보수·분배율처럼 수시로 바뀌는 수치는 다루지 않는다. SEC 제출 서류에 적힌 규칙과 기준일이 있는 값만 쓴다.</p>
+<h2 data-ke-size="size26">LFEQ는 무엇을 담는 ETF인가?</h2>
+<p data-ke-size="size16">반에크가 2017-10-04에 설정한 VanEck Long/Flat Trend ETF로, Ned Davis Research CMG US Large Cap Long/Flat Index를 추종한다. 지수 모형은 Ned Davis Research가 CMG Capital Management Group과 함께 개발했다.</p>
+<figure data-ke-type="table">
+<table style="border-collapse: collapse; width: 100%;" border="1" data-ke-align="alignLeft">
+<thead>
+<tr><th>항목</th><th>내용</th></tr>
+</thead>
+<tbody>
+<tr><td>정식 명칭</td><td>VanEck Long/Flat Trend ETF</td></tr>
+<tr><td>옛 명칭</td><td>VanEck Vectors NDR CMG Long/Flat Allocation ETF → VanEck Vectors Long/Flat Trend ETF</td></tr>
+<tr><td>상장 거래소</td><td>NYSE Arca</td></tr>
+<tr><td>설정일</td><td>2017-10-04</td></tr>
+<tr><td>기초지수</td><td>Ned Davis Research CMG US Large Cap Long/Flat Index</td></tr>
+<tr><td>주식 부분</td><td>S&amp;P 500</td></tr>
+<tr><td>현금 부분</td><td>Solactive 13-week U.S. T-bill Index(국채 1개씩, 연 최대 5개)</td></tr>
+<tr><td>배분 단계</td><td>주식 100% / 50% / 0%</td></tr>
+<tr><td>신호 갱신</td><td>매일(월중 수시 변경 가능)</td></tr>
+<tr><td>운용역</td><td>David Schassler, Joseph Schafer(2024년 2월부터)</td></tr>
+</tbody>
+</table>
+<figcaption>표 1. LFEQ 기본 구조 (출처: LFEQ 요약투자설명서 2026-02-01, 반에크 투자설명서 2026-01-27 제출분)</figcaption>
+</figure>
+<p data-ke-size="size16">해석: 주식 부분은 S&amp;P 500 전체를 그대로 쓰므로, 종목 선택은 없고 「언제 얼마나 주식을 보유할지」만 규칙이 정한다. 현금 부분은 13주 국채 하나를 들고 가는 지수를 따른다. 펀드는 규모가 충분해질 때까지 S&amp;P 500 개별 종목 대신 S&amp;P 500 추종 ETF를 보유한다고 적는다.</p>
+
+
+<h2 data-ke-size="size26">점수는 어떻게 만들어지나?</h2>
+<p data-ke-size="size16">모형은 두 단계다. 첫 단계에서 S&amp;P 500 업종 그룹마다 가격 기반 지표 세 종류를 계산한다. 모멘텀과 이동평균 같은 추세 추종 지표, 가격이 평균으로 돌아간다는 전제의 평균회귀 지표, 단기 변동성이 장기 변동성보다 크게 올랐는지를 보는 변동성 지표다.</p>
+<p data-ke-size="size16">업종별 신호(강세·약세)를 가중 합산해 0~100 사이의 「시장 폭(breadth) 종합 점수」를 만든다. 두 번째 단계에서 이 점수로 주식 비중을 정한다. 모형은 자동으로 매일 갱신된다.</p>
+<p data-ke-size="size16">지수 이름의 「Trend」와 달리, 점수에는 추세 추종만이 아니라 평균회귀와 변동성 지표도 들어간다. 지표별 가중치와 기간 설정은 투자설명서에 없다[정보부족]. 점수가 S&amp;P 500 지수 자체가 아니라 업종 그룹들의 신호를 모은 값이라는 점이 특징이다. 대형 몇 종목이 지수를 끌어올려도 다수 업종이 약하면 점수는 낮을 수 있다(판단).</p>
+
+
+<h2 data-ke-size="size26">점수는 어떻게 주식 비중으로 바뀌나?</h2>
+<p data-ke-size="size16">현행 규칙은 2021-12-09 개정분이다. 점수 구간을 세 개로 나누고, 35 아래로 내려간 적이 있는지에 따라 같은 점수에서도 배분이 달라진다.</p>
+<figure data-ke-type="table">
+<table style="border-collapse: collapse; width: 100%;" border="1" data-ke-align="alignLeft">
+<thead>
+<tr><th>종합 점수</th><th>조건</th><th>S&amp;P 500 비중</th><th>나머지</th></tr>
+</thead>
+<tbody>
+<tr><td>50 이상</td><td>—</td><td>100%</td><td>0%</td></tr>
+<tr><td>35~50</td><td>35 아래로 내려가기 전</td><td>0%</td><td>13주 국채 100%</td></tr>
+<tr><td>0~50</td><td>35 아래로 내려간 뒤</td><td>50%</td><td>13주 국채 50%</td></tr>
+</tbody>
+</table>
+<figcaption>표 2. 현행 배분 규칙 (출처: 반에크 투자설명서 2026-01-27 제출분, 규칙 개정 보충서 2021-12-09)</figcaption>
+</figure>
+<p data-ke-size="size16">해석: 점수가 50 아래로 처음 내려가면 전부 현금으로 간다. 그런데 더 떨어져 35 아래를 찍으면 오히려 주식을 50%로 다시 산다. 투자설명서는 이유를 적지 않지만, 평균회귀 지표를 포함한 모형 구조상 과매도 구간에서 반등을 일부 잡으려는 설계로 보인다(판단). 50% 상태는 점수가 다시 50 이상이 되어 100%로 돌아갈 때까지 유지된다.</p>
+<h2 data-ke-size="size26">같은 점수에서 배분이 다른 이유는?</h2>
+<p data-ke-size="size16">현행 규칙은 현재 점수만이 아니라 점수가 어떤 경로로 왔는지를 본다. 가상의 점수 경로로 배분 변화를 따라가면 다음과 같다.</p>
+<figure data-ke-type="table">
+<table style="border-collapse: collapse; width: 100%;" border="1" data-ke-align="alignLeft">
+<thead>
+<tr><th>시점</th><th>점수</th><th>35 아래 통과 여부</th><th>S&amp;P 500 비중</th></tr>
+</thead>
+<tbody>
+<tr><td>1</td><td>62</td><td>—</td><td>100%</td></tr>
+<tr><td>2</td><td>45</td><td>아니오</td><td>0%</td></tr>
+<tr><td>3</td><td>31</td><td>예</td><td>50%</td></tr>
+<tr><td>4</td><td>45</td><td>예(이전 통과)</td><td>50%</td></tr>
+<tr><td>5</td><td>53</td><td>—</td><td>100%</td></tr>
+<tr><td>6</td><td>45</td><td>아니오(새 하락)</td><td>0%</td></tr>
+</tbody>
+</table>
+<figcaption>표 3. 점수 경로에 따른 배분 (가상 예시) 가정: 점수 값은 설명용, 신호 적용 지연과 수수료는 무시, 시점 5에서 50을 넘어 35 통과 기록이 초기화되는 것으로 해석</figcaption>
+</figure>
+<p data-ke-size="size16">해석: 시점 2·4·6은 모두 점수 45지만 비중은 0%, 50%, 0%로 다르다. 50 근처를 오르내리는 장세에서는 100%와 0% 사이를 반복해 오갈 수 있다(판단). 35 통과 기록이 언제 초기화되는지는 투자설명서 문언에 명시돼 있지 않아 표 3의 시점 6은 필자의 해석이다[확인 필요].</p>
+<h2 data-ke-size="size26">규칙은 어떻게 바뀌어 왔나?</h2>
+<p data-ke-size="size16">지수 규칙은 설정 이후 두 차례 바뀌었다. 투자설명서와 지수 제공사 공지로 세 시기를 대조할 수 있다.</p>
+<figure data-ke-type="table">
+<table style="border-collapse: collapse; width: 100%;" border="1" data-ke-align="alignLeft">
+<thead>
+<tr><th>항목</th><th>설정 시(2017)</th><th>2019-11-01 개정</th><th>2021-12-09 개정(현행)</th></tr>
+</thead>
+<tbody>
+<tr><td>주식 비중 단계</td><td>100 / 80 / 40 / 0%</td><td>100 / 50 / 0%</td><td>100 / 50 / 0%</td></tr>
+<tr><td>점수 구성 지표</td><td>추세 추종·평균회귀</td><td>추세 추종·평균회귀</td><td>추세 추종·평균회귀·변동성</td></tr>
+<tr><td>방향 판정</td><td>현재 점수 vs 42일 전 점수</td><td>현재 점수 vs 21일 단순이동평균</td><td>방향 대신 35 통과 여부</td></tr>
+<tr><td>방향 상승 시</td><td>점수와 무관하게 100%</td><td>—</td><td>—</td></tr>
+<tr><td>적용 지연</td><td>4일</td><td>3일</td><td>투자설명서 미기재</td></tr>
+</tbody>
+</table>
+<figcaption>표 4. 지수 규칙 변경 이력 (출처: LFEQ 투자설명서 2017-09 제출분, NDR 규칙 변경 공지 2019-09-06, 규칙 개정 보충서 2021-12-09, 투자설명서 2026-01-27 제출분)</figcaption>
+</figure>
+<p data-ke-size="size16">해석: 설정 시 규칙은 점수의 방향이 오르면 무조건 100%였다. 현행 규칙은 방향 판정을 없애고 35라는 두 번째 문턱을 넣었다. 성과표의 8년 기록 가운데 앞부분은 서로 다른 규칙으로 계산된 지수를 따른 결과다. 투자설명서는 지수 제공사가 재구성이나 규칙 적용을 단독 재량으로 늦추거나 바꿀 수 있다고 적는다.</p>
+<h2 data-ke-size="size26">50% 구간에서는 비중이 고정되나?</h2>
+<p data-ke-size="size16">고정되지 않는다. 투자설명서는 50% 신호가 나오면 그 시점에 50:50으로 맞추고, 이후 새 신호가 나올 때까지는 가격 변동에 따라 50% 위아래로 움직이게 둔다고 적는다. 0%와 100%에서는 이런 비중 이동이 없다.</p>
+<p data-ke-size="size16">예를 들어 50% 신호 이후 주식이 20% 오르고 국채가 1% 오르면, 주식 비중은 0.6 ÷ (0.6 + 0.505) ≈ 54.3%가 된다(가상 계산). 신호 사이 기간이 길수록 이 차이는 커질 수 있다.</p>
+<p data-ke-size="size16">기초지수 구성 요소인 S&amp;P 500과 국채 지수는 각각 분기마다 자체 리밸런싱을 한다. 펀드는 규모 요건상 S&amp;P 500 ETF를 통해 주식 부분을 보유할 수 있으며, 투자설명서는 지수 비중 변화에 따라 펀드가 비분산형이 될 수 있다고 적는다.</p>
+<h2 data-ke-size="size26">회전율은 왜 해마다 크게 다른가?</h2>
+<p data-ke-size="size16">회계연도는 9월 말에 끝난다. 요약투자설명서 판별 직전 회계연도 회전율은 0%에서 243%까지 벌어졌다.</p>
+<figure data-ke-type="table">
+<table style="border-collapse: collapse; width: 100%;" border="1" data-ke-align="alignLeft">
+<thead>
+<tr><th>요약투자설명서 판</th><th>회전율</th></tr>
+</thead>
+<tbody>
+<tr><td>2019-11-01판</td><td>28%</td></tr>
+<tr><td>2020-03-02판</td><td>59%</td></tr>
+<tr><td>2021-02-01판</td><td>0%</td></tr>
+<tr><td>2022-01-31판</td><td>1%</td></tr>
+<tr><td>2023-01-31판</td><td>243%</td></tr>
+<tr><td>2024-01-30판</td><td>115%</td></tr>
+<tr><td>2025-01-30판</td><td>1%</td></tr>
+<tr><td>2026-01-30판</td><td>91%</td></tr>
+</tbody>
+</table>
+<figcaption>표 5. 회전율 추이 (출처: LFEQ 요약투자설명서 각 판)</figcaption>
+</figure>
+<p data-ke-size="size16">해석: 신호가 한 번도 바뀌지 않은 해에는 회전율이 0~1%이고, 주식과 현금을 여러 번 오간 해에는 100~200%를 넘는다. 비용과 과세 부담이 해마다 크게 달라지는 구조다(판단). 243%가 나온 회계연도(2021-10~2022-09)는 S&amp;P 500이 크게 하락한 기간과 겹친다.</p>
+<h2 data-ke-size="size26">성과는 어떤 경로를 거쳤나?</h2>
+<p data-ke-size="size16">연도별 수익률은 각 연도 요약투자설명서의 1년 수익률로 확인할 수 있다.</p>
+<figure data-ke-type="table">
+<table style="border-collapse: collapse; width: 100%;" border="1" data-ke-align="alignLeft">
+<thead>
+<tr><th>연도</th><th>LFEQ(세전)</th><th>기초지수</th><th>S&amp;P 500</th></tr>
+</thead>
+<tbody>
+<tr><td>2018</td><td>−4.51%</td><td>−4.20%</td><td>−4.38%</td></tr>
+<tr><td>2019</td><td>23.58%</td><td>24.23%</td><td>31.49%</td></tr>
+<tr><td>2020</td><td>15.09%</td><td>18.40%</td><td>18.40%</td></tr>
+<tr><td>2021</td><td>30.71%</td><td>28.71%</td><td>28.71%</td></tr>
+<tr><td>2022</td><td>−21.98%</td><td>−21.35%</td><td>−18.11%</td></tr>
+<tr><td>2023</td><td>19.64%</td><td>20.47%</td><td>26.29%</td></tr>
+<tr><td>2024</td><td>24.35%</td><td>25.02%</td><td>25.02%</td></tr>
+<tr><td>2025</td><td>10.34%</td><td>11.09%</td><td>17.88%</td></tr>
+<tr><td>설정~2025-12-31 연평균</td><td>11.11%</td><td>11.82%</td><td>14.68%</td></tr>
+</tbody>
+</table>
+<figcaption>표 6. LFEQ 연도별 성과 (출처: LFEQ 요약투자설명서 2019~2026년 각 판, 최고 분기 19.97%(2020년 2분기)·최악 분기 −19.67%(2020년 1분기))</figcaption>
+</figure>
+<p data-ke-size="size16">해석: 2020·2021·2024년에는 기초지수와 S&amp;P 500 수익률이 같아, 그해 연간으로는 주식 100%와 같은 결과였다(판단). 하락장을 피하도록 설계됐지만 2022년에는 S&amp;P 500보다 3%p 이상 더 떨어졌다. 설정 이후 누적은 약 +138%로 S&amp;P 500 약 +209%에 못 미쳤다(연평균 환산값 역산, 필자 계산). 과거 성과는 앞으로의 성과를 뜻하지 않는다.</p>
+<h2 data-ke-size="size26">한국 투자자의 세금은 어떻게 계산되나?</h2>
+<p data-ke-size="size16">LFEQ는 미국 주식과 미 국채 단기물을 오가는 미국 상장 ETF이므로 한국 거주자가 직접 매매하면 해외 상장 ETF 과세 체계를 따른다.</p>
+<figure data-ke-type="table">
+<table style="border-collapse: collapse; width: 100%;" border="1" data-ke-align="alignLeft">
+<thead>
+<tr><th>항목</th><th>과세 방식</th><th>비고</th></tr>
+</thead>
+<tbody>
+<tr><td>매매 차익</td><td>양도소득세 22%(지방소득세 포함)</td><td>연 250만 원 기본공제, 해외 주식·ETF 손익과 합산</td></tr>
+<tr><td>분배금</td><td>미국 원천징수 후 국내 배당소득</td><td>현금 구간의 국채 이자분 원천징수 적용 방식[확인 필요], 금융소득 연 2,000만 원 초과 시 종합과세</td></tr>
+<tr><td>자본이득 분배</td><td>분배금으로 과세</td><td>신호가 자주 바뀐 해에 발생 가능</td></tr>
+<tr><td>연금저축·IRP·ISA</td><td>해외 상장 ETF 직접 매수 불가</td><td>국내 상장 상품으로만 편입</td></tr>
+</tbody>
+</table>
+<figcaption>표 7. 해외 상장 ETF의 과세 구조 (출처: 소득세법상 해외주식 양도소득·금융소득 종합과세 규정, 한미 조세조약, 기준일 2026-09-26)</figcaption>
+</figure>
+<p data-ke-size="size16">해석: 펀드 안에서 주식을 팔고 현금으로 옮겨도 투자자에게 직접 양도소득이 생기지는 않는다. 다만 그 과정에서 실현된 이익이 자본이득 분배로 나오면 배당소득으로 과세된다(판단). 같은 지수를 추종하는 국내 상장 상품은 확인하지 못했다[정보부족].</p>
+<h2 data-ke-size="size26">어떤 순서로 확인하면 되나?</h2>
+<p data-ke-size="size16">하락 회피 규칙이 상승장 수익을 얼마나 포기하게 하는지부터 확인한다. 아래 순서와 중요도는 필자의 판단이다.</p>
+<div data-ke-type="priority" style="max-width: 720px; margin: 24px 0; padding: 18px; border: 1px solid #e5e7eb; border-radius: 14px; background: #fafafa;">
+<p data-ke-size="size16"><b>점검 우선순위 (판단)</b></p>
+<div style="margin: 12px 0;">
+<p data-ke-size="size16" style="margin: 0 0 6px 0;"><b>1. 설정 이후 S&amp;P 500 대비 누적 격차</b> — 높음</p>
+<div style="height: 10px; background: #e5e7eb; border-radius: 999px;"><div style="width: 88%; height: 10px; background: #2563eb; border-radius: 999px;">

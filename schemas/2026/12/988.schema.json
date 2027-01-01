@@ -1,0 +1,80 @@
+[
+  {
+    "@context": "http://schema.org",
+    "@type": "BlogPosting",
+    "author": {
+      "@type": "Person",
+      "logo": null,
+      "name": "Blackshoot"
+    },
+    "dateModified": "2026-12-31T01:45:00+09:00",
+    "datePublished": "2026-12-31T01:44:26+09:00",
+    "description": "LFEQ는 S&P 500 업종들의 추세·변동성·평균회귀 신호를 0~100 점수로 모아 주식 100%·50%·0%를 오가는 ETF다. 점수 35를 거쳤는지에 따라 배분이 달라지는 규칙, 두 차례 규칙 개정, 회전율과 성과를 정리했다.주식 ETF는 보통 시장이 어떻게 움직이든 주식을 들고 있다. LFEQ가 추종하는 지수는 매일 신호를 계산해 주식 비중을 100%, 50%, 0% 가운데 하나로 정한다. 0%일 때는 미 국채 단기물만 보유한다. 하락장을 피하려는 설계지만, 신호가 늦거나 틀리면 오르는 시장을 놓친다. 이 글은 총보수·분배율처럼 수시로 바뀌는 수치는 다루지 않는다. SEC 제출 서류에 적힌 규칙과 기준일이 있는 값만 쓴다.LFEQ는 무엇을 담는 ETF인가?반에크가 2017-10-04에 설정한 Va..",
+    "headline": "LFEQ ETF란? 주식 100%·50%·0%를 오가는 추세 ETF — 점수 35를 거쳤는지가 배분을 바꾸는 규칙",
+    "image": {
+      "@type": "ImageObject",
+      "height": "800px",
+      "url": "https://img1.daumcdn.net/thumb/R800x0/?scode=mtistory2&fname=https%3A%2F%2Ft1.daumcdn.net%2Ftistory_admin%2Fstatic%2Fimages%2FopenGraph%2Fopengraph.png",
+      "width": "800px"
+    },
+    "mainEntityOfPage": {
+      "@id": "https://mystock-note.tistory.com/988",
+      "name": null
+    },
+    "publisher": {
+      "@type": "Organization",
+      "logo": {
+        "@type": "ImageObject",
+        "height": "800px",
+        "url": "https://t1.daumcdn.net/tistory_admin/static/images/openGraph/opengraph.png",
+        "width": "800px"
+      },
+      "name": "TISTORY"
+    },
+    "url": "https://mystock-note.tistory.com/988"
+  },
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "BlogPosting",
+        "about": {
+          "@type": "Thing",
+          "alternateName": "VanEck Long/Flat Trend ETF",
+          "description": "시장 폭 종합 점수로 S&P 500과 13주 국채 사이의 주식 비중을 100·50·0%로 바꾸는 지수 추종 ETF",
+          "name": "LFEQ"
+        },
+        "articleSection": "미국 ETF",
+        "author": {
+          "@id": "https://mystock-note.tistory.com/#org"
+        },
+        "description": "LFEQ는 S&P 500 업종들의 추세·변동성·평균회귀 신호를 0~100 점수로 모아 주식 100%·50%·0%를 오가는 ETF다. 점수 35를 거쳤는지에 따라 배분이 달라지는 규칙, 두 차례 규칙 개정, 회전율과 성과를 정리했다.",
+        "headline": "LFEQ ETF란? 주식 100%·50%·0%를 오가는 추세 ETF — 점수 35를 거쳤는지가 배분을 바꾸는 규칙",
+        "inLanguage": "ko",
+        "isPartOf": {
+          "@id": "https://mystock-note.tistory.com/#website"
+        },
+        "keywords": "LFEQ, 반에크, 추세 추종, 롱플랫, 마켓 타이밍, Ned Davis Research, S&P 500, 국채, 회전율, 미국 ETF 세금",
+        "publisher": {
+          "@id": "https://mystock-note.tistory.com/#org"
+        }
+      },
+      {
+        "@id": "https://mystock-note.tistory.com/#website",
+        "@type": "WebSite",
+        "inLanguage": "ko",
+        "name": "Stock Memo",
+        "publisher": {
+          "@id": "https://mystock-note.tistory.com/#org"
+        },
+        "url": "https://mystock-note.tistory.com/"
+      },
+      {
+        "@id": "https://mystock-note.tistory.com/#org",
+        "@type": "Organization",
+        "name": "Stock Memo",
+        "url": "https://mystock-note.tistory.com/"
+      }
+    ]
+  }
+]
